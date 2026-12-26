@@ -1,0 +1,58 @@
+// Capped: FotMob pull. Runs in a browser tab that is on www.fotmob.com (any player page).
+// 1. Paste this whole file into the page once. It defines window.cappedPull and window.cappedDump.
+// 2. Call  await cappedPull(PLAYERS, from, to)  in batches of about 17 players (PLAYERS = pipeline/players.json).
+//    It fetches each player's public page about half a second apart and stores a summary row in localStorage.
+// 3. Call  cappedDump()  to get the JSON for pipeline/fotmob.json.
+// It reads only the normal player pages. If FotMob shows a verification check or returns errors, stop. Do not work around it.
+(() => {
+  const TEAM = { USA: 'USA', MEX: 'Mexico', CAN: 'Canada' };
+  const SEASON_START = '2026-07-20';   // club matches after this count as "this season"
+  const WC_ID = 77;                    // FotMob league id for the World Cup
+  const WC_START = '2026-06-11', FALL_START = '2026-07-20';
+  const FRIENDLY_ID = 114;
+  const NOT_LEAGUE = /cup|copa|coupe|coppa|pokal|beker|friendl|champions league|europa|conference|qualif|play-?off|shield|trophy|super ?copa|campeones|taça|taca/i;
+  const T = m => m.matchDate.utcTime;
+  const rated = m => m.minutesPlayed > 0 && m.ratingProps && +m.ratingProps.rating > 0;
+  const agg = ms => {
+    const pl = ms.filter(m => m.minutesPlayed > 0), rt = pl.filter(rated);
+    const mins = pl.reduce((s, m) => s + m.minutesPlayed, 0), rm = rt.reduce((s, m) => s + m.minutesPlayed, 0);
+    const r = rm ? rt.reduce((s, m) => s + m.minutesPlayed * +m.ratingProps.rating, 0) / rm : 0;
+    return [mins, pl.length, ms.filter(m => m.onBench && !m.minutesPlayed).length, +r.toFixed(2)];
+  };
+  const summarise = (p, d) => {
+    const rm = d.recentMatches || [];
+    const nat = rm.filter(m => m.teamName === TEAM[p.nat]), club = rm.filter(m => !Object.values(TEAM).includes(m.teamName));
+    const season = club.filter(m => T(m) > SEASON_START);
+    const byLg = {};
+    season.filter(m => !NOT_LEAGUE.test(m.leagueName)).forEach(m => { (byLg[m.leagueName] = byLg[m.leagueName] || []).push(m); });
+    // League minutes come from the same match list as everything else, so all numbers cover the same matches.
+    const lg = Object.entries(byLg).map(([n, ms]) => [n, agg(ms)[0]]).sort((a, b) => b[1] - a[1])[0] || ['', 0];
+    const last6 = club.filter(rated).slice(0, 6);
+    const S = agg(season), Y = agg(club), NP = agg(nat.filter(m => T(m) < WC_START && m.leagueId !== WC_ID));
+    return {
+      S: [S[0], S[3]], L: lg[1], Y: [Y[0], Y[3]],
+      form: last6.length ? +(last6.reduce((s, m) => s + +m.ratingProps.rating, 0) / last6.length).toFixed(2) : 0,
+      WC: agg(nat.filter(m => m.leagueId === WC_ID)),
+      NF: agg(nat.filter(m => T(m) > FALL_START && m.leagueId !== FRIENDLY_ID && m.leagueId !== WC_ID)),
+      FF: agg(nat.filter(m => T(m) > FALL_START && m.leagueId === FRIENDLY_ID)),
+      NP: [NP[0], NP[3]],
+      lg: lg[0], latest: rm[0] ? T(rm[0]).slice(0, 10) : '',
+    };
+  };
+  window.cappedPull = async (players, from = 0, to = players.length) => {
+    const rows = JSON.parse(localStorage.capped_pull || '{}'), errs = [];
+    for (const p of players.slice(from, to)) {
+      try {
+        const html = await (await fetch('/players/' + p.id)).text();
+        const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+        if (!m) throw new Error('no page data');
+        rows[p.id] = summarise(p, JSON.parse(m[1]).props.pageProps.data);
+      } catch (e) { errs.push(p.name + ': ' + e.message); }
+      await new Promise(r => setTimeout(r, 500));
+    }
+    localStorage.capped_pull = JSON.stringify(rows);
+    return { stored: Object.keys(rows).length, errs };
+  };
+  window.cappedDump = () => JSON.stringify({ pulled: new Date().toISOString().slice(0, 10), rows: JSON.parse(localStorage.capped_pull || '{}') });
+  window.cappedReset = () => { localStorage.removeItem('capped_pull'); return 'cleared'; };
+})();

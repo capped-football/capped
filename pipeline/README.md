@@ -1,0 +1,38 @@
+# Weekly update
+
+How the scores on capped.football get refreshed. Written so a person or an agent can follow it.
+
+## Inputs
+
+- `players.json`: the pool. FotMob id, country, position group (C centre back, B fullback, M midfielder, A attacker), club, league code.
+- `clubs.json`: Opta Power Rankings rating (0 to 100) for each club in the pool.
+- `fotmob.json`: one summary row per player, produced by `pull_fotmob.js`.
+
+## Steps
+
+1. **FotMob.** Open any player page on www.fotmob.com in a normal browser. Run `pull_fotmob.js` in the page, then
+   `cappedReset()` and `await cappedPull(PLAYERS, from, to)` in batches of about 20, where PLAYERS is `players.json`.
+   Every batch should report `errs: []`. Save the output of `cappedDump()` as `fotmob.json`.
+2. **Opta.** Open https://dataviz.theanalyst.com/opta-power-rankings/ and read the rating for every club in `clubs.json`
+   (the table shows 100 clubs a page; the search box finds one club). Update the ratings and the `updated` date.
+3. **Pool changes.** If a player has moved club, update `club` and `league` in `players.json` and add the club to `clubs.json`.
+4. **League games.** In `capped_index.py`, update the games-played count for each league in `LG`.
+5. **Check.** `python3 pipeline/capped_index.py --check` prints the top tens and the biggest moves without saving.
+6. **Publish.** `python3 pipeline/capped_index.py` writes `data.json`. Commit and push to `main`. The site updates in about a minute.
+
+## Stop and ask a person when
+
+- FotMob or Opta shows a verification check, or returns errors. Do not work around it.
+- A player moves more than 8 points in a week, or a row comes back with far fewer minutes than last week.
+- The league shown in a player's `lg` field is not the league in `players.json` (usually a transfer).
+- Fewer rows come back than there are players.
+
+In those cases leave the affected players on last week's numbers and say so in the summary.
+
+## Known limits
+
+- FotMob match logs cover about the last 12 months.
+- "This season" means club matches after 20 July 2026. Change `SEASON_START` in `pull_fotmob.js` each summer.
+- League minutes for a player who changed clubs mid-season can include the old club's league.
+- Olympiacos' Opta rating is an estimate.
+- Goalkeepers are not scored.

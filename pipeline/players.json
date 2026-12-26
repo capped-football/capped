@@ -1,0 +1,546 @@
+[
+ {
+  "id": 1136097,
+  "nat": "USA",
+  "name": "Aidan Morris",
+  "pos": "M",
+  "club": "Middlesbrough",
+  "league": "CH"
+ },
+ {
+  "id": 1338696,
+  "nat": "USA",
+  "name": "Alex Freeman",
+  "pos": "B",
+  "club": "Villarreal",
+  "league": "LL"
+ },
+ {
+  "id": 662428,
+  "nat": "USA",
+  "name": "Antonee Robinson",
+  "pos": "B",
+  "club": "Fulham",
+  "league": "PL"
+ },
+ {
+  "id": 688271,
+  "nat": "USA",
+  "name": "Auston Trusty",
+  "pos": "C",
+  "club": "Celtic",
+  "league": "SC"
+ },
+ {
+  "id": 952322,
+  "nat": "USA",
+  "name": "Brenden Aaronson",
+  "pos": "A",
+  "club": "Leeds",
+  "league": "PL"
+ },
+ {
+  "id": 924446,
+  "nat": "USA",
+  "name": "Bryan Reynolds",
+  "pos": "B",
+  "club": "Rennes",
+  "league": "L1"
+ },
+ {
+  "id": 950829,
+  "nat": "USA",
+  "name": "Chris Richards",
+  "pos": "C",
+  "club": "Crystal Palace",
+  "league": "PL"
+ },
+ {
+  "id": 688295,
+  "nat": "USA",
+  "name": "Christian Pulisic",
+  "pos": "A",
+  "club": "Milan",
+  "league": "SA"
+ },
+ {
+  "id": 982677,
+  "nat": "USA",
+  "name": "Folarin Balogun",
+  "pos": "A",
+  "club": "Monaco",
+  "league": "L1"
+ },
+ {
+  "id": 1071179,
+  "nat": "USA",
+  "name": "Giovanni Reyna",
+  "pos": "A",
+  "club": "Strasbourg",
+  "league": "L1"
+ },
+ {
+  "id": 848268,
+  "nat": "USA",
+  "name": "Haji Wright",
+  "pos": "A",
+  "club": "Coventry",
+  "league": "PL"
+ },
+ {
+  "id": 1173678,
+  "nat": "USA",
+  "name": "Johnny Cardoso",
+  "pos": "M",
+  "club": "Atlético Madrid",
+  "league": "LL"
+ },
+ {
+  "id": 1126058,
+  "nat": "USA",
+  "name": "Malik Tillman",
+  "pos": "A",
+  "club": "Leverkusen",
+  "league": "BL"
+ },
+ {
+  "id": 924485,
+  "nat": "USA",
+  "name": "Mark McKenzie",
+  "pos": "C",
+  "club": "Toulouse",
+  "league": "L1"
+ },
+ {
+  "id": 1036401,
+  "nat": "USA",
+  "name": "Ricardo Pepi",
+  "pos": "A",
+  "club": "PSV",
+  "league": "ER"
+ },
+ {
+  "id": 1136096,
+  "nat": "USA",
+  "name": "Sebastian Berhalter",
+  "pos": "M",
+  "club": "Middlesbrough",
+  "league": "CH"
+ },
+ {
+  "id": 892816,
+  "nat": "USA",
+  "name": "Sergiño Dest",
+  "pos": "B",
+  "club": "PSV",
+  "league": "ER"
+ },
+ {
+  "id": 1057433,
+  "nat": "USA",
+  "name": "Tanner Tessmann",
+  "pos": "M",
+  "club": "Lyon",
+  "league": "L1"
+ },
+ {
+  "id": 889536,
+  "nat": "USA",
+  "name": "Timothy Weah",
+  "pos": "B",
+  "club": "Marseille",
+  "league": "L1"
+ },
+ {
+  "id": 729769,
+  "nat": "USA",
+  "name": "Tyler Adams",
+  "pos": "M",
+  "club": "Bournemouth",
+  "league": "PL"
+ },
+ {
+  "id": 848266,
+  "nat": "USA",
+  "name": "Weston McKennie",
+  "pos": "M",
+  "club": "Juventus",
+  "league": "SA"
+ },
+ {
+  "id": 1137272,
+  "nat": "USA",
+  "name": "Yunus Musah",
+  "pos": "M",
+  "club": "Milan",
+  "league": "SA"
+ },
+ {
+  "id": 728365,
+  "nat": "MEX",
+  "name": "Alexis Vega",
+  "pos": "A",
+  "club": "Toluca",
+  "league": "MX"
+ },
+ {
+  "id": 1456983,
+  "nat": "MEX",
+  "name": "Armando González",
+  "pos": "A",
+  "club": "Olympiacos",
+  "league": "GR"
+ },
+ {
+  "id": 1170238,
+  "nat": "MEX",
+  "name": "Brian Gutiérrez",
+  "pos": "A",
+  "club": "Chivas",
+  "league": "MX"
+ },
+ {
+  "id": 664644,
+  "nat": "MEX",
+  "name": "César Montes",
+  "pos": "C",
+  "club": "Lokomotiv Moscow",
+  "league": "RU"
+ },
+ {
+  "id": 783505,
+  "nat": "MEX",
+  "name": "Edson Álvarez",
+  "pos": "M",
+  "club": "West Ham",
+  "league": "CH"
+ },
+ {
+  "id": 1670377,
+  "nat": "MEX",
+  "name": "Gilberto Mora",
+  "pos": "M",
+  "club": "Tijuana",
+  "league": "MX"
+ },
+ {
+  "id": 1074586,
+  "nat": "MEX",
+  "name": "Israel Reyes",
+  "pos": "C",
+  "club": "Club América",
+  "league": "MX"
+ },
+ {
+  "id": 597976,
+  "nat": "MEX",
+  "name": "Jesús Gallardo",
+  "pos": "B",
+  "club": "Toluca",
+  "league": "MX"
+ },
+ {
+  "id": 914103,
+  "nat": "MEX",
+  "name": "Johan Vásquez",
+  "pos": "C",
+  "club": "Genoa",
+  "league": "SA"
+ },
+ {
+  "id": 727586,
+  "nat": "MEX",
+  "name": "Jorge Sánchez",
+  "pos": "B",
+  "club": "Atlas",
+  "league": "MX"
+ },
+ {
+  "id": 720560,
+  "nat": "MEX",
+  "name": "Julián Quiñones",
+  "pos": "A",
+  "club": "Al Qadsiah",
+  "league": "SP"
+ },
+ {
+  "id": 527616,
+  "nat": "MEX",
+  "name": "Luis Chávez",
+  "pos": "M",
+  "club": "Dinamo Moscow",
+  "league": "RU"
+ },
+ {
+  "id": 921174,
+  "nat": "MEX",
+  "name": "Luis Romo",
+  "pos": "M",
+  "club": "Chivas",
+  "league": "MX"
+ },
+ {
+  "id": 950681,
+  "nat": "MEX",
+  "name": "Marcel Ruíz",
+  "pos": "M",
+  "club": "Toluca",
+  "league": "MX"
+ },
+ {
+  "id": 1432212,
+  "nat": "MEX",
+  "name": "Mateo Chávez",
+  "pos": "B",
+  "club": "AZ",
+  "league": "ER"
+ },
+ {
+  "id": 1254394,
+  "nat": "MEX",
+  "name": "Obed Vargas",
+  "pos": "M",
+  "club": "Atlético Madrid",
+  "league": "LL"
+ },
+ {
+  "id": 559986,
+  "nat": "MEX",
+  "name": "Orbelín Pineda",
+  "pos": "M",
+  "club": "Monterrey",
+  "league": "MX"
+ },
+ {
+  "id": 292313,
+  "nat": "MEX",
+  "name": "Raúl Jiménez",
+  "pos": "A",
+  "club": "Wolves",
+  "league": "CH"
+ },
+ {
+  "id": 720737,
+  "nat": "MEX",
+  "name": "Roberto Alvarado",
+  "pos": "A",
+  "club": "Chivas",
+  "league": "MX"
+ },
+ {
+  "id": 1244640,
+  "nat": "MEX",
+  "name": "Rodrigo Huescas",
+  "pos": "B",
+  "club": "København",
+  "league": "DK"
+ },
+ {
+  "id": 954092,
+  "nat": "MEX",
+  "name": "Santiago Giménez",
+  "pos": "A",
+  "club": "Porto",
+  "league": "PT"
+ },
+ {
+  "id": 895954,
+  "nat": "MEX",
+  "name": "Álvaro Fidalgo",
+  "pos": "M",
+  "club": "Betis",
+  "league": "LL"
+ },
+ {
+  "id": 772320,
+  "nat": "MEX",
+  "name": "Érick Sánchez",
+  "pos": "M",
+  "club": "Club América",
+  "league": "MX"
+ },
+ {
+  "id": 971628,
+  "nat": "MEX",
+  "name": "Érik Lira",
+  "pos": "M",
+  "club": "Cruz Azul",
+  "league": "MX"
+ },
+ {
+  "id": 789598,
+  "nat": "CAN",
+  "name": "Alfie Jones",
+  "pos": "C",
+  "club": "Middlesbrough",
+  "league": "CH"
+ },
+ {
+  "id": 1359536,
+  "nat": "CAN",
+  "name": "Ali Ahmed",
+  "pos": "A",
+  "club": "Norwich",
+  "league": "CH"
+ },
+ {
+  "id": 1055426,
+  "nat": "CAN",
+  "name": "Alistair Johnston",
+  "pos": "B",
+  "club": "Celtic",
+  "league": "SC"
+ },
+ {
+  "id": 751202,
+  "nat": "CAN",
+  "name": "Alphonso Davies",
+  "pos": "B",
+  "club": "Bayern",
+  "league": "BL"
+ },
+ {
+  "id": 544312,
+  "nat": "CAN",
+  "name": "Cyle Larin",
+  "pos": "A",
+  "club": "Southampton",
+  "league": "CH"
+ },
+ {
+  "id": 1253827,
+  "nat": "CAN",
+  "name": "Daniel Jebbison",
+  "pos": "A",
+  "club": "Bournemouth",
+  "league": "PL"
+ },
+ {
+  "id": 847629,
+  "nat": "CAN",
+  "name": "Derek Cornelius",
+  "pos": "C",
+  "club": "Marseille",
+  "league": "L1"
+ },
+ {
+  "id": 1288119,
+  "nat": "CAN",
+  "name": "Ismaël Koné",
+  "pos": "M",
+  "club": "Sassuolo",
+  "league": "SA"
+ },
+ {
+  "id": 1023943,
+  "nat": "CAN",
+  "name": "Jacob Shaffelburg",
+  "pos": "A",
+  "club": "LAFC",
+  "league": "ML"
+ },
+ {
+  "id": 939569,
+  "nat": "CAN",
+  "name": "Jonathan David",
+  "pos": "A",
+  "club": "Atlético Madrid",
+  "league": "LL"
+ },
+ {
+  "id": 932308,
+  "nat": "CAN",
+  "name": "Liam Millar",
+  "pos": "A",
+  "club": "Birmingham",
+  "league": "CH"
+ },
+ {
+  "id": 1399943,
+  "nat": "CAN",
+  "name": "Luc de Fougerolles",
+  "pos": "C",
+  "club": "Real Salt Lake",
+  "league": "ML"
+ },
+ {
+  "id": 1186513,
+  "nat": "CAN",
+  "name": "Marcelo Flores",
+  "pos": "A",
+  "club": "Tigres",
+  "league": "MX"
+ },
+ {
+  "id": 943428,
+  "nat": "CAN",
+  "name": "Mathieu Choinière",
+  "pos": "M",
+  "club": "LAFC",
+  "league": "ML"
+ },
+ {
+  "id": 1440009,
+  "nat": "CAN",
+  "name": "Moïse Bombito",
+  "pos": "C",
+  "club": "Nice",
+  "league": "L1"
+ },
+ {
+  "id": 1216798,
+  "nat": "CAN",
+  "name": "Nathan Saliba",
+  "pos": "M",
+  "club": "Villarreal",
+  "league": "LL"
+ },
+ {
+  "id": 1494508,
+  "nat": "CAN",
+  "name": "Niko Sigur",
+  "pos": "B",
+  "club": "Toulouse",
+  "league": "L1"
+ },
+ {
+  "id": 1252132,
+  "nat": "CAN",
+  "name": "Promise David",
+  "pos": "A",
+  "club": "Brighton",
+  "league": "PL"
+ },
+ {
+  "id": 729506,
+  "nat": "CAN",
+  "name": "Richie Laryea",
+  "pos": "B",
+  "club": "Toronto FC",
+  "league": "ML"
+ },
+ {
+  "id": 816223,
+  "nat": "CAN",
+  "name": "Stephen Eustáquio",
+  "pos": "M",
+  "club": "Swansea",
+  "league": "CH"
+ },
+ {
+  "id": 1026135,
+  "nat": "CAN",
+  "name": "Tajon Buchanan",
+  "pos": "A",
+  "club": "Villarreal",
+  "league": "LL"
+ },
+ {
+  "id": 1338740,
+  "nat": "CAN",
+  "name": "Tani Oluwaseyi",
+  "pos": "A",
+  "club": "Villarreal",
+  "league": "LL"
+ }
+]
