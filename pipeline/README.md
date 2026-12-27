@@ -23,7 +23,7 @@ How the scores on capped.football get refreshed. Written so a person or an agent
 3. **Pool changes.** If a player has moved club, update `club` and `league` in `players.json` and add the club to `clubs.json`.
 4. **League games.** In `capped_index.py`, update the games-played count for each league in `LG`.
 5. **Check.** `python3 pipeline/capped_index.py --check` prints the top tens and the biggest moves without saving.
-6. **Publish.** `python3 pipeline/capped_index.py` writes `data.json` and a snapshot in `history/`. Commit and push to `main`. The site updates in about a minute.
+6. **Publish.** `python3 pipeline/capped_index.py` writes `data.json` and a snapshot in `history/`. Then `python3 pipeline/build_pages.py` rebuilds every page under `players/`, plus `sitemap.xml`. Commit and push to `main`. The site updates in about a minute.
    Movement on the site is measured against the latest snapshot from an earlier date, so run it once per update, not repeatedly on different dates.
 
 ## Stop and ask a person when

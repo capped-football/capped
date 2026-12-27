@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://capped.football/sitemap.xml

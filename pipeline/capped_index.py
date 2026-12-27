@@ -26,6 +26,11 @@ CAPT = {'Tyler Adams', 'Edson Álvarez', 'Alphonso Davies'}
 cl = lambda x: max(0, min(1, x))
 
 
+def slug(name):
+    import unicodedata, re
+    return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', name).encode('ascii', 'ignore').decode().lower()).strip('-')
+
+
 def score(p, f, club):
     Sm, Sr = f['S']; Lm = f['L']; Ym, Yr = f['Y']; form = f['form']
     WC, NF, FF, NP = f['WC'], f['NF'], f['FF'], f['NP']
@@ -39,13 +44,14 @@ def score(p, f, club):
     fm = 5 * cl(.5 + (form - r) / 2.0) if r and form else (2.5 if Ym >= 600 else 0)
     parts = [(3, WC[0], WC[3]), (1.5, NF[0], NF[3]), (1, FF[0], FF[3]), (.75, NP[0], NP[1])]
     Wm = sum(w * m for w, m, _ in parts); Wr = sum(w * m for w, m, rt in parts if rt)
+    # For country, an adjusted 6.6 is a poor game and earns nothing; 7.8 earns full marks.
     Rn = sum(w * m * rt for w, m, rt in parts if rt) / Wr if Wr else 0
-    nq = cl((Rn + adj - 6.3) / 1.5) if Rn else .4; real = WC[0] + NF[0] + FF[0] + NP[0]; sh = real / (real + 600)   # confidence follows real minutes, not weighted ones
+    nq = cl((Rn + adj - 6.6) / 1.2) if Rn else .4; real = WC[0] + NF[0] + FF[0] + NP[0]; sh = real / (real + 600)   # confidence follows real minutes, not weighted ones
     prior = cl(q * L ** 1.5 / .75); natperf = 30 * (nq * sh + prior * (1 - sh)) * min(Wm / 1000, 1)
     stand = 8 * (.5 * min((NF[1] + NF[2] + FF[1] + FF[2]) / 3, 1) + .5 * (1 if WC[1] + WC[2] > 0 else 0))
     cap = 2 if p['name'] in CAPT else 0
     r1 = lambda v: round(v, 1)
-    return dict(nat=p['nat'], name=p['name'], pos=POS[p['pos']], grp=p['pos'], ps=p.get('fmpos') or p['pos'], club=p['club'], league=LEAGUE_NAME[p['league']],
+    return dict(nat=p['nat'], name=p['name'], slug=slug(p['name']), league_mins=Lm, year_mins=Ym, form_avg=form, caps_fall=NF[1] + FF[1], nat_mins=WC[0] + NF[0] + FF[0] + NP[0], pos=POS[p['pos']], grp=p['pos'], ps=p.get('fmpos') or p['pos'], club=p['club'], league=LEAGUE_NAME[p['league']],
                 opta=opta, opta_est=bool(club.get('estimate')), born=p.get('born', 0), score=r1(quality + role + fm + natperf + stand + cap),
                 clubpts=r1(quality + role + fm), countrypts=r1(natperf + stand + cap), quality=r1(quality), role=r1(role),
                 form=r1(fm), natperf=r1(natperf), standing=r1(stand), cap=cap, rating=round(r, 2), mins=Sm,
