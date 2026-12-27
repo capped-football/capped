@@ -96,7 +96,7 @@ footer{margin-top:80px;padding-top:14px;border-top:1px solid var(--line);color:v
 
 <section id="method" class="method">
 <h2>How the score works</h2>
-<p>Every outfield player gets 0 to 100. Club work is worth up to 60 points and national team work up to 40.</p>
+<p>Every player gets 0 to 100. Club work is worth up to 60 points and national team work up to 40.</p>
 <dl>
 <dt>Club quality, 40</dt><dd>Average match rating over the last 12 months, with this season counting three times as much. Scaled down by the strength of the club and league, so a 7.5 in the Premier League beats a 7.5 in MLS.</dd>
 <dt>Club role, 15</dt><dd>Share of league minutes played this season, scaled the same way.</dd>
@@ -106,7 +106,7 @@ footer{margin-top:80px;padding-top:14px;border-top:1px solid var(--line);color:v
 <dt>Captain, 2</dt><dd>For the national team captain.</dd>
 </dl>
 <p>Match ratings and minutes come from FotMob. Club strength comes from the Opta Power Rankings. Capped is not affiliated with either.</p>
-<p>This is a first version. The weights and league strengths are judgement calls and will change as they are tested against real squad selections. Goalkeepers are not scored yet. Injured players keep their score for the minutes they did play.</p>
+<p>This is a first version. The weights and league strengths are judgement calls and will change as they are tested against real squad selections. Goalkeepers are scored the same way, with their match ratings adjusted so keepers and outfield players sit on one scale. Injured players keep their score for the minutes they did play.</p>
 </section>
 </main>
 
@@ -158,15 +158,15 @@ function column(nat){
   sec.firstChild.setAttribute('role','heading');sec.firstChild.setAttribute('aria-level','2');sec.firstChild.setAttribute('aria-label',NAT[nat]);
   const ol=el('ol');sec.append(ol);
   const more=el('button','more');
-  let n=10;
-  const draw=()=>{ol.replaceChildren(...all.slice(0,n).map((p,i)=>row(p,i+1,false)));more.textContent=n<all.length?`Show all ${all.length}`:'Show top 10'};
-  more.onclick=()=>{n=n<all.length?all.length:10;draw()};
+  const deep=Math.min(50,all.length);let n=10;
+  const draw=()=>{ol.replaceChildren(...all.slice(0,n).map((p,i)=>row(p,i+1,false)));more.textContent=n<deep?`Show top ${deep}`:'Show top 10'};
+  more.onclick=()=>{n=n<deep?deep:10;draw()};
   draw();sec.append(more);return sec;
 }
 function region(){
-  let n=25;const ol=$('#reglist'),more=$('#regmore');
-  const draw=()=>{ol.replaceChildren(...P.slice(0,n).map((p,i)=>row(p,i+1,true)));more.textContent=n<P.length?`Show all ${P.length}`:'Show top 25'};
-  more.onclick=()=>{n=n<P.length?P.length:25;draw()};draw();
+  const deep=Math.min(100,P.length);let n=25;const ol=$('#reglist'),more=$('#regmore');
+  const draw=()=>{ol.replaceChildren(...P.slice(0,n).map((p,i)=>row(p,i+1,true)));more.textContent=n<deep?`Show top ${deep}`:'Show top 25'};
+  more.onclick=()=>{n=n<deep?deep:25;draw()};draw();
 }
 function setCompare(i,name){document.querySelectorAll('#vs select')[i].value=name;drawCompare(i)}
 function drawCompare(i){
@@ -186,7 +186,7 @@ function compare(){
 fetch('data.json').then(r=>r.json()).then(d=>{
   P=d.players.sort((a,b)=>b.score-a.score);
   const day=s=>new Date(s+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
-  $('#stamp').textContent=`Updated ${day(d.updated)}. ${P.length} players. First version, still being tuned.`;
+  $('#stamp').textContent=`Updated ${day(d.updated)}. Top 50 for each country. First version, still being tuned.`;
   $('#countries').append(column('USA'),column('MEX'),column('CAN'));
   region();compare();
 }).catch(()=>{$('#stamp').textContent='The rankings could not be loaded. Try again shortly.'});

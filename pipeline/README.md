@@ -6,13 +6,17 @@ How the scores on capped.football get refreshed. Written so a person or an agent
 
 - `players.json`: the pool. FotMob id, country, position group (C centre back, B fullback, M midfielder, A attacker), club, league code.
 - `clubs.json`: Opta Power Rankings rating (0 to 100) for each club in the pool.
-- `fotmob.json`: one summary row per player, produced by `pull_fotmob.js`.
+- `fotmob.json`: one summary row per player, produced by `pull_fotmob.js` and `ingest.py`.
+- `teams.json`: FotMob team name to the club name and league code used on the site.
 
 ## Steps
 
 1. **FotMob.** Open any player page on www.fotmob.com in a normal browser. Run `pull_fotmob.js` in the page, then
-   `cappedReset()` and `await cappedPull(PLAYERS, from, to)` in batches of about 20, where PLAYERS is `players.json`.
-   Every batch should report `errs: []`. Save the output of `cappedDump()` as `fotmob.json`.
+   `cappedReset()` and `cappedStart(PLAYERS)`, where PLAYERS is `players.json`. It returns at once. Call `cappedProgress()`
+   every half minute until `done` is true and `errs` is empty (about 1.5 seconds a player; much slower if the tab is hidden).
+   If it is interrupted, run `cappedStart` again with only the players that have no row yet. Do not reset.
+   Save the text from `cappedCsv()` as `pull.csv` (ask for it in slices, `cappedCsv(0, 85)` and so on), then run
+   `python3 pipeline/ingest.py pull.csv <date>`. It writes `fotmob.json`, updates clubs for players who moved, and lists anything to check.
 2. **Opta.** Open https://dataviz.theanalyst.com/opta-power-rankings/ and read the rating for every club in `clubs.json`
    (the table shows 100 clubs a page; the search box finds one club). Update the ratings and the `updated` date.
 3. **Pool changes.** If a player has moved club, update `club` and `league` in `players.json` and add the club to `clubs.json`.
@@ -35,4 +39,5 @@ In those cases leave the affected players on last week's numbers and say so in t
 - "This season" means club matches after 20 July 2026. Change `SEASON_START` in `pull_fotmob.js` each summer.
 - League minutes for a player who changed clubs mid-season can include the old club's league.
 - Olympiacos' Opta rating is an estimate.
-- Goalkeepers are not scored.
+- Clubs outside Opta's top 2,000 use the default rating in `clubs.json`.
+- A player who changed clubs keeps ratings earned at the old club, valued at the new club's level, until enough new matches replace them.

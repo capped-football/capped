@@ -1,11 +1,30 @@
 [
  {
+  "id": 1715268,
+  "nat": "USA",
+  "name": "Adri Mehmeti",
+  "pos": "M",
+  "club": "New York Red Bulls",
+  "league": "ML",
+  "born": 2009
+ },
+ {
   "id": 1136097,
   "nat": "USA",
   "name": "Aidan Morris",
   "pos": "M",
   "club": "Middlesbrough",
-  "league": "CH"
+  "league": "CH",
+  "born": 2001
+ },
+ {
+  "id": 621882,
+  "nat": "USA",
+  "name": "Alejandro Zendejas",
+  "pos": "A",
+  "club": "Club América",
+  "league": "MX",
+  "born": 1998
  },
  {
   "id": 1338696,
@@ -13,7 +32,17 @@
   "name": "Alex Freeman",
   "pos": "B",
   "club": "Villarreal",
-  "league": "LL"
+  "league": "LL",
+  "born": 2004
+ },
+ {
+  "id": 1339585,
+  "nat": "USA",
+  "name": "Anthony Markanich",
+  "pos": "B",
+  "club": "Minnesota United",
+  "league": "ML",
+  "born": 1999
  },
  {
   "id": 662428,
@@ -21,7 +50,8 @@
   "name": "Antonee Robinson",
   "pos": "B",
   "club": "Fulham",
-  "league": "PL"
+  "league": "PL",
+  "born": 1997
  },
  {
   "id": 688271,
@@ -29,7 +59,17 @@
   "name": "Auston Trusty",
   "pos": "C",
   "club": "Celtic",
-  "league": "SC"
+  "league": "SC",
+  "born": 1998
+ },
+ {
+  "id": 1354177,
+  "nat": "USA",
+  "name": "Ben Cremaschi",
+  "pos": "A",
+  "club": "Parma",
+  "league": "SA",
+  "born": 2005
  },
  {
   "id": 952322,
@@ -37,7 +77,35 @@
   "name": "Brenden Aaronson",
   "pos": "A",
   "club": "Leeds",
-  "league": "PL"
+  "league": "PL",
+  "born": 2000
+ },
+ {
+  "id": 1169991,
+  "nat": "USA",
+  "name": "Brian Schwake",
+  "pos": "G",
+  "club": "Nashville SC",
+  "league": "ML",
+  "born": 2001
+ },
+ {
+  "id": 933760,
+  "nat": "USA",
+  "name": "Brian White",
+  "pos": "A",
+  "club": "Vancouver Whitecaps",
+  "league": "ML",
+  "born": 1996
+ },
+ {
+  "id": 1303876,
+  "nat": "USA",
+  "name": "Brooklyn Raines",
+  "pos": "M",
+  "club": "New England",
+  "league": "ML",
+  "born": 2005
  },
  {
   "id": 924446,
@@ -45,7 +113,62 @@
   "name": "Bryan Reynolds",
   "pos": "B",
   "club": "Rennes",
-  "league": "L1"
+  "league": "L1",
+  "born": 2001
+ },
+ {
+  "id": 1025942,
+  "nat": "USA",
+  "name": "Cade Cowell",
+  "pos": "A",
+  "club": "New York Red Bulls",
+  "league": "ML",
+  "born": 2003
+ },
+ {
+  "id": 1170744,
+  "nat": "USA",
+  "name": "Caleb Wiley",
+  "pos": "B",
+  "club": "Preston",
+  "league": "CH",
+  "born": 2004
+ },
+ {
+  "id": 643589,
+  "nat": "USA",
+  "name": "Cameron Carter-Vickers",
+  "pos": "C",
+  "club": "Celtic",
+  "league": "SC",
+  "born": 1997
+ },
+ {
+  "id": 1630736,
+  "nat": "USA",
+  "name": "Cavan Sullivan",
+  "pos": "M",
+  "club": "Philadelphia Union",
+  "league": "ML",
+  "born": 2009
+ },
+ {
+  "id": 982745,
+  "nat": "USA",
+  "name": "Charlie Kelman",
+  "pos": "A",
+  "club": "Charlton",
+  "league": "CH",
+  "born": 2001
+ },
+ {
+  "id": 1245998,
+  "nat": "USA",
+  "name": "Chris Brady",
+  "pos": "G",
+  "club": "Chicago Fire",
+  "league": "ML",
+  "born": 2004
  },
  {
   "id": 950829,
@@ -53,7 +176,8 @@
   "name": "Chris Richards",
   "pos": "C",
   "club": "Crystal Palace",
-  "league": "PL"
+  "league": "PL",
+  "born": 2000
  },
  {
   "id": 688295,
@@ -61,7 +185,107 @@
   "name": "Christian Pulisic",
   "pos": "A",
   "club": "Milan",
-  "league": "SA"
+  "league": "SA",
+  "born": 1998
+ },
+ {
+  "id": 1288195,
+  "nat": "USA",
+  "name": "Cole Campbell",
+  "pos": "A",
+  "club": "Elversberg",
+  "league": "BL",
+  "born": 2006
+ },
+ {
+  "id": 621946,
+  "nat": "USA",
+  "name": "Cristian Roldan",
+  "pos": "M",
+  "club": "Seattle Sounders",
+  "league": "ML",
+  "born": 1995
+ },
+ {
+  "id": 1363536,
+  "nat": "USA",
+  "name": "Damion Downs",
+  "pos": "A",
+  "club": "St. Louis City",
+  "league": "ML",
+  "born": 2004
+ },
+ {
+  "id": 1439992,
+  "nat": "USA",
+  "name": "Daniel Munie",
+  "pos": "C",
+  "club": "San Jose Earthquakes",
+  "league": "ML",
+  "born": 2000
+ },
+ {
+  "id": 1529648,
+  "nat": "USA",
+  "name": "Diego Kochen",
+  "pos": "G",
+  "club": "Lyngby",
+  "league": "DK",
+  "born": 2006
+ },
+ {
+  "id": 1252636,
+  "nat": "USA",
+  "name": "Diego Luna",
+  "pos": "A",
+  "club": "Real Salt Lake",
+  "league": "ML",
+  "born": 2003
+ },
+ {
+  "id": 830601,
+  "nat": "USA",
+  "name": "Djordje Mihailovic",
+  "pos": "M",
+  "club": "Toronto FC",
+  "league": "ML",
+  "born": 1998
+ },
+ {
+  "id": 1448108,
+  "nat": "USA",
+  "name": "Drew Murray",
+  "pos": "B",
+  "club": "WSG Tirol",
+  "league": "AT",
+  "born": 2005
+ },
+ {
+  "id": 848008,
+  "nat": "USA",
+  "name": "Emmanuel Sabbi",
+  "pos": "A",
+  "club": "Vancouver Whitecaps",
+  "league": "ML",
+  "born": 1997
+ },
+ {
+  "id": 525133,
+  "nat": "USA",
+  "name": "Erik Palmer-Brown",
+  "pos": "C",
+  "club": "Panathinaikos",
+  "league": "GR",
+  "born": 1997
+ },
+ {
+  "id": 1448104,
+  "nat": "USA",
+  "name": "Ethan Kohler",
+  "pos": "C",
+  "club": "New England",
+  "league": "ML",
+  "born": 2005
  },
  {
   "id": 982677,
@@ -69,7 +293,62 @@
   "name": "Folarin Balogun",
   "pos": "A",
   "club": "Monaco",
-  "league": "L1"
+  "league": "L1",
+  "born": 2001
+ },
+ {
+  "id": 1474341,
+  "nat": "USA",
+  "name": "Francis Westfield",
+  "pos": "B",
+  "club": "Philadelphia Union",
+  "league": "ML",
+  "born": 2005
+ },
+ {
+  "id": 1031220,
+  "nat": "USA",
+  "name": "Gabriel Slonina",
+  "pos": "G",
+  "club": "Chelsea",
+  "league": "PL",
+  "born": 2004
+ },
+ {
+  "id": 1746764,
+  "nat": "USA",
+  "name": "Gabriel Wesseh",
+  "pos": "A",
+  "club": "Fredrikstad",
+  "league": "NO",
+  "born": 2008
+ },
+ {
+  "id": 953995,
+  "nat": "USA",
+  "name": "George Bello",
+  "pos": "B",
+  "club": "LASK",
+  "league": "AT",
+  "born": 2002
+ },
+ {
+  "id": 1047586,
+  "nat": "USA",
+  "name": "George Campbell",
+  "pos": "C",
+  "club": "West Brom",
+  "league": "CH",
+  "born": 2001
+ },
+ {
+  "id": 924431,
+  "nat": "USA",
+  "name": "Gianluca Busio",
+  "pos": "M",
+  "club": "Venezia",
+  "league": "SA",
+  "born": 2002
  },
  {
   "id": 1071179,
@@ -77,7 +356,8 @@
   "name": "Giovanni Reyna",
   "pos": "A",
   "club": "Strasbourg",
-  "league": "L1"
+  "league": "L1",
+  "born": 2002
  },
  {
   "id": 848268,
@@ -85,7 +365,44 @@
   "name": "Haji Wright",
   "pos": "A",
   "club": "Coventry",
-  "league": "PL"
+  "league": "PL",
+  "born": 1998
+ },
+ {
+  "id": 880095,
+  "nat": "USA",
+  "name": "James Sands",
+  "pos": "C",
+  "club": "NYCFC",
+  "league": "ML",
+  "born": 2000
+ },
+ {
+  "id": 825608,
+  "nat": "USA",
+  "name": "Jesús Ferreira",
+  "pos": "A",
+  "club": "Seattle Sounders",
+  "league": "ML",
+  "born": 2000
+ },
+ {
+  "id": 959696,
+  "nat": "USA",
+  "name": "Joe Scally",
+  "pos": "B",
+  "club": "Mönchengladbach",
+  "league": "BL",
+  "born": 2002
+ },
+ {
+  "id": 1136403,
+  "nat": "USA",
+  "name": "John Tolkin",
+  "pos": "B",
+  "club": "Holstein Kiel",
+  "league": "G2",
+  "born": 2002
  },
  {
   "id": 1173678,
@@ -93,7 +410,125 @@
   "name": "Johnny Cardoso",
   "pos": "M",
   "club": "Atlético Madrid",
-  "league": "LL"
+  "league": "LL",
+  "born": 2001
+ },
+ {
+  "id": 1171023,
+  "nat": "USA",
+  "name": "Jonathan Gomez",
+  "pos": "B",
+  "club": "Osnabrück",
+  "league": "G2",
+  "born": 2003
+ },
+ {
+  "id": 848011,
+  "nat": "USA",
+  "name": "Josh Sargent",
+  "pos": "A",
+  "club": "Toronto FC",
+  "league": "ML",
+  "born": 2000
+ },
+ {
+  "id": 1252908,
+  "nat": "USA",
+  "name": "Joshua Wynder",
+  "pos": "C",
+  "club": "New England",
+  "league": "ML",
+  "born": 2005
+ },
+ {
+  "id": 1489675,
+  "nat": "USA",
+  "name": "Julian Hall",
+  "pos": "A",
+  "club": "New York Red Bulls",
+  "league": "ML",
+  "born": 2008
+ },
+ {
+  "id": 1245693,
+  "nat": "USA",
+  "name": "Justin Che",
+  "pos": "C",
+  "club": "New York Red Bulls",
+  "league": "ML",
+  "born": 2003
+ },
+ {
+  "id": 1626138,
+  "nat": "USA",
+  "name": "Justin Ellis",
+  "pos": "A",
+  "club": "Orlando City B",
+  "league": "NP",
+  "born": 2007
+ },
+ {
+  "id": 1136099,
+  "nat": "USA",
+  "name": "Kevin Paredes",
+  "pos": "A",
+  "club": "Utrecht",
+  "league": "ER",
+  "born": 2003
+ },
+ {
+  "id": 1235086,
+  "nat": "USA",
+  "name": "Kristoffer Lund",
+  "pos": "B",
+  "club": "Birmingham",
+  "league": "CH",
+  "born": 2002
+ },
+ {
+  "id": 1677143,
+  "nat": "USA",
+  "name": "Landon Emenalo",
+  "pos": "B",
+  "club": "Celtic",
+  "league": "SC",
+  "born": 2008
+ },
+ {
+  "id": 921197,
+  "nat": "USA",
+  "name": "Lennard Maloney",
+  "pos": "M",
+  "club": "Mainz",
+  "league": "BL",
+  "born": 1999
+ },
+ {
+  "id": 1515619,
+  "nat": "USA",
+  "name": "Logan Farrington",
+  "pos": "A",
+  "club": "FC Dallas",
+  "league": "ML",
+  "born": 2001
+ },
+ {
+  "id": 1617160,
+  "nat": "USA",
+  "name": "Luca Bombino",
+  "pos": "B",
+  "club": "Stoke",
+  "league": "CH",
+  "born": 2006
+ },
+ {
+  "id": 1767542,
+  "nat": "USA",
+  "name": "Malik Jakupovic",
+  "pos": "A",
+  "club": "Philadelphia Union II",
+  "league": "NP",
+  "born": 2009
  },
  {
   "id": 1126058,
@@ -101,7 +536,8 @@
   "name": "Malik Tillman",
   "pos": "A",
   "club": "Leverkusen",
-  "league": "BL"
+  "league": "BL",
+  "born": 2002
  },
  {
   "id": 924485,
@@ -109,7 +545,197 @@
   "name": "Mark McKenzie",
   "pos": "C",
   "club": "Toulouse",
-  "league": "L1"
+  "league": "L1",
+  "born": 1999
+ },
+ {
+  "id": 1180280,
+  "nat": "USA",
+  "name": "Marlon Fossey",
+  "pos": "B",
+  "club": "Standard Liège",
+  "league": "BE",
+  "born": 1998
+ },
+ {
+  "id": 1793881,
+  "nat": "USA",
+  "name": "Marvin Dills",
+  "pos": "M",
+  "club": "Frankfurt II",
+  "league": "RG",
+  "born": 2007
+ },
+ {
+  "id": 1692797,
+  "nat": "USA",
+  "name": "Mathis Albert",
+  "pos": "A",
+  "club": "Dortmund II",
+  "league": "RG",
+  "born": 2009
+ },
+ {
+  "id": 1026065,
+  "nat": "USA",
+  "name": "Matt Freese",
+  "pos": "G",
+  "club": "NYCFC",
+  "league": "ML",
+  "born": 1998
+ },
+ {
+  "id": 729988,
+  "nat": "USA",
+  "name": "Matt Turner",
+  "pos": "G",
+  "club": "New England",
+  "league": "ML",
+  "born": 1994
+ },
+ {
+  "id": 1341159,
+  "nat": "USA",
+  "name": "Matthew Corcoran",
+  "pos": "M",
+  "club": "Charlotte FC",
+  "league": "ML",
+  "born": 2006
+ },
+ {
+  "id": 1079040,
+  "nat": "USA",
+  "name": "Mauricio Cuevas",
+  "pos": "B",
+  "club": "Santos Laguna",
+  "league": "MX",
+  "born": 2003
+ },
+ {
+  "id": 1348329,
+  "nat": "USA",
+  "name": "Max Arfsten",
+  "pos": "M",
+  "club": "Middlesbrough",
+  "league": "CH",
+  "born": 2001
+ },
+ {
+  "id": 825623,
+  "nat": "USA",
+  "name": "Miles Robinson",
+  "pos": "C",
+  "club": "FC Cincinnati",
+  "league": "ML",
+  "born": 1997
+ },
+ {
+  "id": 1078071,
+  "nat": "USA",
+  "name": "Nathan Harriel",
+  "pos": "C",
+  "club": "Philadelphia Union",
+  "league": "ML",
+  "born": 2001
+ },
+ {
+  "id": 1517896,
+  "nat": "USA",
+  "name": "Neil Pierre",
+  "pos": "C",
+  "club": "Philadelphia Union",
+  "league": "ML",
+  "born": 2007
+ },
+ {
+  "id": 1339609,
+  "nat": "USA",
+  "name": "Niko Tsakiris",
+  "pos": "A",
+  "club": "San Jose Earthquakes",
+  "league": "ML",
+  "born": 2005
+ },
+ {
+  "id": 1439804,
+  "nat": "USA",
+  "name": "Nimfasha Berchimas",
+  "pos": "A",
+  "club": "Crown Legacy",
+  "league": "NP",
+  "born": 2008
+ },
+ {
+  "id": 1440042,
+  "nat": "USA",
+  "name": "Nolan Norris",
+  "pos": "C",
+  "club": "FC Dallas",
+  "league": "ML",
+  "born": 2005
+ },
+ {
+  "id": 1300906,
+  "nat": "USA",
+  "name": "Owen Wolff",
+  "pos": "M",
+  "club": "Sporting KC",
+  "league": "ML",
+  "born": 2004
+ },
+ {
+  "id": 1439800,
+  "nat": "USA",
+  "name": "Patrick Agyemang",
+  "pos": "A",
+  "club": "Derby",
+  "league": "CH",
+  "born": 2000
+ },
+ {
+  "id": 1083292,
+  "nat": "USA",
+  "name": "Patrick Schulte",
+  "pos": "G",
+  "club": "Columbus Crew",
+  "league": "ML",
+  "born": 2001
+ },
+ {
+  "id": 1171008,
+  "nat": "USA",
+  "name": "Paxton Aaronson",
+  "pos": "A",
+  "club": "Colorado Rapids",
+  "league": "ML",
+  "born": 2003
+ },
+ {
+  "id": 1473789,
+  "nat": "USA",
+  "name": "Peyton Miller",
+  "pos": "A",
+  "club": "New England",
+  "league": "ML",
+  "born": 2007
+ },
+ {
+  "id": 1171007,
+  "nat": "USA",
+  "name": "Quinn Sullivan",
+  "pos": "M",
+  "club": "Philadelphia Union",
+  "league": "ML",
+  "born": 2004
+ },
+ {
+  "id": 1190765,
+  "nat": "USA",
+  "name": "Reed Baker-Whiting",
+  "pos": "B",
+  "club": "Nashville SC",
+  "league": "ML",
+  "born": 2005
  },
  {
   "id": 1036401,
@@ -117,7 +743,62 @@
   "name": "Ricardo Pepi",
   "pos": "A",
   "club": "PSV",
-  "league": "ER"
+  "league": "ER",
+  "born": 2003
+ },
+ {
+  "id": 1584565,
+  "nat": "USA",
+  "name": "Robert Deziel Jr.",
+  "pos": "C",
+  "club": "Legia Warsaw",
+  "league": "PO",
+  "born": 2005
+ },
+ {
+  "id": 1377897,
+  "nat": "USA",
+  "name": "Rokas Pukstas",
+  "pos": "A",
+  "club": "Middlesbrough",
+  "league": "CH",
+  "born": 2004
+ },
+ {
+  "id": 1337962,
+  "nat": "USA",
+  "name": "Roman Celentano",
+  "pos": "G",
+  "club": "FC Cincinnati",
+  "league": "ML",
+  "born": 2000
+ },
+ {
+  "id": 1188855,
+  "nat": "USA",
+  "name": "Samuel Adeniran",
+  "pos": "A",
+  "club": "LASK",
+  "league": "AT",
+  "born": 1998
+ },
+ {
+  "id": 1362492,
+  "nat": "USA",
+  "name": "Santiago Castaneda",
+  "pos": "M",
+  "club": "Paderborn",
+  "league": "BL",
+  "born": 2004
+ },
+ {
+  "id": 1338763,
+  "nat": "USA",
+  "name": "Sean Zawadzki",
+  "pos": "C",
+  "club": "Columbus Crew",
+  "league": "ML",
+  "born": 2000
  },
  {
   "id": 1136096,
@@ -125,7 +806,8 @@
   "name": "Sebastian Berhalter",
   "pos": "M",
   "club": "Middlesbrough",
-  "league": "CH"
+  "league": "CH",
+  "born": 2001
  },
  {
   "id": 892816,
@@ -133,7 +815,26 @@
   "name": "Sergiño Dest",
   "pos": "B",
   "club": "PSV",
-  "league": "ER"
+  "league": "ER",
+  "born": 2000
+ },
+ {
+  "id": 1529380,
+  "nat": "USA",
+  "name": "Snyder Brunell",
+  "pos": "M",
+  "club": "Seattle Sounders",
+  "league": "ML",
+  "born": 2007
+ },
+ {
+  "id": 1482266,
+  "nat": "USA",
+  "name": "Taha Habroune",
+  "pos": "M",
+  "club": "Columbus Crew",
+  "league": "ML",
+  "born": 2006
  },
  {
   "id": 1057433,
@@ -141,7 +842,26 @@
   "name": "Tanner Tessmann",
   "pos": "M",
   "club": "Lyon",
-  "league": "L1"
+  "league": "L1",
+  "born": 2001
+ },
+ {
+  "id": 1368139,
+  "nat": "USA",
+  "name": "Tate Johnson",
+  "pos": "B",
+  "club": "Vancouver Whitecaps",
+  "league": "ML",
+  "born": 2005
+ },
+ {
+  "id": 767793,
+  "nat": "USA",
+  "name": "Timothy Tillman",
+  "pos": "M",
+  "club": "LAFC",
+  "league": "ML",
+  "born": 1999
  },
  {
   "id": 889536,
@@ -149,7 +869,17 @@
   "name": "Timothy Weah",
   "pos": "B",
   "club": "Marseille",
-  "league": "L1"
+  "league": "L1",
+  "born": 2000
+ },
+ {
+  "id": 925326,
+  "nat": "USA",
+  "name": "Tristan Blackmon",
+  "pos": "C",
+  "club": "Vancouver Whitecaps",
+  "league": "ML",
+  "born": 1996
  },
  {
   "id": 729769,
@@ -157,7 +887,8 @@
   "name": "Tyler Adams",
   "pos": "M",
   "club": "Bournemouth",
-  "league": "PL"
+  "league": "PL",
+  "born": 1999
  },
  {
   "id": 848266,
@@ -165,7 +896,8 @@
   "name": "Weston McKennie",
   "pos": "M",
   "club": "Juventus",
-  "league": "SA"
+  "league": "SA",
+  "born": 1998
  },
  {
   "id": 1137272,
@@ -173,7 +905,62 @@
   "name": "Yunus Musah",
   "pos": "M",
   "club": "Milan",
-  "league": "SA"
+  "league": "SA",
+  "born": 2002
+ },
+ {
+  "id": 533127,
+  "nat": "USA",
+  "name": "Zack Steffen",
+  "pos": "G",
+  "club": "Colorado Rapids",
+  "league": "ML",
+  "born": 1995
+ },
+ {
+  "id": 1455818,
+  "nat": "USA",
+  "name": "Zavier Gozo",
+  "pos": "B",
+  "club": "Crystal Palace",
+  "league": "PL",
+  "born": 2007
+ },
+ {
+  "id": 848049,
+  "nat": "MEX",
+  "name": "Alan Cervantes",
+  "pos": "M",
+  "club": "Club América",
+  "league": "MX",
+  "born": 1998
+ },
+ {
+  "id": 1010407,
+  "nat": "MEX",
+  "name": "Alejandro Gómez",
+  "pos": "C",
+  "club": "Tijuana",
+  "league": "MX",
+  "born": 2002
+ },
+ {
+  "id": 1401997,
+  "nat": "MEX",
+  "name": "Alex Padilla",
+  "pos": "G",
+  "club": "Athletic Club",
+  "league": "LL",
+  "born": 2003
+ },
+ {
+  "id": 1010702,
+  "nat": "MEX",
+  "name": "Alexis Gutiérrez",
+  "pos": "A",
+  "club": "Club América",
+  "league": "MX",
+  "born": 2000
  },
  {
   "id": 728365,
@@ -181,7 +968,17 @@
   "name": "Alexis Vega",
   "pos": "A",
   "club": "Toluca",
-  "league": "MX"
+  "league": "MX",
+  "born": 1997
+ },
+ {
+  "id": 1510568,
+  "nat": "MEX",
+  "name": "Alexéi Domínguez",
+  "pos": "A",
+  "club": "Pachuca",
+  "league": "MX",
+  "born": 2005
  },
  {
   "id": 1456983,
@@ -189,7 +986,8 @@
   "name": "Armando González",
   "pos": "A",
   "club": "Olympiacos",
-  "league": "GR"
+  "league": "GR",
+  "born": 2003
  },
  {
   "id": 1170238,
@@ -197,7 +995,53 @@
   "name": "Brian Gutiérrez",
   "pos": "A",
   "club": "Chivas",
-  "league": "MX"
+  "league": "MX",
+  "born": 2003
+ },
+ {
+  "id": 1112940,
+  "nat": "MEX",
+  "name": "Bryan González",
+  "pos": "B",
+  "club": "Chivas",
+  "league": "MX",
+  "born": 2003
+ },
+ {
+  "id": 751164,
+  "nat": "MEX",
+  "name": "Carlos Acevedo",
+  "pos": "G",
+  "club": "Santos Laguna",
+  "league": "MX",
+  "born": 1996
+ },
+ {
+  "id": 991005,
+  "nat": "MEX",
+  "name": "Carlos Moreno",
+  "pos": "G",
+  "club": "Pachuca",
+  "league": "MX",
+  "born": 1998
+ },
+ {
+  "id": 769593,
+  "nat": "MEX",
+  "name": "Carlos Rodríguez",
+  "pos": "A",
+  "club": "Cruz Azul",
+  "league": "MX",
+  "born": 1997
+ },
+ {
+  "id": 977404,
+  "nat": "MEX",
+  "name": "César Huerta",
+  "pos": "M",
+  "club": "Pumas",
+  "league": "MX",
+  "born": 2000
  },
  {
   "id": 664644,
@@ -205,7 +1049,44 @@
   "name": "César Montes",
   "pos": "C",
   "club": "Lokomotiv Moscow",
-  "league": "RU"
+  "league": "RU",
+  "born": 1997
+ },
+ {
+  "id": 1576897,
+  "nat": "MEX",
+  "name": "Dagoberto Espinoza",
+  "pos": "B",
+  "club": "Club América",
+  "league": "MX",
+  "born": 2004
+ },
+ {
+  "id": 1347199,
+  "nat": "MEX",
+  "name": "Denzell García",
+  "pos": "M",
+  "club": "Juárez",
+  "league": "MX",
+  "born": 2003
+ },
+ {
+  "id": 1169763,
+  "nat": "MEX",
+  "name": "Diego Campillo",
+  "pos": "C",
+  "club": "Chivas",
+  "league": "MX",
+  "born": 2001
+ },
+ {
+  "id": 828972,
+  "nat": "MEX",
+  "name": "Diego Lainez",
+  "pos": "A",
+  "club": "Tigres",
+  "league": "MX",
+  "born": 2000
  },
  {
   "id": 783505,
@@ -213,7 +1094,62 @@
   "name": "Edson Álvarez",
   "pos": "M",
   "club": "West Ham",
-  "league": "CH"
+  "league": "CH",
+  "born": 1997
+ },
+ {
+  "id": 1428481,
+  "nat": "MEX",
+  "name": "Eduardo Águila",
+  "pos": "C",
+  "club": "Atlético San Luis",
+  "league": "MX",
+  "born": 2002
+ },
+ {
+  "id": 927365,
+  "nat": "MEX",
+  "name": "Efraín Álvarez",
+  "pos": "A",
+  "club": "Chivas",
+  "league": "MX",
+  "born": 2002
+ },
+ {
+  "id": 1502909,
+  "nat": "MEX",
+  "name": "Elías Montiel",
+  "pos": "M",
+  "club": "Atlas",
+  "league": "MX",
+  "born": 2005
+ },
+ {
+  "id": 1353113,
+  "nat": "MEX",
+  "name": "Everardo López",
+  "pos": "C",
+  "club": "Toluca",
+  "league": "MX",
+  "born": 2005
+ },
+ {
+  "id": 1110661,
+  "nat": "MEX",
+  "name": "Fidel Ambríz",
+  "pos": "M",
+  "club": "Monterrey",
+  "league": "MX",
+  "born": 2003
+ },
+ {
+  "id": 743536,
+  "nat": "MEX",
+  "name": "Germán Berterame",
+  "pos": "A",
+  "club": "Inter Miami",
+  "league": "ML",
+  "born": 1998
  },
  {
   "id": 1670377,
@@ -221,7 +1157,62 @@
   "name": "Gilberto Mora",
   "pos": "M",
   "club": "Tijuana",
-  "league": "MX"
+  "league": "MX",
+  "born": 2008
+ },
+ {
+  "id": 558539,
+  "nat": "MEX",
+  "name": "Guillermo Martínez",
+  "pos": "A",
+  "club": "Tigres",
+  "league": "MX",
+  "born": 1995
+ },
+ {
+  "id": 1926960,
+  "nat": "MEX",
+  "name": "Henrique Simeone",
+  "pos": "M",
+  "club": "Tigres",
+  "league": "MX",
+  "born": 2007
+ },
+ {
+  "id": 521210,
+  "nat": "MEX",
+  "name": "Hirving Lozano",
+  "pos": "A",
+  "club": "LA Galaxy",
+  "league": "ML",
+  "born": 1995
+ },
+ {
+  "id": 1603101,
+  "nat": "MEX",
+  "name": "Hugo Camberos",
+  "pos": "B",
+  "club": "Chivas",
+  "league": "MX",
+  "born": 2007
+ },
+ {
+  "id": 1513010,
+  "nat": "MEX",
+  "name": "Iker Fimbres",
+  "pos": "M",
+  "club": "Monterrey",
+  "league": "MX",
+  "born": 2005
+ },
+ {
+  "id": 1197375,
+  "nat": "MEX",
+  "name": "Isaías Violante",
+  "pos": "A",
+  "club": "Club América",
+  "league": "MX",
+  "born": 2003
  },
  {
   "id": 1074586,
@@ -229,7 +1220,35 @@
   "name": "Israel Reyes",
   "pos": "C",
   "club": "Club América",
-  "league": "MX"
+  "league": "MX",
+  "born": 2000
+ },
+ {
+  "id": 766853,
+  "nat": "MEX",
+  "name": "Jairo Torres",
+  "pos": "A",
+  "club": "Juárez",
+  "league": "MX",
+  "born": 2000
+ },
+ {
+  "id": 1125498,
+  "nat": "MEX",
+  "name": "Jeremy Márquez",
+  "pos": "M",
+  "club": "Cruz Azul",
+  "league": "MX",
+  "born": 2000
+ },
+ {
+  "id": 882469,
+  "nat": "MEX",
+  "name": "Jesús Angulo",
+  "pos": "C",
+  "club": "Tigres",
+  "league": "MX",
+  "born": 1998
  },
  {
   "id": 597976,
@@ -237,7 +1256,26 @@
   "name": "Jesús Gallardo",
   "pos": "B",
   "club": "Toluca",
-  "league": "MX"
+  "league": "MX",
+  "born": 1994
+ },
+ {
+  "id": 1075104,
+  "nat": "MEX",
+  "name": "Jesús Garza",
+  "pos": "B",
+  "club": "Tigres",
+  "league": "MX",
+  "born": 2000
+ },
+ {
+  "id": 1249286,
+  "nat": "MEX",
+  "name": "Jesús Orozco",
+  "pos": "C",
+  "club": "Cruz Azul",
+  "league": "MX",
+  "born": 2002
  },
  {
   "id": 914103,
@@ -245,7 +1283,26 @@
   "name": "Johan Vásquez",
   "pos": "C",
   "club": "Genoa",
-  "league": "SA"
+  "league": "SA",
+  "born": 1998
+ },
+ {
+  "id": 1171126,
+  "nat": "MEX",
+  "name": "Jordán Carrillo",
+  "pos": "A",
+  "club": "Chivas",
+  "league": "MX",
+  "born": 2001
+ },
+ {
+  "id": 1306870,
+  "nat": "MEX",
+  "name": "Jorge Ruvalcaba",
+  "pos": "A",
+  "club": "New York Red Bulls",
+  "league": "ML",
+  "born": 2001
  },
  {
   "id": 727586,
@@ -253,7 +1310,35 @@
   "name": "Jorge Sánchez",
   "pos": "B",
   "club": "Atlas",
-  "league": "MX"
+  "league": "MX",
+  "born": 1997
+ },
+ {
+  "id": 324432,
+  "nat": "MEX",
+  "name": "José Antonio Rodríguez",
+  "pos": "G",
+  "club": "Tijuana",
+  "league": "MX",
+  "born": 1992
+ },
+ {
+  "id": 1910396,
+  "nat": "MEX",
+  "name": "Juan Echilvestre",
+  "pos": "B",
+  "club": "Santos Laguna U21",
+  "league": "YT",
+  "born": 2007
+ },
+ {
+  "id": 1027447,
+  "nat": "MEX",
+  "name": "Julián Araujo",
+  "pos": "B",
+  "club": "Bournemouth",
+  "league": "PL",
+  "born": 2001
  },
  {
   "id": 720560,
@@ -261,7 +1346,26 @@
   "name": "Julián Quiñones",
   "pos": "A",
   "club": "Al Qadsiah",
-  "league": "SP"
+  "league": "SP",
+  "born": 1997
+ },
+ {
+  "id": 951049,
+  "nat": "MEX",
+  "name": "Kevin Castañeda",
+  "pos": "A",
+  "club": "Chivas",
+  "league": "MX",
+  "born": 1999
+ },
+ {
+  "id": 924737,
+  "nat": "MEX",
+  "name": "Kevin Álvarez",
+  "pos": "B",
+  "club": "Club América",
+  "league": "MX",
+  "born": 1999
  },
  {
   "id": 527616,
@@ -269,7 +1373,26 @@
   "name": "Luis Chávez",
   "pos": "M",
   "club": "Dinamo Moscow",
-  "league": "RU"
+  "league": "RU",
+  "born": 1996
+ },
+ {
+  "id": 724529,
+  "nat": "MEX",
+  "name": "Luis Malagón",
+  "pos": "G",
+  "club": "Club América",
+  "league": "MX",
+  "born": 1997
+ },
+ {
+  "id": 1222037,
+  "nat": "MEX",
+  "name": "Luis Rey",
+  "pos": "M",
+  "club": "Chivas",
+  "league": "MX",
+  "born": 2002
  },
  {
   "id": 921174,
@@ -277,7 +1400,8 @@
   "name": "Luis Romo",
   "pos": "M",
   "club": "Chivas",
-  "league": "MX"
+  "league": "MX",
+  "born": 1995
  },
  {
   "id": 950681,
@@ -285,7 +1409,8 @@
   "name": "Marcel Ruíz",
   "pos": "M",
   "club": "Toluca",
-  "league": "MX"
+  "league": "MX",
+  "born": 2000
  },
  {
   "id": 1432212,
@@ -293,7 +1418,8 @@
   "name": "Mateo Chávez",
   "pos": "B",
   "club": "AZ",
-  "league": "ER"
+  "league": "ER",
+  "born": 2004
  },
  {
   "id": 1254394,
@@ -301,7 +1427,8 @@
   "name": "Obed Vargas",
   "pos": "M",
   "club": "Atlético Madrid",
-  "league": "LL"
+  "league": "LL",
+  "born": 2005
  },
  {
   "id": 559986,
@@ -309,7 +1436,17 @@
   "name": "Orbelín Pineda",
   "pos": "M",
   "club": "Monterrey",
-  "league": "MX"
+  "league": "MX",
+  "born": 1996
+ },
+ {
+  "id": 1085776,
+  "nat": "MEX",
+  "name": "Ramón Juárez",
+  "pos": "C",
+  "club": "Club América",
+  "league": "MX",
+  "born": 2001
  },
  {
   "id": 292313,
@@ -317,7 +1454,26 @@
   "name": "Raúl Jiménez",
   "pos": "A",
   "club": "Wolves",
-  "league": "CH"
+  "league": "CH",
+  "born": 1991
+ },
+ {
+  "id": 1227878,
+  "nat": "MEX",
+  "name": "Raúl Rangel",
+  "pos": "G",
+  "club": "Chivas",
+  "league": "MX",
+  "born": 2000
+ },
+ {
+  "id": 942980,
+  "nat": "MEX",
+  "name": "Richard Ledezma",
+  "pos": "B",
+  "club": "Chivas",
+  "league": "MX",
+  "born": 2000
  },
  {
   "id": 720737,
@@ -325,7 +1481,8 @@
   "name": "Roberto Alvarado",
   "pos": "A",
   "club": "Chivas",
-  "league": "MX"
+  "league": "MX",
+  "born": 1998
  },
  {
   "id": 1244640,
@@ -333,7 +1490,8 @@
   "name": "Rodrigo Huescas",
   "pos": "B",
   "club": "København",
-  "league": "DK"
+  "league": "DK",
+  "born": 2003
  },
  {
   "id": 954092,
@@ -341,7 +1499,35 @@
   "name": "Santiago Giménez",
   "pos": "A",
   "club": "Porto",
-  "league": "PT"
+  "league": "PT",
+  "born": 2001
+ },
+ {
+  "id": 1786010,
+  "nat": "MEX",
+  "name": "Santiago Sandoval",
+  "pos": "A",
+  "club": "Chivas",
+  "league": "MX",
+  "born": 2007
+ },
+ {
+  "id": 1128493,
+  "nat": "MEX",
+  "name": "Víctor Guzmán",
+  "pos": "C",
+  "club": "Monterrey",
+  "league": "MX",
+  "born": 2002
+ },
+ {
+  "id": 2286861,
+  "nat": "MEX",
+  "name": "Yohan Orozco",
+  "pos": "C",
+  "club": "Chivas U21",
+  "league": "YT",
+  "born": 2007
  },
  {
   "id": 895954,
@@ -349,7 +1535,17 @@
   "name": "Álvaro Fidalgo",
   "pos": "M",
   "club": "Betis",
-  "league": "LL"
+  "league": "LL",
+  "born": 1997
+ },
+ {
+  "id": 215428,
+  "nat": "MEX",
+  "name": "Ángel Sepúlveda",
+  "pos": "A",
+  "club": "Chivas",
+  "league": "MX",
+  "born": 1991
  },
  {
   "id": 772320,
@@ -357,7 +1553,8 @@
   "name": "Érick Sánchez",
   "pos": "M",
   "club": "Club América",
-  "league": "MX"
+  "league": "MX",
+  "born": 1999
  },
  {
   "id": 971628,
@@ -365,7 +1562,17 @@
   "name": "Érik Lira",
   "pos": "M",
   "club": "Cruz Azul",
-  "league": "MX"
+  "league": "MX",
+  "born": 2000
+ },
+ {
+  "id": 1339704,
+  "nat": "MEX",
+  "name": "Óscar García",
+  "pos": "G",
+  "club": "León",
+  "league": "MX",
+  "born": 2003
  },
  {
   "id": 789598,
@@ -373,7 +1580,8 @@
   "name": "Alfie Jones",
   "pos": "C",
   "club": "Middlesbrough",
-  "league": "CH"
+  "league": "CH",
+  "born": 1997
  },
  {
   "id": 1359536,
@@ -381,7 +1589,8 @@
   "name": "Ali Ahmed",
   "pos": "A",
   "club": "Norwich",
-  "league": "CH"
+  "league": "CH",
+  "born": 2000
  },
  {
   "id": 1055426,
@@ -389,7 +1598,8 @@
   "name": "Alistair Johnston",
   "pos": "B",
   "club": "Celtic",
-  "league": "SC"
+  "league": "SC",
+  "born": 1998
  },
  {
   "id": 751202,
@@ -397,7 +1607,26 @@
   "name": "Alphonso Davies",
   "pos": "B",
   "club": "Bayern",
-  "league": "BL"
+  "league": "BL",
+  "born": 2000
+ },
+ {
+  "id": 1370500,
+  "nat": "CAN",
+  "name": "Aribim Pepple",
+  "pos": "A",
+  "club": "Plymouth",
+  "league": "E3",
+  "born": 2002
+ },
+ {
+  "id": 1079216,
+  "nat": "CAN",
+  "name": "Charles-Andreas Brym",
+  "pos": "A",
+  "club": "NAC Breda",
+  "league": "N2",
+  "born": 1998
  },
  {
   "id": 544312,
@@ -405,7 +1634,8 @@
   "name": "Cyle Larin",
   "pos": "A",
   "club": "Southampton",
-  "league": "CH"
+  "league": "CH",
+  "born": 1995
  },
  {
   "id": 1253827,
@@ -413,7 +1643,26 @@
   "name": "Daniel Jebbison",
   "pos": "A",
   "club": "Bournemouth",
-  "league": "PL"
+  "league": "PL",
+  "born": 2003
+ },
+ {
+  "id": 1026105,
+  "nat": "CAN",
+  "name": "Dayne St. Clair",
+  "pos": "G",
+  "club": "Inter Miami",
+  "league": "ML",
+  "born": 1997
+ },
+ {
+  "id": 1338703,
+  "nat": "CAN",
+  "name": "Deandre Kerr",
+  "pos": "B",
+  "club": "AVS",
+  "league": "PT",
+  "born": 2002
  },
  {
   "id": 847629,
@@ -421,7 +1670,35 @@
   "name": "Derek Cornelius",
   "pos": "C",
   "club": "Marseille",
-  "league": "L1"
+  "league": "L1",
+  "born": 1997
+ },
+ {
+  "id": 1458013,
+  "nat": "CAN",
+  "name": "Dieu-Merci Michel",
+  "pos": "A",
+  "club": "United FC",
+  "league": "AE",
+  "born": 2004
+ },
+ {
+  "id": 857383,
+  "nat": "CAN",
+  "name": "Dominick Zator",
+  "pos": "B",
+  "club": "Oțelul Galați",
+  "league": "RO",
+  "born": 1994
+ },
+ {
+  "id": 759823,
+  "nat": "CAN",
+  "name": "Iké Ugbo",
+  "pos": "A",
+  "club": "Apollon Limassol",
+  "league": "CY",
+  "born": 1998
  },
  {
   "id": 1288119,
@@ -429,7 +1706,17 @@
   "name": "Ismaël Koné",
   "pos": "M",
   "club": "Sassuolo",
-  "league": "SA"
+  "league": "SA",
+  "born": 2002
+ },
+ {
+  "id": 1106866,
+  "nat": "CAN",
+  "name": "Jacen Russell-Rowe",
+  "pos": "A",
+  "club": "Toulouse",
+  "league": "L1",
+  "born": 2002
  },
  {
   "id": 1023943,
@@ -437,7 +1724,71 @@
   "name": "Jacob Shaffelburg",
   "pos": "A",
   "club": "LAFC",
-  "league": "ML"
+  "league": "ML",
+  "born": 1999
+ },
+ {
+  "id": 1082103,
+  "nat": "CAN",
+  "name": "Jahkeele Marshall-Rutty",
+  "pos": "B",
+  "club": "New York Red Bulls",
+  "league": "ML",
+  "born": 2004
+ },
+ {
+  "id": 878311,
+  "nat": "CAN",
+  "name": "James Pantemis",
+  "pos": "G",
+  "club": "Portland Timbers",
+  "league": "ML",
+  "born": 1997
+ },
+ {
+  "id": 1524014,
+  "nat": "CAN",
+  "name": "Jamie Knight-Lebel",
+  "pos": "C",
+  "club": "Motherwell",
+  "league": "SC",
+  "born": 2004
+ },
+ {
+  "id": 1649302,
+  "nat": "CAN",
+  "name": "Jayden Hibbert",
+  "pos": "G",
+  "club": "Atlanta United 2",
+  "league": "NP",
+  "born": 2004
+ },
+ {
+  "id": 1082106,
+  "nat": "CAN",
+  "name": "Jayden Nelson",
+  "pos": "A",
+  "club": "Bolton",
+  "league": "CH",
+  "born": 2002
+ },
+ {
+  "id": 1610145,
+  "nat": "CAN",
+  "name": "Jeevan Badwal",
+  "pos": "A",
+  "club": "Vancouver Whitecaps",
+  "league": "ML",
+  "born": 2006
+ },
+ {
+  "id": 1100258,
+  "nat": "CAN",
+  "name": "Joel Waterman",
+  "pos": "C",
+  "club": "Portland Timbers",
+  "league": "ML",
+  "born": 1996
  },
  {
   "id": 939569,
@@ -445,7 +1796,89 @@
   "name": "Jonathan David",
   "pos": "A",
   "club": "Atlético Madrid",
-  "league": "LL"
+  "league": "LL",
+  "born": 2000
+ },
+ {
+  "id": 432605,
+  "nat": "CAN",
+  "name": "Jonathan Osorio",
+  "pos": "M",
+  "club": "Toronto FC",
+  "league": "ML",
+  "born": 1992
+ },
+ {
+  "id": 1168602,
+  "nat": "CAN",
+  "name": "Jonathan Sirois",
+  "pos": "G",
+  "club": "FC Dallas",
+  "league": "ML",
+  "born": 2001
+ },
+ {
+  "id": 1283073,
+  "nat": "CAN",
+  "name": "Justin Smith",
+  "pos": "M",
+  "club": "Eldense",
+  "league": "E2",
+  "born": 2003
+ },
+ {
+  "id": 1027412,
+  "nat": "CAN",
+  "name": "Kamal Miller",
+  "pos": "C",
+  "club": "Portland Timbers",
+  "league": "ML",
+  "born": 1997
+ },
+ {
+  "id": 1261310,
+  "nat": "CAN",
+  "name": "Kosi Thompson",
+  "pos": "B",
+  "club": "Colorado Rapids",
+  "league": "ML",
+  "born": 2003
+ },
+ {
+  "id": 1338278,
+  "nat": "CAN",
+  "name": "Kwasi Poku",
+  "pos": "A",
+  "club": "Vancouver Whitecaps",
+  "league": "ML",
+  "born": 2003
+ },
+ {
+  "id": 1346870,
+  "nat": "CAN",
+  "name": "Kyle Hiebert",
+  "pos": "C",
+  "club": "St. Louis City",
+  "league": "ML",
+  "born": 1997
+ },
+ {
+  "id": 1504606,
+  "nat": "CAN",
+  "name": "Lazar Stefanovic",
+  "pos": "C",
+  "club": "Toronto FC II",
+  "league": "NP",
+  "born": 2006
+ },
+ {
+  "id": 759507,
+  "nat": "CAN",
+  "name": "Liam Fraser",
+  "pos": "M",
+  "club": "Reading",
+  "league": "E3",
+  "born": 1998
  },
  {
   "id": 932308,
@@ -453,7 +1886,8 @@
   "name": "Liam Millar",
   "pos": "A",
   "club": "Birmingham",
-  "league": "CH"
+  "league": "CH",
+  "born": 1999
  },
  {
   "id": 1399943,
@@ -461,7 +1895,35 @@
   "name": "Luc de Fougerolles",
   "pos": "C",
   "club": "Real Salt Lake",
-  "league": "ML"
+  "league": "ML",
+  "born": 2005
+ },
+ {
+  "id": 1037553,
+  "nat": "CAN",
+  "name": "Luca Petrasso",
+  "pos": "B",
+  "club": "CF Montréal",
+  "league": "ML",
+  "born": 2000
+ },
+ {
+  "id": 1338704,
+  "nat": "CAN",
+  "name": "Luka Gavran",
+  "pos": "G",
+  "club": "Toronto FC",
+  "league": "ML",
+  "born": 2000
+ },
+ {
+  "id": 1778338,
+  "nat": "CAN",
+  "name": "Malik Henry",
+  "pos": "A",
+  "club": "Toronto FC",
+  "league": "ML",
+  "born": 2002
  },
  {
   "id": 1186513,
@@ -469,7 +1931,26 @@
   "name": "Marcelo Flores",
   "pos": "A",
   "club": "Tigres",
-  "league": "MX"
+  "league": "MX",
+  "born": 2003
+ },
+ {
+  "id": 1740150,
+  "nat": "CAN",
+  "name": "Marius Aiyenero",
+  "pos": "A",
+  "club": "LAFC 2",
+  "league": "NP",
+  "born": 2008
+ },
+ {
+  "id": 632748,
+  "nat": "CAN",
+  "name": "Mark-Anthony Kaye",
+  "pos": "M",
+  "club": "Sacramento Republic",
+  "league": "US",
+  "born": 1994
  },
  {
   "id": 943428,
@@ -477,7 +1958,35 @@
   "name": "Mathieu Choinière",
   "pos": "M",
   "club": "LAFC",
-  "league": "ML"
+  "league": "ML",
+  "born": 1999
+ },
+ {
+  "id": 1371772,
+  "nat": "CAN",
+  "name": "Matteo de Brienne",
+  "pos": "B",
+  "club": "GAIS",
+  "league": "SE",
+  "born": 2002
+ },
+ {
+  "id": 464919,
+  "nat": "CAN",
+  "name": "Maxime Crépeau",
+  "pos": "G",
+  "club": "Orlando City",
+  "league": "ML",
+  "born": 1994
+ },
+ {
+  "id": 1194635,
+  "nat": "CAN",
+  "name": "Mo Farsi",
+  "pos": "M",
+  "club": "Columbus Crew",
+  "league": "ML",
+  "born": 1999
  },
  {
   "id": 1440009,
@@ -485,7 +1994,8 @@
   "name": "Moïse Bombito",
   "pos": "C",
   "club": "Nice",
-  "league": "L1"
+  "league": "L1",
+  "born": 2000
  },
  {
   "id": 1216798,
@@ -493,7 +2003,8 @@
   "name": "Nathan Saliba",
   "pos": "M",
   "club": "Villarreal",
-  "league": "LL"
+  "league": "LL",
+  "born": 2004
  },
  {
   "id": 1494508,
@@ -501,7 +2012,26 @@
   "name": "Niko Sigur",
   "pos": "B",
   "club": "Toulouse",
-  "league": "L1"
+  "league": "L1",
+  "born": 2003
+ },
+ {
+  "id": 1541405,
+  "nat": "CAN",
+  "name": "Noah Abatneh",
+  "pos": "C",
+  "club": "Atlético Ottawa",
+  "league": "CP",
+  "born": 2004
+ },
+ {
+  "id": 1415372,
+  "nat": "CAN",
+  "name": "Owen Goodman",
+  "pos": "G",
+  "club": "Dundee",
+  "league": "SC",
+  "born": 2003
  },
  {
   "id": 1252132,
@@ -509,7 +2039,35 @@
   "name": "Promise David",
   "pos": "A",
   "club": "Brighton",
-  "league": "PL"
+  "league": "PL",
+  "born": 2001
+ },
+ {
+  "id": 664764,
+  "nat": "CAN",
+  "name": "Raheem Edwards",
+  "pos": "B",
+  "club": "Toronto FC",
+  "league": "ML",
+  "born": 1995
+ },
+ {
+  "id": 1082109,
+  "nat": "CAN",
+  "name": "Ralph Priso",
+  "pos": "C",
+  "club": "Vancouver Whitecaps",
+  "league": "ML",
+  "born": 2002
+ },
+ {
+  "id": 1685596,
+  "nat": "CAN",
+  "name": "Rayan Elloumi",
+  "pos": "A",
+  "club": "Vancouver Whitecaps",
+  "league": "ML",
+  "born": 2007
  },
  {
   "id": 729506,
@@ -517,7 +2075,62 @@
   "name": "Richie Laryea",
   "pos": "B",
   "club": "Toronto FC",
-  "league": "ML"
+  "league": "ML",
+  "born": 1995
+ },
+ {
+  "id": 498143,
+  "nat": "CAN",
+  "name": "Sam Adekugbe",
+  "pos": "B",
+  "club": "Vancouver Whitecaps",
+  "league": "ML",
+  "born": 1995
+ },
+ {
+  "id": 330470,
+  "nat": "CAN",
+  "name": "Samuel Piette",
+  "pos": "M",
+  "club": "CF Montréal",
+  "league": "ML",
+  "born": 1994
+ },
+ {
+  "id": 1607678,
+  "nat": "CAN",
+  "name": "Santiago López",
+  "pos": "A",
+  "club": "Pumas",
+  "league": "MX",
+  "born": 2005
+ },
+ {
+  "id": 951247,
+  "nat": "CAN",
+  "name": "Scott Kennedy",
+  "pos": "B",
+  "club": "Heilbronn-Freiberg",
+  "league": "RG",
+  "born": 1997
+ },
+ {
+  "id": 1660444,
+  "nat": "CAN",
+  "name": "Shola Jimoh",
+  "pos": "A",
+  "club": "Inter Toronto",
+  "league": "CP",
+  "born": 2008
+ },
+ {
+  "id": 1439990,
+  "nat": "CAN",
+  "name": "Stephen Afrifa",
+  "pos": "A",
+  "club": "Sporting KC",
+  "league": "ML",
+  "born": 2001
  },
  {
   "id": 816223,
@@ -525,7 +2138,8 @@
   "name": "Stephen Eustáquio",
   "pos": "M",
   "club": "Swansea",
-  "league": "CH"
+  "league": "CH",
+  "born": 1996
  },
  {
   "id": 1026135,
@@ -533,7 +2147,8 @@
   "name": "Tajon Buchanan",
   "pos": "A",
   "club": "Villarreal",
-  "league": "LL"
+  "league": "LL",
+  "born": 1999
  },
  {
   "id": 1338740,
@@ -541,6 +2156,70 @@
   "name": "Tani Oluwaseyi",
   "pos": "A",
   "club": "Villarreal",
-  "league": "LL"
+  "league": "LL",
+  "born": 2000
+ },
+ {
+  "id": 942893,
+  "nat": "CAN",
+  "name": "Theo Bair",
+  "pos": "A",
+  "club": "Bolton",
+  "league": "CH",
+  "born": 1999
+ },
+ {
+  "id": 1031221,
+  "nat": "CAN",
+  "name": "Thomas Hasal",
+  "pos": "G",
+  "club": "LAFC",
+  "league": "ML",
+  "born": 1999
+ },
+ {
+  "id": 1499811,
+  "nat": "CAN",
+  "name": "Tiago Coimbra",
+  "pos": "A",
+  "club": "IFK Göteborg",
+  "league": "SE",
+  "born": 2004
+ },
+ {
+  "id": 815080,
+  "nat": "CAN",
+  "name": "Tom McGill",
+  "pos": "G",
+  "club": "Brighton",
+  "league": "PL",
+  "born": 2000
+ },
+ {
+  "id": 1268808,
+  "nat": "CAN",
+  "name": "Victor Loturi",
+  "pos": "M",
+  "club": "CF Montréal",
+  "league": "ML",
+  "born": 2001
+ },
+ {
+  "id": 1167796,
+  "nat": "CAN",
+  "name": "Zac McGraw",
+  "pos": "C",
+  "club": "Portland Timbers",
+  "league": "ML",
+  "born": 1997
+ },
+ {
+  "id": 1023070,
+  "nat": "CAN",
+  "name": "Zorhan Bassong",
+  "pos": "M",
+  "club": "Sporting KC",
+  "league": "ML",
+  "born": 1999
  }
 ]

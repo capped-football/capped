@@ -1,0 +1,514 @@
+{
+ "AFC Bournemouth": {
+  "club": "Bournemouth",
+  "league": "PL"
+ },
+ "AVS Futebol SAD": {
+  "club": "AVS",
+  "league": "PT"
+ },
+ "AZ Alkmaar": {
+  "club": "AZ",
+  "league": "ER"
+ },
+ "Al Qadsiah": {
+  "club": "Al Qadsiah",
+  "league": "SP"
+ },
+ "Apollon Limassol": {
+  "club": "Apollon Limassol",
+  "league": "CY"
+ },
+ "Athletic Club": {
+  "club": "Athletic Club",
+  "league": "LL"
+ },
+ "Atlanta United 2": {
+  "club": "Atlanta United 2",
+  "league": "NP"
+ },
+ "Atlas": {
+  "club": "Atlas",
+  "league": "MX"
+ },
+ "Atlético Madrid": {
+  "club": "Atlético Madrid",
+  "league": "LL"
+ },
+ "Atlético Ottawa": {
+  "club": "Atlético Ottawa",
+  "league": "CP"
+ },
+ "Atlético de San Luis": {
+  "club": "Atlético San Luis",
+  "league": "MX"
+ },
+ "Bayer Leverkusen": {
+  "club": "Leverkusen",
+  "league": "BL"
+ },
+ "Bayern München": {
+  "club": "Bayern",
+  "league": "BL"
+ },
+ "Birmingham City": {
+  "club": "Birmingham",
+  "league": "CH"
+ },
+ "Bolton Wanderers": {
+  "club": "Bolton",
+  "league": "CH"
+ },
+ "Borussia Dortmund II": {
+  "club": "Dortmund II",
+  "league": "RG"
+ },
+ "Borussia Mönchengladbach": {
+  "club": "Mönchengladbach",
+  "league": "BL"
+ },
+ "Brighton & Hove Albion": {
+  "club": "Brighton",
+  "league": "PL"
+ },
+ "Brighton & Hove Albion U21": {
+  "club": "Brighton",
+  "league": "PL"
+ },
+ "CD Guadalajara Under 21": {
+  "club": "Chivas U21",
+  "league": "YT"
+ },
+ "CF América": {
+  "club": "Club América",
+  "league": "MX"
+ },
+ "CF Montréal": {
+  "club": "CF Montréal",
+  "league": "ML"
+ },
+ "Celtic": {
+  "club": "Celtic",
+  "league": "SC"
+ },
+ "Charlotte FC": {
+  "club": "Charlotte FC",
+  "league": "ML"
+ },
+ "Charlton Athletic": {
+  "club": "Charlton",
+  "league": "CH"
+ },
+ "Chelsea": {
+  "club": "Chelsea",
+  "league": "PL"
+ },
+ "Chicago Fire FC": {
+  "club": "Chicago Fire",
+  "league": "ML"
+ },
+ "Chivas": {
+  "club": "Chivas",
+  "league": "MX"
+ },
+ "Colorado Rapids": {
+  "club": "Colorado Rapids",
+  "league": "ML"
+ },
+ "Columbus Crew": {
+  "club": "Columbus Crew",
+  "league": "ML"
+ },
+ "Coventry City": {
+  "club": "Coventry",
+  "league": "PL"
+ },
+ "Crown Legacy FC": {
+  "club": "Crown Legacy",
+  "league": "NP"
+ },
+ "Cruz Azul": {
+  "club": "Cruz Azul",
+  "league": "MX"
+ },
+ "Crystal Palace": {
+  "club": "Crystal Palace",
+  "league": "PL"
+ },
+ "Derby County": {
+  "club": "Derby",
+  "league": "CH"
+ },
+ "Dundee FC": {
+  "club": "Dundee",
+  "league": "SC"
+ },
+ "Dynamo Moscow": {
+  "club": "Dinamo Moscow",
+  "league": "RU"
+ },
+ "Eintracht Frankfurt II": {
+  "club": "Frankfurt II",
+  "league": "RG"
+ },
+ "Eldense": {
+  "club": "Eldense",
+  "league": "E2"
+ },
+ "Elversberg": {
+  "club": "Elversberg",
+  "league": "BL"
+ },
+ "FC Cincinnati": {
+  "club": "FC Cincinnati",
+  "league": "ML"
+ },
+ "FC Dallas": {
+  "club": "FC Dallas",
+  "league": "ML"
+ },
+ "FC Juárez": {
+  "club": "Juárez",
+  "league": "MX"
+ },
+ "FC København": {
+  "club": "København",
+  "league": "DK"
+ },
+ "FC Porto": {
+  "club": "Porto",
+  "league": "PT"
+ },
+ "FC Utrecht": {
+  "club": "Utrecht",
+  "league": "ER"
+ },
+ "Fredrikstad": {
+  "club": "Fredrikstad",
+  "league": "NO"
+ },
+ "Fulham": {
+  "club": "Fulham",
+  "league": "PL"
+ },
+ "GAIS": {
+  "club": "GAIS",
+  "league": "SE"
+ },
+ "Genoa": {
+  "club": "Genoa",
+  "league": "SA"
+ },
+ "Holstein Kiel": {
+  "club": "Holstein Kiel",
+  "league": "G2"
+ },
+ "IFK Göteborg": {
+  "club": "IFK Göteborg",
+  "league": "SE"
+ },
+ "Inter Miami CF": {
+  "club": "Inter Miami",
+  "league": "ML"
+ },
+ "Inter Toronto FC": {
+  "club": "Inter Toronto",
+  "league": "CP"
+ },
+ "Juventus": {
+  "club": "Juventus",
+  "league": "SA"
+ },
+ "LA Galaxy": {
+  "club": "LA Galaxy",
+  "league": "ML"
+ },
+ "LASK": {
+  "club": "LASK",
+  "league": "AT"
+ },
+ "Leeds United": {
+  "club": "Leeds",
+  "league": "PL"
+ },
+ "Legia Warszawa": {
+  "club": "Legia Warsaw",
+  "league": "PO"
+ },
+ "León": {
+  "club": "León",
+  "league": "MX"
+ },
+ "Lokomotiv Moscow": {
+  "club": "Lokomotiv Moscow",
+  "league": "RU"
+ },
+ "Los Angeles FC": {
+  "club": "LAFC",
+  "league": "ML"
+ },
+ "Los Angeles FC II": {
+  "club": "LAFC 2",
+  "league": "NP"
+ },
+ "Lyngby": {
+  "club": "Lyngby",
+  "league": "DK"
+ },
+ "Lyon": {
+  "club": "Lyon",
+  "league": "L1"
+ },
+ "Mainz 05": {
+  "club": "Mainz",
+  "league": "BL"
+ },
+ "Marseille": {
+  "club": "Marseille",
+  "league": "L1"
+ },
+ "Middlesbrough": {
+  "club": "Middlesbrough",
+  "league": "CH"
+ },
+ "Milan": {
+  "club": "Milan",
+  "league": "SA"
+ },
+ "Minnesota United": {
+  "club": "Minnesota United",
+  "league": "ML"
+ },
+ "Monaco": {
+  "club": "Monaco",
+  "league": "L1"
+ },
+ "Monterrey": {
+  "club": "Monterrey",
+  "league": "MX"
+ },
+ "Motherwell": {
+  "club": "Motherwell",
+  "league": "SC"
+ },
+ "NAC Breda": {
+  "club": "NAC Breda",
+  "league": "N2"
+ },
+ "Nashville SC": {
+  "club": "Nashville SC",
+  "league": "ML"
+ },
+ "New England Revolution": {
+  "club": "New England",
+  "league": "ML"
+ },
+ "New York City FC": {
+  "club": "NYCFC",
+  "league": "ML"
+ },
+ "Nice": {
+  "club": "Nice",
+  "league": "L1"
+ },
+ "Norwich City": {
+  "club": "Norwich",
+  "league": "CH"
+ },
+ "Olympiacos": {
+  "club": "Olympiacos",
+  "league": "GR"
+ },
+ "Orlando City": {
+  "club": "Orlando City",
+  "league": "ML"
+ },
+ "Orlando City B": {
+  "club": "Orlando City B",
+  "league": "NP"
+ },
+ "Oțelul Galați": {
+  "club": "Oțelul Galați",
+  "league": "RO"
+ },
+ "PSV Eindhoven": {
+  "club": "PSV",
+  "league": "ER"
+ },
+ "Pachuca": {
+  "club": "Pachuca",
+  "league": "MX"
+ },
+ "Paderborn": {
+  "club": "Paderborn",
+  "league": "BL"
+ },
+ "Panathinaikos": {
+  "club": "Panathinaikos",
+  "league": "GR"
+ },
+ "Parma": {
+  "club": "Parma",
+  "league": "SA"
+ },
+ "Philadelphia Union": {
+  "club": "Philadelphia Union",
+  "league": "ML"
+ },
+ "Philadelphia Union II": {
+  "club": "Philadelphia Union II",
+  "league": "NP"
+ },
+ "Plymouth Argyle": {
+  "club": "Plymouth",
+  "league": "E3"
+ },
+ "Portland Timbers": {
+  "club": "Portland Timbers",
+  "league": "ML"
+ },
+ "Preston North End": {
+  "club": "Preston",
+  "league": "CH"
+ },
+ "Pumas": {
+  "club": "Pumas",
+  "league": "MX"
+ },
+ "Reading": {
+  "club": "Reading",
+  "league": "E3"
+ },
+ "Real Betis": {
+  "club": "Betis",
+  "league": "LL"
+ },
+ "Real Salt Lake": {
+  "club": "Real Salt Lake",
+  "league": "ML"
+ },
+ "Red Bull New York": {
+  "club": "New York Red Bulls",
+  "league": "ML"
+ },
+ "Rennes": {
+  "club": "Rennes",
+  "league": "L1"
+ },
+ "SGV Heilbronn-Freiberg": {
+  "club": "Heilbronn-Freiberg",
+  "league": "RG"
+ },
+ "Sacramento Republic FC": {
+  "club": "Sacramento Republic",
+  "league": "US"
+ },
+ "San Jose Earthquakes": {
+  "club": "San Jose Earthquakes",
+  "league": "ML"
+ },
+ "Santos Laguna": {
+  "club": "Santos Laguna",
+  "league": "MX"
+ },
+ "Santos Laguna Under 21": {
+  "club": "Santos Laguna U21",
+  "league": "YT"
+ },
+ "Sassuolo": {
+  "club": "Sassuolo",
+  "league": "SA"
+ },
+ "Seattle Sounders FC": {
+  "club": "Seattle Sounders",
+  "league": "ML"
+ },
+ "Southampton": {
+  "club": "Southampton",
+  "league": "CH"
+ },
+ "Sporting Kansas City": {
+  "club": "Sporting KC",
+  "league": "ML"
+ },
+ "St. Louis City": {
+  "club": "St. Louis City",
+  "league": "ML"
+ },
+ "Standard Liège": {
+  "club": "Standard Liège",
+  "league": "BE"
+ },
+ "Stoke City": {
+  "club": "Stoke",
+  "league": "CH"
+ },
+ "Strasbourg": {
+  "club": "Strasbourg",
+  "league": "L1"
+ },
+ "Swansea City": {
+  "club": "Swansea",
+  "league": "CH"
+ },
+ "Tigres": {
+  "club": "Tigres",
+  "league": "MX"
+ },
+ "Tijuana": {
+  "club": "Tijuana",
+  "league": "MX"
+ },
+ "Toluca": {
+  "club": "Toluca",
+  "league": "MX"
+ },
+ "Toronto FC": {
+  "club": "Toronto FC",
+  "league": "ML"
+ },
+ "Toronto FC II": {
+  "club": "Toronto FC II",
+  "league": "NP"
+ },
+ "Toulouse": {
+  "club": "Toulouse",
+  "league": "L1"
+ },
+ "United FC": {
+  "club": "United FC",
+  "league": "AE"
+ },
+ "Vancouver Whitecaps": {
+  "club": "Vancouver Whitecaps",
+  "league": "ML"
+ },
+ "Venezia": {
+  "club": "Venezia",
+  "league": "SA"
+ },
+ "VfL Osnabrück": {
+  "club": "Osnabrück",
+  "league": "G2"
+ },
+ "Villarreal": {
+  "club": "Villarreal",
+  "league": "LL"
+ },
+ "WSG Tirol": {
+  "club": "WSG Tirol",
+  "league": "AT"
+ },
+ "West Bromwich Albion": {
+  "club": "West Brom",
+  "league": "CH"
+ },
+ "West Ham United": {
+  "club": "West Ham",
+  "league": "CH"
+ },
+ "Wolverhampton Wanderers": {
+  "club": "Wolves",
+  "league": "CH"
+ }
+}
