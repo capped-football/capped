@@ -9,7 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 load = lambda f: json.load(open(os.path.join(HERE, f), encoding='utf-8'))
 
 # league code: (strength 0-1, league games played so far this season). Update the game counts each run.
-LG = {'PL': (1.0, 17), 'SA': (.92, 16), 'LL': (.92, 17), 'BL': (.92, 14), 'L1': (.85, 15), 'ER': (.68, 17), 'CH': (.60, 23),
+LG = {'PL': (1.0, 17), 'SA': (.92, 16), 'LL': (.92, 17), 'BL': (.92, 14), 'L1': (.85, 15), 'ER': (.68, 17), 'CH': (.55, 23),
       'MX': (.58, 17), 'SP': (.55, 15), 'ML': (.52, 20), 'RU': (.52, 18), 'SC': (.45, 18), 'DK': (.50, 18), 'GR': (.55, 15), 'PT': (.68, 15)}
 LEAGUE_NAME = {'PL': 'Premier League', 'SA': 'Serie A', 'LL': 'LaLiga', 'BL': 'Bundesliga', 'L1': 'Ligue 1', 'ER': 'Eredivisie',
                'CH': 'Championship', 'MX': 'Liga MX', 'SP': 'Saudi Pro League', 'ML': 'MLS', 'RU': 'Russian Premier League',
@@ -34,7 +34,7 @@ def score(p, f, club):
     parts = [(3, WC[0], WC[3]), (1.5, NF[0], NF[3]), (1, FF[0], FF[3]), (.75, NP[0], NP[1])]
     Wm = sum(w * m for w, m, _ in parts); Wr = sum(w * m for w, m, rt in parts if rt)
     Rn = sum(w * m * rt for w, m, rt in parts if rt) / Wr if Wr else 0
-    nq = cl((Rn + adj - 6.3) / 1.5) if Rn else .4; sh = Wm / (Wm + 800)
+    nq = cl((Rn + adj - 6.3) / 1.5) if Rn else .4; real = WC[0] + NF[0] + FF[0] + NP[0]; sh = real / (real + 600)   # confidence follows real minutes, not weighted ones
     prior = cl(q * L ** 1.5 / .75); natperf = 30 * (nq * sh + prior * (1 - sh)) * min(Wm / 1000, 1)
     stand = 8 * (.5 * min((NF[1] + NF[2] + FF[1] + FF[2]) / 3, 1) + .5 * (1 if WC[1] + WC[2] > 0 else 0))
     cap = 2 if p['name'] in CAPT else 0
