@@ -19,6 +19,11 @@
     const r = rm ? rt.reduce((s, m) => s + m.minutesPlayed * +m.ratingProps.rating, 0) / rm : 0;
     return [mins, pl.length, ms.filter(m => m.onBench && !m.minutesPlayed).length, +r.toFixed(2)];
   };
+  const mainPos = d => {
+    const ps = (d.positionDescription && d.positionDescription.positions) || [];
+    const m = ps.find(x => x.isMainPosition) || ps.slice().sort((x, y) => (y.occurences || 0) - (x.occurences || 0))[0];
+    return m && m.strPosShort ? m.strPosShort.label : '';
+  };
   const summarise = (p, d) => {
     const rm = d.recentMatches || [];
     const nat = rm.filter(m => m.teamName === TEAM[p.nat]), club = rm.filter(m => !Object.values(TEAM).includes(m.teamName));
@@ -37,22 +42,32 @@
       FF: agg(nat.filter(m => T(m) > FALL_START && m.leagueId === FRIENDLY_ID)),
       NP: [NP[0], NP[3]],
       lg: lg[0], latest: rm[0] ? T(rm[0]).slice(0, 10) : '',
+      pos: mainPos(d), born: d.birthDate && d.birthDate.utcTime ? +d.birthDate.utcTime.slice(0, 4) : 0,
+      team: d.primaryTeam ? d.primaryTeam.teamName : '',
     };
   };
+  const load = () => JSON.parse(localStorage.capped_pull || '{}');
   window.cappedPull = async (players, from = 0, to = players.length) => {
-    const rows = JSON.parse(localStorage.capped_pull || '{}'), errs = [];
+    const errs = [];
     for (const p of players.slice(from, to)) {
       try {
         const html = await (await fetch('/players/' + p.id)).text();
         const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
         if (!m) throw new Error('no page data');
-        rows[p.id] = summarise(p, JSON.parse(m[1]).props.pageProps.data);
-      } catch (e) { errs.push(p.name + ': ' + e.message); }
+        const rows = load(); rows[p.id] = summarise(p, JSON.parse(m[1]).props.pageProps.data);
+        localStorage.capped_pull = JSON.stringify(rows);
+      } catch (e) { errs.push(p.id + ' ' + p.name + ': ' + e.message); }
       await new Promise(r => setTimeout(r, 500));
     }
-    localStorage.capped_pull = JSON.stringify(rows);
-    return { stored: Object.keys(rows).length, errs };
+    localStorage.capped_errs = JSON.stringify(errs);
+    return { stored: Object.keys(load()).length, errs };
   };
-  window.cappedDump = () => JSON.stringify({ pulled: new Date().toISOString().slice(0, 10), rows: JSON.parse(localStorage.capped_pull || '{}') });
+  // For a long list: cappedStart(players) returns at once and keeps going; poll cappedProgress() until done is true.
+  window.cappedStart = players => { window.__capDone = false; localStorage.removeItem('capped_errs'); cappedPull(players).then(() => { window.__capDone = true; }); return 'started ' + players.length; };
+  window.cappedProgress = () => ({ stored: Object.keys(load()).length, done: !!window.__capDone, errs: JSON.parse(localStorage.capped_errs || '[]') });
+  window.cappedDump = () => JSON.stringify({ pulled: new Date().toISOString().slice(0, 10), rows: load() });
+  // Compact form, one line per player: id,Sm,Sr,L,Ym,Yr,form,WC*4,NF*4,FF*4,NPm,NPr|pos|born|team|league|latest
+  window.cappedCsv = (from = 0, to = 1e9) => Object.entries(load()).slice(from, to).map(([id, r]) =>
+    [id, ...r.S, r.L, ...r.Y, r.form, ...r.WC, ...r.NF, ...r.FF, ...r.NP].join(',') + '|' + [r.pos, r.born, r.team, r.lg, r.latest].join('|')).join('\n');
   window.cappedReset = () => { localStorage.removeItem('capped_pull'); return 'cleared'; };
 })();
