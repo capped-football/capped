@@ -20,7 +20,7 @@ LEAGUE_NAME = {'PL': 'Premier League', 'SA': 'Serie A', 'LL': 'LaLiga', 'BL': 'B
                'SE': 'Allsvenskan', 'NO': 'Eliteserien', 'N2': 'Eerste Divisie', 'E3': 'League One', 'RO': 'Romanian Liga I',
                'CY': 'Cypriot First Division', 'AE': 'UAE Pro League', 'US': 'USL Championship', 'CP': 'Canadian Premier League',
                'NP': 'MLS Next Pro', 'RG': 'Regionalliga', 'YT': 'Youth league'}
-ADJ = {'C': .2, 'B': .05, 'M': .1, 'A': 0, 'G': .22}   # rating adjustment by position group; G set so pool keepers average the same as outfield players
+ADJ = {'C': .06, 'B': .01, 'M': -.04, 'A': -.01, 'G': .14}   # from the pool: 7.09 (outfield average, 12-month rating, 900+ minutes) minus each group's average. Recompute when the pool changes a lot.
 POS = {'C': 'Centre back', 'B': 'Fullback', 'M': 'Midfielder', 'A': 'Attacker', 'G': 'Goalkeeper'}
 CAPT = {'Tyler Adams', 'Edson Álvarez', 'Alphonso Davies'}
 cl = lambda x: max(0, min(1, x))
