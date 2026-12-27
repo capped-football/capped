@@ -21,6 +21,8 @@ for line in open(sys.argv[1], encoding='utf-8').read().strip().split('\n'):
     if pid not in by_id: notes.append('not in players.json: %s (%s)' % (pid, team)); continue
     rows[str(pid)] = dict(S=[v[1], v[2]], L=v[3], Y=[v[4], v[5]], form=v[6], WC=v[7:11], NF=v[11:15], FF=v[15:19], NP=[v[19], v[20]])
     p = by_id[pid]
+    if pos: p['fmpos'] = pos
+    if born: p['born'] = int(born)
     if team not in teams: notes.append('unknown team for %s: %s (add it to teams.json and clubs.json)' % (p['name'], team)); continue
     t = teams[team]
     if t['club'] != p['club']:

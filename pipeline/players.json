@@ -6,7 +6,8 @@
   "pos": "M",
   "club": "New York Red Bulls",
   "league": "ML",
-  "born": 2009
+  "born": 2009,
+  "fmpos": "CM"
  },
  {
   "id": 1136097,
@@ -15,7 +16,8 @@
   "pos": "M",
   "club": "Middlesbrough",
   "league": "CH",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "DM"
  },
  {
   "id": 621882,
@@ -24,7 +26,8 @@
   "pos": "A",
   "club": "Club América",
   "league": "MX",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "RW"
  },
  {
   "id": 1338696,
@@ -33,7 +36,8 @@
   "pos": "B",
   "club": "Villarreal",
   "league": "LL",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "RB"
  },
  {
   "id": 1339585,
@@ -42,7 +46,8 @@
   "pos": "B",
   "club": "Minnesota United",
   "league": "ML",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "LB"
  },
  {
   "id": 662428,
@@ -51,7 +56,8 @@
   "pos": "B",
   "club": "Fulham",
   "league": "PL",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "LB"
  },
  {
   "id": 688271,
@@ -60,7 +66,8 @@
   "pos": "C",
   "club": "Celtic",
   "league": "SC",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "CB"
  },
  {
   "id": 1354177,
@@ -69,7 +76,8 @@
   "pos": "A",
   "club": "Parma",
   "league": "SA",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "RW"
  },
  {
   "id": 952322,
@@ -78,7 +86,8 @@
   "pos": "A",
   "club": "Leeds",
   "league": "PL",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "AM"
  },
  {
   "id": 1169991,
@@ -87,7 +96,8 @@
   "pos": "G",
   "club": "Nashville SC",
   "league": "ML",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "GK"
  },
  {
   "id": 933760,
@@ -96,7 +106,8 @@
   "pos": "A",
   "club": "Vancouver Whitecaps",
   "league": "ML",
-  "born": 1996
+  "born": 1996,
+  "fmpos": "ST"
  },
  {
   "id": 1303876,
@@ -105,7 +116,8 @@
   "pos": "M",
   "club": "New England",
   "league": "ML",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "DM"
  },
  {
   "id": 924446,
@@ -114,7 +126,8 @@
   "pos": "B",
   "club": "Rennes",
   "league": "L1",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "RB"
  },
  {
   "id": 1025942,
@@ -123,7 +136,8 @@
   "pos": "A",
   "club": "New York Red Bulls",
   "league": "ML",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "RW"
  },
  {
   "id": 1170744,
@@ -132,7 +146,8 @@
   "pos": "B",
   "club": "Preston",
   "league": "CH",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "LB"
  },
  {
   "id": 643589,
@@ -141,7 +156,8 @@
   "pos": "C",
   "club": "Celtic",
   "league": "SC",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "CB"
  },
  {
   "id": 1630736,
@@ -150,7 +166,8 @@
   "pos": "M",
   "club": "Philadelphia Union",
   "league": "ML",
-  "born": 2009
+  "born": 2009,
+  "fmpos": "RM"
  },
  {
   "id": 982745,
@@ -159,7 +176,8 @@
   "pos": "A",
   "club": "Charlton",
   "league": "CH",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "ST"
  },
  {
   "id": 1245998,
@@ -168,7 +186,8 @@
   "pos": "G",
   "club": "Chicago Fire",
   "league": "ML",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "GK"
  },
  {
   "id": 950829,
@@ -177,7 +196,8 @@
   "pos": "C",
   "club": "Crystal Palace",
   "league": "PL",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "CB"
  },
  {
   "id": 688295,
@@ -186,7 +206,8 @@
   "pos": "A",
   "club": "Milan",
   "league": "SA",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "ST"
  },
  {
   "id": 1288195,
@@ -195,7 +216,8 @@
   "pos": "A",
   "club": "Elversberg",
   "league": "BL",
-  "born": 2006
+  "born": 2006,
+  "fmpos": "LW"
  },
  {
   "id": 621946,
@@ -204,7 +226,8 @@
   "pos": "M",
   "club": "Seattle Sounders",
   "league": "ML",
-  "born": 1995
+  "born": 1995,
+  "fmpos": "DM"
  },
  {
   "id": 1363536,
@@ -213,7 +236,8 @@
   "pos": "A",
   "club": "St. Louis City",
   "league": "ML",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "ST"
  },
  {
   "id": 1439992,
@@ -222,7 +246,8 @@
   "pos": "C",
   "club": "San Jose Earthquakes",
   "league": "ML",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "CB"
  },
  {
   "id": 1529648,
@@ -231,7 +256,8 @@
   "pos": "G",
   "club": "Lyngby",
   "league": "DK",
-  "born": 2006
+  "born": 2006,
+  "fmpos": "GK"
  },
  {
   "id": 1252636,
@@ -240,7 +266,8 @@
   "pos": "A",
   "club": "Real Salt Lake",
   "league": "ML",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "AM"
  },
  {
   "id": 830601,
@@ -249,7 +276,8 @@
   "pos": "M",
   "club": "Toronto FC",
   "league": "ML",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "CM"
  },
  {
   "id": 1448108,
@@ -258,7 +286,8 @@
   "pos": "B",
   "club": "WSG Tirol",
   "league": "AT",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "RB"
  },
  {
   "id": 848008,
@@ -267,7 +296,8 @@
   "pos": "A",
   "club": "Vancouver Whitecaps",
   "league": "ML",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "RW"
  },
  {
   "id": 525133,
@@ -276,7 +306,8 @@
   "pos": "C",
   "club": "Panathinaikos",
   "league": "GR",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "CB"
  },
  {
   "id": 1448104,
@@ -285,7 +316,8 @@
   "pos": "C",
   "club": "New England",
   "league": "ML",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "CB"
  },
  {
   "id": 982677,
@@ -294,7 +326,8 @@
   "pos": "A",
   "club": "Monaco",
   "league": "L1",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "ST"
  },
  {
   "id": 1474341,
@@ -303,7 +336,8 @@
   "pos": "B",
   "club": "Philadelphia Union",
   "league": "ML",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "RB"
  },
  {
   "id": 1031220,
@@ -312,7 +346,8 @@
   "pos": "G",
   "club": "Chelsea",
   "league": "PL",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "GK"
  },
  {
   "id": 1746764,
@@ -321,7 +356,8 @@
   "pos": "A",
   "club": "Fredrikstad",
   "league": "NO",
-  "born": 2008
+  "born": 2008,
+  "fmpos": "RW"
  },
  {
   "id": 953995,
@@ -330,7 +366,8 @@
   "pos": "B",
   "club": "LASK",
   "league": "AT",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "LWB"
  },
  {
   "id": 1047586,
@@ -339,7 +376,8 @@
   "pos": "C",
   "club": "West Brom",
   "league": "CH",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "CB"
  },
  {
   "id": 924431,
@@ -348,7 +386,8 @@
   "pos": "M",
   "club": "Venezia",
   "league": "SA",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "CM"
  },
  {
   "id": 1071179,
@@ -357,7 +396,8 @@
   "pos": "A",
   "club": "Strasbourg",
   "league": "L1",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "AM"
  },
  {
   "id": 848268,
@@ -366,7 +406,8 @@
   "pos": "A",
   "club": "Coventry",
   "league": "PL",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "ST"
  },
  {
   "id": 880095,
@@ -375,7 +416,8 @@
   "pos": "C",
   "club": "NYCFC",
   "league": "ML",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "CB"
  },
  {
   "id": 825608,
@@ -384,7 +426,8 @@
   "pos": "A",
   "club": "Seattle Sounders",
   "league": "ML",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "RW"
  },
  {
   "id": 959696,
@@ -393,7 +436,8 @@
   "pos": "B",
   "club": "Mönchengladbach",
   "league": "BL",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "RWB"
  },
  {
   "id": 1136403,
@@ -402,7 +446,8 @@
   "pos": "B",
   "club": "Holstein Kiel",
   "league": "G2",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "LB"
  },
  {
   "id": 1173678,
@@ -411,7 +456,8 @@
   "pos": "M",
   "club": "Atlético Madrid",
   "league": "LL",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "CM"
  },
  {
   "id": 1171023,
@@ -420,7 +466,8 @@
   "pos": "B",
   "club": "Osnabrück",
   "league": "G2",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "LWB"
  },
  {
   "id": 848011,
@@ -429,7 +476,8 @@
   "pos": "A",
   "club": "Toronto FC",
   "league": "ML",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "ST"
  },
  {
   "id": 1252908,
@@ -438,7 +486,8 @@
   "pos": "C",
   "club": "New England",
   "league": "ML",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "CB"
  },
  {
   "id": 1489675,
@@ -447,7 +496,8 @@
   "pos": "A",
   "club": "New York Red Bulls",
   "league": "ML",
-  "born": 2008
+  "born": 2008,
+  "fmpos": "ST"
  },
  {
   "id": 1245693,
@@ -456,7 +506,8 @@
   "pos": "C",
   "club": "New York Red Bulls",
   "league": "ML",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "CB"
  },
  {
   "id": 1626138,
@@ -465,7 +516,8 @@
   "pos": "A",
   "club": "Orlando City B",
   "league": "NP",
-  "born": 2007
+  "born": 2007,
+  "fmpos": "ST"
  },
  {
   "id": 1136099,
@@ -474,7 +526,8 @@
   "pos": "A",
   "club": "Utrecht",
   "league": "ER",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "LW"
  },
  {
   "id": 1235086,
@@ -483,7 +536,8 @@
   "pos": "B",
   "club": "Birmingham",
   "league": "CH",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "LB"
  },
  {
   "id": 1677143,
@@ -492,7 +546,8 @@
   "pos": "B",
   "club": "Celtic",
   "league": "SC",
-  "born": 2008
+  "born": 2008,
+  "fmpos": "LB"
  },
  {
   "id": 921197,
@@ -501,7 +556,8 @@
   "pos": "M",
   "club": "Mainz",
   "league": "BL",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "CM"
  },
  {
   "id": 1515619,
@@ -510,7 +566,8 @@
   "pos": "A",
   "club": "FC Dallas",
   "league": "ML",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "ST"
  },
  {
   "id": 1617160,
@@ -519,7 +576,8 @@
   "pos": "B",
   "club": "Stoke",
   "league": "CH",
-  "born": 2006
+  "born": 2006,
+  "fmpos": "LB"
  },
  {
   "id": 1767542,
@@ -528,7 +586,8 @@
   "pos": "A",
   "club": "Philadelphia Union II",
   "league": "NP",
-  "born": 2009
+  "born": 2009,
+  "fmpos": "ST"
  },
  {
   "id": 1126058,
@@ -537,7 +596,8 @@
   "pos": "A",
   "club": "Leverkusen",
   "league": "BL",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "AM"
  },
  {
   "id": 924485,
@@ -546,7 +606,8 @@
   "pos": "C",
   "club": "Toulouse",
   "league": "L1",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "CB"
  },
  {
   "id": 1180280,
@@ -555,7 +616,8 @@
   "pos": "B",
   "club": "Standard Liège",
   "league": "BE",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "RB"
  },
  {
   "id": 1793881,
@@ -564,7 +626,8 @@
   "pos": "M",
   "club": "Frankfurt II",
   "league": "RG",
-  "born": 2007
+  "born": 2007,
+  "fmpos": "DM"
  },
  {
   "id": 1692797,
@@ -573,7 +636,8 @@
   "pos": "A",
   "club": "Dortmund II",
   "league": "RG",
-  "born": 2009
+  "born": 2009,
+  "fmpos": "LW"
  },
  {
   "id": 1026065,
@@ -582,7 +646,8 @@
   "pos": "G",
   "club": "NYCFC",
   "league": "ML",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "GK"
  },
  {
   "id": 729988,
@@ -591,7 +656,8 @@
   "pos": "G",
   "club": "New England",
   "league": "ML",
-  "born": 1994
+  "born": 1994,
+  "fmpos": "GK"
  },
  {
   "id": 1341159,
@@ -600,7 +666,8 @@
   "pos": "M",
   "club": "Charlotte FC",
   "league": "ML",
-  "born": 2006
+  "born": 2006,
+  "fmpos": "CM"
  },
  {
   "id": 1079040,
@@ -609,7 +676,8 @@
   "pos": "B",
   "club": "Santos Laguna",
   "league": "MX",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "RB"
  },
  {
   "id": 1348329,
@@ -618,7 +686,8 @@
   "pos": "M",
   "club": "Middlesbrough",
   "league": "CH",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "LM"
  },
  {
   "id": 825623,
@@ -627,7 +696,8 @@
   "pos": "C",
   "club": "FC Cincinnati",
   "league": "ML",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "CB"
  },
  {
   "id": 1078071,
@@ -636,7 +706,8 @@
   "pos": "C",
   "club": "Philadelphia Union",
   "league": "ML",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "CB"
  },
  {
   "id": 1517896,
@@ -645,7 +716,8 @@
   "pos": "C",
   "club": "Philadelphia Union",
   "league": "ML",
-  "born": 2007
+  "born": 2007,
+  "fmpos": "CB"
  },
  {
   "id": 1339609,
@@ -654,7 +726,8 @@
   "pos": "A",
   "club": "San Jose Earthquakes",
   "league": "ML",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "AM"
  },
  {
   "id": 1439804,
@@ -663,7 +736,8 @@
   "pos": "A",
   "club": "Crown Legacy",
   "league": "NP",
-  "born": 2008
+  "born": 2008,
+  "fmpos": "LW"
  },
  {
   "id": 1440042,
@@ -672,7 +746,8 @@
   "pos": "C",
   "club": "FC Dallas",
   "league": "ML",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "CB"
  },
  {
   "id": 1300906,
@@ -681,7 +756,8 @@
   "pos": "M",
   "club": "Sporting KC",
   "league": "ML",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "CM"
  },
  {
   "id": 1439800,
@@ -690,7 +766,8 @@
   "pos": "A",
   "club": "Derby",
   "league": "CH",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "ST"
  },
  {
   "id": 1083292,
@@ -699,7 +776,8 @@
   "pos": "G",
   "club": "Columbus Crew",
   "league": "ML",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "GK"
  },
  {
   "id": 1171008,
@@ -708,7 +786,8 @@
   "pos": "A",
   "club": "Colorado Rapids",
   "league": "ML",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "AM"
  },
  {
   "id": 1473789,
@@ -717,7 +796,8 @@
   "pos": "A",
   "club": "New England",
   "league": "ML",
-  "born": 2007
+  "born": 2007,
+  "fmpos": "LW"
  },
  {
   "id": 1171007,
@@ -726,7 +806,8 @@
   "pos": "M",
   "club": "Philadelphia Union",
   "league": "ML",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "RM"
  },
  {
   "id": 1190765,
@@ -735,7 +816,8 @@
   "pos": "B",
   "club": "Nashville SC",
   "league": "ML",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "LB"
  },
  {
   "id": 1036401,
@@ -744,7 +826,8 @@
   "pos": "A",
   "club": "PSV",
   "league": "ER",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "ST"
  },
  {
   "id": 1584565,
@@ -753,7 +836,8 @@
   "pos": "C",
   "club": "Legia Warsaw",
   "league": "PO",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "CB"
  },
  {
   "id": 1377897,
@@ -762,7 +846,8 @@
   "pos": "A",
   "club": "Middlesbrough",
   "league": "CH",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "AM"
  },
  {
   "id": 1337962,
@@ -771,7 +856,8 @@
   "pos": "G",
   "club": "FC Cincinnati",
   "league": "ML",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "GK"
  },
  {
   "id": 1188855,
@@ -780,7 +866,8 @@
   "pos": "A",
   "club": "LASK",
   "league": "AT",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "ST"
  },
  {
   "id": 1362492,
@@ -789,7 +876,8 @@
   "pos": "M",
   "club": "Paderborn",
   "league": "BL",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "DM"
  },
  {
   "id": 1338763,
@@ -798,7 +886,8 @@
   "pos": "C",
   "club": "Columbus Crew",
   "league": "ML",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "CB"
  },
  {
   "id": 1136096,
@@ -807,7 +896,8 @@
   "pos": "M",
   "club": "Middlesbrough",
   "league": "CH",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "DM"
  },
  {
   "id": 892816,
@@ -816,7 +906,8 @@
   "pos": "B",
   "club": "PSV",
   "league": "ER",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "RB"
  },
  {
   "id": 1529380,
@@ -825,7 +916,8 @@
   "pos": "M",
   "club": "Seattle Sounders",
   "league": "ML",
-  "born": 2007
+  "born": 2007,
+  "fmpos": "DM"
  },
  {
   "id": 1482266,
@@ -834,7 +926,8 @@
   "pos": "M",
   "club": "Columbus Crew",
   "league": "ML",
-  "born": 2006
+  "born": 2006,
+  "fmpos": "CM"
  },
  {
   "id": 1057433,
@@ -843,7 +936,8 @@
   "pos": "M",
   "club": "Lyon",
   "league": "L1",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "CM"
  },
  {
   "id": 1368139,
@@ -852,7 +946,8 @@
   "pos": "B",
   "club": "Vancouver Whitecaps",
   "league": "ML",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "LB"
  },
  {
   "id": 767793,
@@ -861,7 +956,8 @@
   "pos": "M",
   "club": "LAFC",
   "league": "ML",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "CM"
  },
  {
   "id": 889536,
@@ -870,7 +966,8 @@
   "pos": "B",
   "club": "Marseille",
   "league": "L1",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "RB"
  },
  {
   "id": 925326,
@@ -879,7 +976,8 @@
   "pos": "C",
   "club": "Vancouver Whitecaps",
   "league": "ML",
-  "born": 1996
+  "born": 1996,
+  "fmpos": "CB"
  },
  {
   "id": 729769,
@@ -888,7 +986,8 @@
   "pos": "M",
   "club": "Bournemouth",
   "league": "PL",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "DM"
  },
  {
   "id": 848266,
@@ -897,7 +996,8 @@
   "pos": "M",
   "club": "Juventus",
   "league": "SA",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "AM"
  },
  {
   "id": 1137272,
@@ -906,7 +1006,8 @@
   "pos": "M",
   "club": "Milan",
   "league": "SA",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "DM"
  },
  {
   "id": 533127,
@@ -915,7 +1016,8 @@
   "pos": "G",
   "club": "Colorado Rapids",
   "league": "ML",
-  "born": 1995
+  "born": 1995,
+  "fmpos": "GK"
  },
  {
   "id": 1455818,
@@ -924,7 +1026,8 @@
   "pos": "B",
   "club": "Crystal Palace",
   "league": "PL",
-  "born": 2007
+  "born": 2007,
+  "fmpos": "RWB"
  },
  {
   "id": 848049,
@@ -933,7 +1036,8 @@
   "pos": "M",
   "club": "Club América",
   "league": "MX",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "DM"
  },
  {
   "id": 1010407,
@@ -942,7 +1046,8 @@
   "pos": "C",
   "club": "Tijuana",
   "league": "MX",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "CB"
  },
  {
   "id": 1401997,
@@ -951,7 +1056,8 @@
   "pos": "G",
   "club": "Athletic Club",
   "league": "LL",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "GK"
  },
  {
   "id": 1010702,
@@ -960,7 +1066,8 @@
   "pos": "A",
   "club": "Club América",
   "league": "MX",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "AM"
  },
  {
   "id": 728365,
@@ -969,7 +1076,8 @@
   "pos": "A",
   "club": "Toluca",
   "league": "MX",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "LW"
  },
  {
   "id": 1510568,
@@ -978,7 +1086,8 @@
   "pos": "A",
   "club": "Pachuca",
   "league": "MX",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "RW"
  },
  {
   "id": 1456983,
@@ -987,7 +1096,8 @@
   "pos": "A",
   "club": "Olympiacos",
   "league": "GR",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "ST"
  },
  {
   "id": 1170238,
@@ -996,7 +1106,8 @@
   "pos": "A",
   "club": "Chivas",
   "league": "MX",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "AM"
  },
  {
   "id": 1112940,
@@ -1005,7 +1116,8 @@
   "pos": "B",
   "club": "Chivas",
   "league": "MX",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "LWB"
  },
  {
   "id": 751164,
@@ -1014,7 +1126,8 @@
   "pos": "G",
   "club": "Santos Laguna",
   "league": "MX",
-  "born": 1996
+  "born": 1996,
+  "fmpos": "GK"
  },
  {
   "id": 991005,
@@ -1023,7 +1136,8 @@
   "pos": "G",
   "club": "Pachuca",
   "league": "MX",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "GK"
  },
  {
   "id": 769593,
@@ -1032,7 +1146,8 @@
   "pos": "A",
   "club": "Cruz Azul",
   "league": "MX",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "AM"
  },
  {
   "id": 977404,
@@ -1041,7 +1156,8 @@
   "pos": "M",
   "club": "Pumas",
   "league": "MX",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "LM"
  },
  {
   "id": 664644,
@@ -1050,7 +1166,8 @@
   "pos": "C",
   "club": "Lokomotiv Moscow",
   "league": "RU",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "CB"
  },
  {
   "id": 1576897,
@@ -1059,7 +1176,8 @@
   "pos": "B",
   "club": "Club América",
   "league": "MX",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "RB"
  },
  {
   "id": 1347199,
@@ -1068,7 +1186,8 @@
   "pos": "M",
   "club": "Juárez",
   "league": "MX",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "DM"
  },
  {
   "id": 1169763,
@@ -1077,7 +1196,8 @@
   "pos": "C",
   "club": "Chivas",
   "league": "MX",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "CB"
  },
  {
   "id": 828972,
@@ -1086,7 +1206,8 @@
   "pos": "A",
   "club": "Tigres",
   "league": "MX",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "RW"
  },
  {
   "id": 783505,
@@ -1095,7 +1216,8 @@
   "pos": "M",
   "club": "West Ham",
   "league": "CH",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "DM"
  },
  {
   "id": 1428481,
@@ -1104,7 +1226,8 @@
   "pos": "C",
   "club": "Atlético San Luis",
   "league": "MX",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "CB"
  },
  {
   "id": 927365,
@@ -1113,7 +1236,8 @@
   "pos": "A",
   "club": "Chivas",
   "league": "MX",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "AM"
  },
  {
   "id": 1502909,
@@ -1122,7 +1246,8 @@
   "pos": "M",
   "club": "Atlas",
   "league": "MX",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "DM"
  },
  {
   "id": 1353113,
@@ -1131,7 +1256,8 @@
   "pos": "C",
   "club": "Toluca",
   "league": "MX",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "CB"
  },
  {
   "id": 1110661,
@@ -1140,7 +1266,8 @@
   "pos": "M",
   "club": "Monterrey",
   "league": "MX",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "DM"
  },
  {
   "id": 743536,
@@ -1149,7 +1276,8 @@
   "pos": "A",
   "club": "Inter Miami",
   "league": "ML",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "ST"
  },
  {
   "id": 1670377,
@@ -1158,7 +1286,8 @@
   "pos": "M",
   "club": "Tijuana",
   "league": "MX",
-  "born": 2008
+  "born": 2008,
+  "fmpos": "AM"
  },
  {
   "id": 558539,
@@ -1167,7 +1296,8 @@
   "pos": "A",
   "club": "Tigres",
   "league": "MX",
-  "born": 1995
+  "born": 1995,
+  "fmpos": "ST"
  },
  {
   "id": 1926960,
@@ -1176,7 +1306,8 @@
   "pos": "M",
   "club": "Tigres",
   "league": "MX",
-  "born": 2007
+  "born": 2007,
+  "fmpos": "DM"
  },
  {
   "id": 521210,
@@ -1185,7 +1316,8 @@
   "pos": "A",
   "club": "LA Galaxy",
   "league": "ML",
-  "born": 1995
+  "born": 1995,
+  "fmpos": "LW"
  },
  {
   "id": 1603101,
@@ -1194,7 +1326,8 @@
   "pos": "B",
   "club": "Chivas",
   "league": "MX",
-  "born": 2007
+  "born": 2007,
+  "fmpos": "LWB"
  },
  {
   "id": 1513010,
@@ -1203,7 +1336,8 @@
   "pos": "M",
   "club": "Monterrey",
   "league": "MX",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "DM"
  },
  {
   "id": 1197375,
@@ -1212,7 +1346,8 @@
   "pos": "A",
   "club": "Club América",
   "league": "MX",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "RW"
  },
  {
   "id": 1074586,
@@ -1221,7 +1356,8 @@
   "pos": "C",
   "club": "Club América",
   "league": "MX",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "CB"
  },
  {
   "id": 766853,
@@ -1230,7 +1366,8 @@
   "pos": "A",
   "club": "Juárez",
   "league": "MX",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "RW"
  },
  {
   "id": 1125498,
@@ -1239,7 +1376,8 @@
   "pos": "M",
   "club": "Cruz Azul",
   "league": "MX",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "DM"
  },
  {
   "id": 882469,
@@ -1248,7 +1386,8 @@
   "pos": "C",
   "club": "Tigres",
   "league": "MX",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "CB"
  },
  {
   "id": 597976,
@@ -1257,7 +1396,8 @@
   "pos": "B",
   "club": "Toluca",
   "league": "MX",
-  "born": 1994
+  "born": 1994,
+  "fmpos": "LB"
  },
  {
   "id": 1075104,
@@ -1266,7 +1406,8 @@
   "pos": "B",
   "club": "Tigres",
   "league": "MX",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "RB"
  },
  {
   "id": 1249286,
@@ -1275,7 +1416,8 @@
   "pos": "C",
   "club": "Cruz Azul",
   "league": "MX",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "CB"
  },
  {
   "id": 914103,
@@ -1284,7 +1426,8 @@
   "pos": "C",
   "club": "Genoa",
   "league": "SA",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "CB"
  },
  {
   "id": 1171126,
@@ -1293,7 +1436,8 @@
   "pos": "A",
   "club": "Chivas",
   "league": "MX",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "AM"
  },
  {
   "id": 1306870,
@@ -1302,7 +1446,8 @@
   "pos": "A",
   "club": "New York Red Bulls",
   "league": "ML",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "LW"
  },
  {
   "id": 727586,
@@ -1311,7 +1456,8 @@
   "pos": "B",
   "club": "Atlas",
   "league": "MX",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "RB"
  },
  {
   "id": 324432,
@@ -1320,7 +1466,8 @@
   "pos": "G",
   "club": "Tijuana",
   "league": "MX",
-  "born": 1992
+  "born": 1992,
+  "fmpos": "GK"
  },
  {
   "id": 1910396,
@@ -1329,7 +1476,8 @@
   "pos": "B",
   "club": "Santos Laguna U21",
   "league": "YT",
-  "born": 2007
+  "born": 2007,
+  "fmpos": "RB"
  },
  {
   "id": 1027447,
@@ -1338,7 +1486,8 @@
   "pos": "B",
   "club": "Bournemouth",
   "league": "PL",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "RB"
  },
  {
   "id": 720560,
@@ -1347,7 +1496,8 @@
   "pos": "A",
   "club": "Al Qadsiah",
   "league": "SP",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "ST"
  },
  {
   "id": 951049,
@@ -1356,7 +1506,8 @@
   "pos": "A",
   "club": "Chivas",
   "league": "MX",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "AM"
  },
  {
   "id": 924737,
@@ -1365,7 +1516,8 @@
   "pos": "B",
   "club": "Club América",
   "league": "MX",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "RB"
  },
  {
   "id": 527616,
@@ -1374,7 +1526,8 @@
   "pos": "M",
   "club": "Dinamo Moscow",
   "league": "RU",
-  "born": 1996
+  "born": 1996,
+  "fmpos": "CM"
  },
  {
   "id": 724529,
@@ -1383,7 +1536,8 @@
   "pos": "G",
   "club": "Club América",
   "league": "MX",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "GK"
  },
  {
   "id": 1222037,
@@ -1392,7 +1546,8 @@
   "pos": "M",
   "club": "Chivas",
   "league": "MX",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "DM"
  },
  {
   "id": 921174,
@@ -1401,7 +1556,8 @@
   "pos": "M",
   "club": "Chivas",
   "league": "MX",
-  "born": 1995
+  "born": 1995,
+  "fmpos": "CB"
  },
  {
   "id": 950681,
@@ -1410,7 +1566,8 @@
   "pos": "M",
   "club": "Toluca",
   "league": "MX",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "DM"
  },
  {
   "id": 1432212,
@@ -1419,7 +1576,8 @@
   "pos": "B",
   "club": "AZ",
   "league": "ER",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "LB"
  },
  {
   "id": 1254394,
@@ -1428,7 +1586,8 @@
   "pos": "M",
   "club": "Atlético Madrid",
   "league": "LL",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "CM"
  },
  {
   "id": 559986,
@@ -1437,7 +1596,8 @@
   "pos": "M",
   "club": "Monterrey",
   "league": "MX",
-  "born": 1996
+  "born": 1996,
+  "fmpos": "DM"
  },
  {
   "id": 1085776,
@@ -1446,7 +1606,8 @@
   "pos": "C",
   "club": "Club América",
   "league": "MX",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "CB"
  },
  {
   "id": 292313,
@@ -1455,7 +1616,8 @@
   "pos": "A",
   "club": "Wolves",
   "league": "CH",
-  "born": 1991
+  "born": 1991,
+  "fmpos": "ST"
  },
  {
   "id": 1227878,
@@ -1464,7 +1626,8 @@
   "pos": "G",
   "club": "Chivas",
   "league": "MX",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "GK"
  },
  {
   "id": 942980,
@@ -1473,7 +1636,8 @@
   "pos": "B",
   "club": "Chivas",
   "league": "MX",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "RWB"
  },
  {
   "id": 720737,
@@ -1482,7 +1646,8 @@
   "pos": "A",
   "club": "Chivas",
   "league": "MX",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "AM"
  },
  {
   "id": 1244640,
@@ -1491,7 +1656,8 @@
   "pos": "B",
   "club": "København",
   "league": "DK",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "RWB"
  },
  {
   "id": 954092,
@@ -1500,7 +1666,8 @@
   "pos": "A",
   "club": "Porto",
   "league": "PT",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "ST"
  },
  {
   "id": 1786010,
@@ -1509,7 +1676,8 @@
   "pos": "A",
   "club": "Chivas",
   "league": "MX",
-  "born": 2007
+  "born": 2007,
+  "fmpos": "ST"
  },
  {
   "id": 1128493,
@@ -1518,7 +1686,8 @@
   "pos": "C",
   "club": "Monterrey",
   "league": "MX",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "CB"
  },
  {
   "id": 2286861,
@@ -1527,7 +1696,8 @@
   "pos": "C",
   "club": "Chivas U21",
   "league": "YT",
-  "born": 2007
+  "born": 2007,
+  "fmpos": "CB"
  },
  {
   "id": 895954,
@@ -1536,7 +1706,8 @@
   "pos": "M",
   "club": "Betis",
   "league": "LL",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "CM"
  },
  {
   "id": 215428,
@@ -1545,7 +1716,8 @@
   "pos": "A",
   "club": "Chivas",
   "league": "MX",
-  "born": 1991
+  "born": 1991,
+  "fmpos": "ST"
  },
  {
   "id": 772320,
@@ -1554,7 +1726,8 @@
   "pos": "M",
   "club": "Club América",
   "league": "MX",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "DM"
  },
  {
   "id": 971628,
@@ -1563,7 +1736,8 @@
   "pos": "M",
   "club": "Cruz Azul",
   "league": "MX",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "CB"
  },
  {
   "id": 1339704,
@@ -1572,7 +1746,8 @@
   "pos": "G",
   "club": "León",
   "league": "MX",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "GK"
  },
  {
   "id": 789598,
@@ -1581,7 +1756,8 @@
   "pos": "C",
   "club": "Middlesbrough",
   "league": "CH",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "CB"
  },
  {
   "id": 1359536,
@@ -1590,7 +1766,8 @@
   "pos": "A",
   "club": "Norwich",
   "league": "CH",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "LW"
  },
  {
   "id": 1055426,
@@ -1599,7 +1776,8 @@
   "pos": "B",
   "club": "Celtic",
   "league": "SC",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "RB"
  },
  {
   "id": 751202,
@@ -1608,7 +1786,8 @@
   "pos": "B",
   "club": "Bayern",
   "league": "BL",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "LB"
  },
  {
   "id": 1370500,
@@ -1617,7 +1796,8 @@
   "pos": "A",
   "club": "Plymouth",
   "league": "E3",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "ST"
  },
  {
   "id": 1079216,
@@ -1626,7 +1806,8 @@
   "pos": "A",
   "club": "NAC Breda",
   "league": "N2",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "LW"
  },
  {
   "id": 544312,
@@ -1635,7 +1816,8 @@
   "pos": "A",
   "club": "Southampton",
   "league": "CH",
-  "born": 1995
+  "born": 1995,
+  "fmpos": "ST"
  },
  {
   "id": 1253827,
@@ -1644,7 +1826,8 @@
   "pos": "A",
   "club": "Bournemouth",
   "league": "PL",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "ST"
  },
  {
   "id": 1026105,
@@ -1653,7 +1836,8 @@
   "pos": "G",
   "club": "Inter Miami",
   "league": "ML",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "GK"
  },
  {
   "id": 1338703,
@@ -1662,7 +1846,8 @@
   "pos": "B",
   "club": "AVS",
   "league": "PT",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "RWB"
  },
  {
   "id": 847629,
@@ -1671,7 +1856,8 @@
   "pos": "C",
   "club": "Marseille",
   "league": "L1",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "CB"
  },
  {
   "id": 1458013,
@@ -1680,7 +1866,8 @@
   "pos": "A",
   "club": "United FC",
   "league": "AE",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "ST"
  },
  {
   "id": 857383,
@@ -1689,7 +1876,8 @@
   "pos": "B",
   "club": "Oțelul Galați",
   "league": "RO",
-  "born": 1994
+  "born": 1994,
+  "fmpos": "RB"
  },
  {
   "id": 759823,
@@ -1698,7 +1886,8 @@
   "pos": "A",
   "club": "Apollon Limassol",
   "league": "CY",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "ST"
  },
  {
   "id": 1288119,
@@ -1707,7 +1896,8 @@
   "pos": "M",
   "club": "Sassuolo",
   "league": "SA",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "CM"
  },
  {
   "id": 1106866,
@@ -1716,7 +1906,8 @@
   "pos": "A",
   "club": "Toulouse",
   "league": "L1",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "ST"
  },
  {
   "id": 1023943,
@@ -1725,7 +1916,8 @@
   "pos": "A",
   "club": "LAFC",
   "league": "ML",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "RW"
  },
  {
   "id": 1082103,
@@ -1734,7 +1926,8 @@
   "pos": "B",
   "club": "New York Red Bulls",
   "league": "ML",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "RB"
  },
  {
   "id": 878311,
@@ -1743,7 +1936,8 @@
   "pos": "G",
   "club": "Portland Timbers",
   "league": "ML",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "GK"
  },
  {
   "id": 1524014,
@@ -1752,7 +1946,8 @@
   "pos": "C",
   "club": "Motherwell",
   "league": "SC",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "CB"
  },
  {
   "id": 1649302,
@@ -1761,7 +1956,8 @@
   "pos": "G",
   "club": "Atlanta United 2",
   "league": "NP",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "GK"
  },
  {
   "id": 1082106,
@@ -1770,7 +1966,8 @@
   "pos": "A",
   "club": "Bolton",
   "league": "CH",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "LW"
  },
  {
   "id": 1610145,
@@ -1779,7 +1976,8 @@
   "pos": "A",
   "club": "Vancouver Whitecaps",
   "league": "ML",
-  "born": 2006
+  "born": 2006,
+  "fmpos": "RW"
  },
  {
   "id": 1100258,
@@ -1788,7 +1986,8 @@
   "pos": "C",
   "club": "Portland Timbers",
   "league": "ML",
-  "born": 1996
+  "born": 1996,
+  "fmpos": "CB"
  },
  {
   "id": 939569,
@@ -1797,7 +1996,8 @@
   "pos": "A",
   "club": "Atlético Madrid",
   "league": "LL",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "ST"
  },
  {
   "id": 432605,
@@ -1806,7 +2006,8 @@
   "pos": "M",
   "club": "Toronto FC",
   "league": "ML",
-  "born": 1992
+  "born": 1992,
+  "fmpos": "DM"
  },
  {
   "id": 1168602,
@@ -1815,7 +2016,8 @@
   "pos": "G",
   "club": "FC Dallas",
   "league": "ML",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "GK"
  },
  {
   "id": 1283073,
@@ -1824,7 +2026,8 @@
   "pos": "M",
   "club": "Eldense",
   "league": "E2",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "DM"
  },
  {
   "id": 1027412,
@@ -1833,7 +2036,8 @@
   "pos": "C",
   "club": "Portland Timbers",
   "league": "ML",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "CB"
  },
  {
   "id": 1261310,
@@ -1842,7 +2046,8 @@
   "pos": "B",
   "club": "Colorado Rapids",
   "league": "ML",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "RB"
  },
  {
   "id": 1338278,
@@ -1851,7 +2056,8 @@
   "pos": "A",
   "club": "Vancouver Whitecaps",
   "league": "ML",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "RW"
  },
  {
   "id": 1346870,
@@ -1860,7 +2066,8 @@
   "pos": "C",
   "club": "St. Louis City",
   "league": "ML",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "CB"
  },
  {
   "id": 1504606,
@@ -1869,7 +2076,8 @@
   "pos": "C",
   "club": "Toronto FC II",
   "league": "NP",
-  "born": 2006
+  "born": 2006,
+  "fmpos": "CB"
  },
  {
   "id": 759507,
@@ -1878,7 +2086,8 @@
   "pos": "M",
   "club": "Reading",
   "league": "E3",
-  "born": 1998
+  "born": 1998,
+  "fmpos": "DM"
  },
  {
   "id": 932308,
@@ -1887,7 +2096,8 @@
   "pos": "A",
   "club": "Birmingham",
   "league": "CH",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "LW"
  },
  {
   "id": 1399943,
@@ -1896,7 +2106,8 @@
   "pos": "C",
   "club": "Real Salt Lake",
   "league": "ML",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "CB"
  },
  {
   "id": 1037553,
@@ -1905,7 +2116,8 @@
   "pos": "B",
   "club": "CF Montréal",
   "league": "ML",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "LB"
  },
  {
   "id": 1338704,
@@ -1914,7 +2126,8 @@
   "pos": "G",
   "club": "Toronto FC",
   "league": "ML",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "GK"
  },
  {
   "id": 1778338,
@@ -1923,7 +2136,8 @@
   "pos": "A",
   "club": "Toronto FC",
   "league": "ML",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "RW"
  },
  {
   "id": 1186513,
@@ -1932,7 +2146,8 @@
   "pos": "A",
   "club": "Tigres",
   "league": "MX",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "LW"
  },
  {
   "id": 1740150,
@@ -1941,7 +2156,8 @@
   "pos": "A",
   "club": "LAFC 2",
   "league": "NP",
-  "born": 2008
+  "born": 2008,
+  "fmpos": "ST"
  },
  {
   "id": 632748,
@@ -1950,7 +2166,8 @@
   "pos": "M",
   "club": "Sacramento Republic",
   "league": "US",
-  "born": 1994
+  "born": 1994,
+  "fmpos": "DM"
  },
  {
   "id": 943428,
@@ -1959,7 +2176,8 @@
   "pos": "M",
   "club": "LAFC",
   "league": "ML",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "CM"
  },
  {
   "id": 1371772,
@@ -1968,7 +2186,8 @@
   "pos": "B",
   "club": "GAIS",
   "league": "SE",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "LB"
  },
  {
   "id": 464919,
@@ -1977,7 +2196,8 @@
   "pos": "G",
   "club": "Orlando City",
   "league": "ML",
-  "born": 1994
+  "born": 1994,
+  "fmpos": "GK"
  },
  {
   "id": 1194635,
@@ -1986,7 +2206,8 @@
   "pos": "M",
   "club": "Columbus Crew",
   "league": "ML",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "RM"
  },
  {
   "id": 1440009,
@@ -1995,7 +2216,8 @@
   "pos": "C",
   "club": "Nice",
   "league": "L1",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "CB"
  },
  {
   "id": 1216798,
@@ -2004,7 +2226,8 @@
   "pos": "M",
   "club": "Villarreal",
   "league": "LL",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "DM"
  },
  {
   "id": 1494508,
@@ -2013,7 +2236,8 @@
   "pos": "B",
   "club": "Toulouse",
   "league": "L1",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "RB"
  },
  {
   "id": 1541405,
@@ -2022,7 +2246,8 @@
   "pos": "C",
   "club": "Atlético Ottawa",
   "league": "CP",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "CB"
  },
  {
   "id": 1415372,
@@ -2031,7 +2256,8 @@
   "pos": "G",
   "club": "Dundee",
   "league": "SC",
-  "born": 2003
+  "born": 2003,
+  "fmpos": "GK"
  },
  {
   "id": 1252132,
@@ -2040,7 +2266,8 @@
   "pos": "A",
   "club": "Brighton",
   "league": "PL",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "ST"
  },
  {
   "id": 664764,
@@ -2049,7 +2276,8 @@
   "pos": "B",
   "club": "Toronto FC",
   "league": "ML",
-  "born": 1995
+  "born": 1995,
+  "fmpos": "LB"
  },
  {
   "id": 1082109,
@@ -2058,7 +2286,8 @@
   "pos": "C",
   "club": "Vancouver Whitecaps",
   "league": "ML",
-  "born": 2002
+  "born": 2002,
+  "fmpos": "CB"
  },
  {
   "id": 1685596,
@@ -2067,7 +2296,8 @@
   "pos": "A",
   "club": "Vancouver Whitecaps",
   "league": "ML",
-  "born": 2007
+  "born": 2007,
+  "fmpos": "ST"
  },
  {
   "id": 729506,
@@ -2076,7 +2306,8 @@
   "pos": "B",
   "club": "Toronto FC",
   "league": "ML",
-  "born": 1995
+  "born": 1995,
+  "fmpos": "LB"
  },
  {
   "id": 498143,
@@ -2085,7 +2316,8 @@
   "pos": "B",
   "club": "Vancouver Whitecaps",
   "league": "ML",
-  "born": 1995
+  "born": 1995,
+  "fmpos": "LB"
  },
  {
   "id": 330470,
@@ -2094,7 +2326,8 @@
   "pos": "M",
   "club": "CF Montréal",
   "league": "ML",
-  "born": 1994
+  "born": 1994,
+  "fmpos": "CM"
  },
  {
   "id": 1607678,
@@ -2103,7 +2336,8 @@
   "pos": "A",
   "club": "Pumas",
   "league": "MX",
-  "born": 2005
+  "born": 2005,
+  "fmpos": "ST"
  },
  {
   "id": 951247,
@@ -2112,7 +2346,8 @@
   "pos": "B",
   "club": "Heilbronn-Freiberg",
   "league": "RG",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "LB"
  },
  {
   "id": 1660444,
@@ -2121,7 +2356,8 @@
   "pos": "A",
   "club": "Inter Toronto",
   "league": "CP",
-  "born": 2008
+  "born": 2008,
+  "fmpos": "RW"
  },
  {
   "id": 1439990,
@@ -2130,7 +2366,8 @@
   "pos": "A",
   "club": "Sporting KC",
   "league": "ML",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "ST"
  },
  {
   "id": 816223,
@@ -2139,7 +2376,8 @@
   "pos": "M",
   "club": "Swansea",
   "league": "CH",
-  "born": 1996
+  "born": 1996,
+  "fmpos": "CM"
  },
  {
   "id": 1026135,
@@ -2148,7 +2386,8 @@
   "pos": "A",
   "club": "Villarreal",
   "league": "LL",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "RM"
  },
  {
   "id": 1338740,
@@ -2157,7 +2396,8 @@
   "pos": "A",
   "club": "Villarreal",
   "league": "LL",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "ST"
  },
  {
   "id": 942893,
@@ -2166,7 +2406,8 @@
   "pos": "A",
   "club": "Bolton",
   "league": "CH",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "ST"
  },
  {
   "id": 1031221,
@@ -2175,7 +2416,8 @@
   "pos": "G",
   "club": "LAFC",
   "league": "ML",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "GK"
  },
  {
   "id": 1499811,
@@ -2184,7 +2426,8 @@
   "pos": "A",
   "club": "IFK Göteborg",
   "league": "SE",
-  "born": 2004
+  "born": 2004,
+  "fmpos": "ST"
  },
  {
   "id": 815080,
@@ -2193,7 +2436,8 @@
   "pos": "G",
   "club": "Brighton",
   "league": "PL",
-  "born": 2000
+  "born": 2000,
+  "fmpos": "GK"
  },
  {
   "id": 1268808,
@@ -2202,7 +2446,8 @@
   "pos": "M",
   "club": "CF Montréal",
   "league": "ML",
-  "born": 2001
+  "born": 2001,
+  "fmpos": "CM"
  },
  {
   "id": 1167796,
@@ -2211,7 +2456,8 @@
   "pos": "C",
   "club": "Portland Timbers",
   "league": "ML",
-  "born": 1997
+  "born": 1997,
+  "fmpos": "CB"
  },
  {
   "id": 1023070,
@@ -2220,6 +2466,7 @@
   "pos": "M",
   "club": "Sporting KC",
   "league": "ML",
-  "born": 1999
+  "born": 1999,
+  "fmpos": "CM"
  }
 ]

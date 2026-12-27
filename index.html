@@ -21,175 +21,172 @@
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 "IBM Plex Mono",Menlo,monospace}
-.wrap{max-width:1120px;margin:0 auto;padding:0 28px 96px}
+.wrap{max-width:1176px;margin:0 auto;padding:0 28px 56px}
 .anton{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1;letter-spacing:.02em}
-header{display:flex;justify-content:space-between;align-items:flex-end;padding:36px 0 18px;border-bottom:3px solid var(--ink)}
-header .anton{font-size:46px}
-header nav a{margin-left:22px}
 a{color:inherit;text-underline-offset:3px}
-.lede{max-width:640px;margin:34px 0 8px;font-size:17px}
-.stamp{color:var(--soft);margin:0 0 44px}
-h2{font:inherit;font-weight:500;font-size:15px;margin:72px 0 0;padding-top:14px;border-top:3px solid var(--ink)}
-h2+p{color:var(--soft);margin:4px 0 22px;max-width:640px}
-.three{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
-.code{font-size:clamp(84px,11.5vw,142px);margin:0 0 14px -3px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:30px 0 14px;border-bottom:3px solid var(--ink)}
+header .anton{font-size:46px;text-decoration:none}
+header nav{display:flex;gap:22px;align-items:baseline}
+.date{color:var(--soft)}
+.bar{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline;margin:18px 0 0}
+.bar button,.more,.cmp{padding:0;border:0;background:none;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.bar button[aria-pressed=true]{text-decoration:none;font-weight:500;box-shadow:0 3px 0 var(--ink)}
+.nats{display:none}
+h2{font:inherit;font-weight:500;margin:56px 0 8px;padding-top:12px;border-top:3px solid var(--ink)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;margin-top:26px}
+.code{font-size:clamp(72px,8.4vw,104px);letter-spacing:.01em;margin:0 0 10px -2px}
 ol{list-style:none;margin:0;padding:0}
-.row{display:grid;grid-template-columns:2.2em 1fr auto;align-items:baseline;width:100%;padding:7px 0;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.row{display:grid;grid-template-columns:2.2em auto minmax(0,1fr) auto;column-gap:10px;align-items:baseline;width:100%;padding:6px 0;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.reg .row{grid-template-columns:2.2em 3em auto minmax(0,1fr) auto}
 .row:hover .nm,.row[aria-expanded=true] .nm{text-decoration:underline;text-underline-offset:3px}
-.row:focus-visible,select:focus-visible,.more:focus-visible,.cmp:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.rk{color:var(--soft)}
+.row:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.rk,.mt{color:var(--soft)}
+.nm{white-space:nowrap}
+.mt{font-size:13px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sc{font-weight:500;position:relative;z-index:0;padding:0 4px}
 .top .sc::before{content:"";position:absolute;z-index:-1;inset:1px -5px 0;background:var(--hi);transform:rotate(-3deg) skewX(-8deg)}
-.reg .row{grid-template-columns:2.2em 3.2em 1fr auto}
-.reg .cl{display:none;color:var(--soft)}
-.more,.cmp{margin-top:14px;padding:0;border:0;background:none;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.note{padding:12px 0 18px 2.2em;border-bottom:1px solid var(--line)}
+.more{margin-top:12px}
+.none{color:var(--soft);padding:6px 0}
+.note{padding:10px 0 16px 2.2em;border-bottom:1px solid var(--line)}
 .note p{margin:0 0 10px;color:var(--soft)}
-.parts{display:grid;grid-template-columns:auto 1fr auto;gap:5px 12px;align-items:center;margin:0 0 4px}
+.parts{display:grid;grid-template-columns:auto 1fr auto;gap:5px 12px;align-items:center;margin:0 0 6px}
 .parts .hd{grid-column:1/-1;font-weight:500;margin-top:8px;display:flex;justify-content:space-between}
-.bar{height:2px;background:var(--line);position:relative;min-width:40px}
-.bar i{position:absolute;left:0;top:-2px;height:6px;background:var(--ink)}
 .parts span:nth-child(3n+1){white-space:nowrap}
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.bar2{height:2px;background:var(--line);position:relative;min-width:40px}
+.bar2 i{position:absolute;left:0;top:-2px;height:6px;background:var(--ink)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:44px}
 select{width:100%;padding:8px 6px;border:0;border-bottom:2px solid var(--ink);border-radius:0;background:none;font:inherit;color:inherit}
-.vs .big{font-size:84px;margin:18px 0 2px}
-.vs .who{margin:0 0 6px;color:var(--soft)}
-.method{max-width:680px}
-.method dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin:0 0 20px}
-.method dt{font-weight:500}.method dd{margin:0}
-.method p{margin:0 0 14px}
-footer{margin-top:80px;padding-top:14px;border-top:1px solid var(--line);color:var(--soft)}
-@media (min-width:760px){.reg .row{grid-template-columns:2.2em 3.2em 1fr 1fr auto}.reg .cl{display:block}.reg .note{padding-left:5.4em}}
+.vs .tot{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0 2px}
+.vs .tot b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;line-height:1}
+.vs .tot span{color:var(--soft)}
+.prose{max-width:680px;margin-top:30px}
+.prose dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin:0 0 20px}
+.prose dt{font-weight:500}.prose dd{margin:0}
+.prose p{margin:0 0 14px}
+footer{margin-top:56px;padding-top:12px;border-top:1px solid var(--line);color:var(--soft);display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}
+@media (min-width:760px){.reg .note{padding-left:5.2em}}
 @media (max-width:759px){
- .wrap{padding:0 18px 64px}.three{grid-template-columns:1fr;gap:44px}.code{font-size:112px}
- header{padding-top:24px}header .anton{font-size:38px}header nav a{margin-left:14px}
- .method dl{grid-template-columns:1fr;gap:2px}.method dd{margin-bottom:12px}
- .vs{gap:20px}.vs .big{font-size:60px}.vs .parts{grid-template-columns:1fr auto}.vs .bar{display:none}
+ .wrap{padding:0 18px 48px}header{padding-top:22px}header .anton{font-size:36px}
+ header nav a{display:none}.date{font-size:13px}
+ .nats{display:flex}
+ .three{grid-template-columns:1fr;margin-top:18px}.three>div{display:none}.three>div.on{display:block}
+ .code{font-size:96px}
+ .vs{gap:18px}.vs .parts{grid-template-columns:1fr auto}.vs .bar2{display:none}
+ .prose dl{grid-template-columns:1fr;gap:2px}.prose dd{margin-bottom:12px}
 }
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <div class="anton">CAPPED</div>
-  <nav><a href="#region">Region</a><a href="#compare">Compare</a><a href="#method">Method</a></nav>
+  <a class="anton" href="./">CAPPED</a>
+  <nav><span class="date" id="date"></span><a href="#region">Region</a><a href="#compare">Compare</a><a href="method.html">Method</a></nav>
 </header>
 
-<p class="lede">One score for every national team player, built from what he does for his club and what he does for his country. Starting with the three 2026 World Cup hosts.</p>
-<p class="stamp" id="stamp"></p>
-
 <main>
-<section class="three" id="countries" aria-label="Top players by country"></section>
+<div class="bar nats" id="nats" role="group" aria-label="Country"></div>
+<div class="bar" id="pos" role="group" aria-label="Position"></div>
+<section class="three" id="countries" aria-label="Rankings by country"></section>
 
 <section id="region">
-<h2>All three, one list</h2>
-<p>The same score, so a Mexican winger and a Canadian fullback sit on one scale.</p>
+<h2>Region</h2>
 <ol class="reg" id="reglist"></ol>
 <button class="more" id="regmore"></button>
 </section>
 
 <section id="compare">
-<h2>Compare two players</h2>
-<p>Pick any two from the pool.</p>
+<h2>Compare</h2>
 <div class="vs" id="vs"></div>
-</section>
-
-<section id="method" class="method">
-<h2>How the score works</h2>
-<p>Every player gets 0 to 100. Club work is worth up to 60 points and national team work up to 40.</p>
-<dl>
-<dt>Club quality, 40</dt><dd>Average match rating over the last 12 months, with this season counting three times as much. Scaled down by the strength of the club and league, so a 7.5 in the Premier League beats a 7.5 in MLS.</dd>
-<dt>Club role, 15</dt><dd>Share of league minutes played this season, scaled the same way.</dd>
-<dt>Form, 5</dt><dd>Last six matches against his own average.</dd>
-<dt>National team, 30</dt><dd>Match ratings for his country in 2026. World Cup games count three times, Nations League one and a half. A short sample leans on club level until there are enough minutes to judge.</dd>
-<dt>Standing, 8</dt><dd>World Cup squad place and fall call-ups.</dd>
-<dt>Captain, 2</dt><dd>For the national team captain.</dd>
-</dl>
-<p>Match ratings and minutes come from FotMob. Club strength comes from the Opta Power Rankings. Capped is not affiliated with either.</p>
-<p>This is a first version. The weights and league strengths are judgement calls and will change as they are tested against real squad selections. Match ratings are adjusted by position, using the averages across the whole pool, so keepers, defenders, midfielders and attackers sit on one scale. Injured players keep their score for the minutes they did play.</p>
 </section>
 </main>
 
-<footer>capped.football. Men's senior pools for USA, Mexico and Canada. More countries to come.</footer>
+<footer><span>capped.football <a href="method.html">Method</a></span><span>Ratings from FotMob. Club strength from the Opta Power Rankings.</span></footer>
 </div>
 
 <script>
 const $=(s,r=document)=>r.querySelector(s);
 const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
-const NAT={USA:'United States',MEX:'Mexico',CAN:'Canada'};
-const fmt=n=>Math.round(n);
+const NATS=['USA','MEX','CAN'],NAT={USA:'United States',MEX:'Mexico',CAN:'Canada'};
+const GROUPS=[['','All'],['G','GK'],['C','CB'],['B','FB'],['M','MID'],['A','ATT']];
 const PARTS=[['Club',null,'clubpts',60],['Quality','quality','',40],['Role','role','',15],['Form','form','',5],['Country',null,'countrypts',40],['National team','natperf','',30],['Standing','standing','',8],['Captain','cap','',2]];
-let P=[],slot=0;
+let P=[],slot=0,grp='',nat='USA';const depth={USA:10,MEX:10,CAN:10,REG:25};
+const fmt=n=>Math.round(n);
+const pool=n=>P.filter(p=>(!n||p.nat===n)&&(!grp||p.grp===grp));
 
 function parts(p){
   let h='<div class="parts">';
   for(const [label,key,head,max] of PARTS){
     if(!key){h+=`<div class="hd"><span>${label}</span><span>${p[head].toFixed(1)} of ${max}</span></div>`;continue}
-    const v=p[key];
-    h+=`<span>${label}</span><span class="bar"><i style="width:${Math.max(0,Math.min(100,v/max*100))}%"></i></span><span>${(+v).toFixed(1)} / ${max}</span>`;
+    const v=+p[key];
+    h+=`<span>${label}</span><span class="bar2"><i style="width:${Math.max(0,Math.min(100,v/max*100))}%"></i></span><span>${v.toFixed(1)} / ${max}</span>`;
   }
   return h+'</div>';
 }
 function facts(p){
   const wc=p.wc_min?`World Cup: ${p.wc_min} minutes, ${p.wc_rating.toFixed(2)} average.`:'Did not play at the World Cup.';
-  return `<p>${esc(p.pos)}. ${esc(p.club)}, ${esc(p.league)}. Club strength ${p.opta}${p.opta_est?' (estimate)':''} of 100. Club rating ${p.rating.toFixed(2)}, ${p.mins.toLocaleString('en-US')} minutes this season. ${wc}</p>`;
+  const club=p.mins?`Club rating ${p.rating.toFixed(2)}, ${p.mins.toLocaleString('en-US')} minutes this season.`:'No club minutes this season.';
+  return `<p>${esc(p.pos)}${p.born?', born '+p.born:''}. ${esc(p.club)}, ${esc(p.league)}. Club strength ${p.opta}${p.opta_est?' (estimate)':''} of 100. ${club} ${wc}</p>`;
 }
 function row(p,rank,region){
   const li=el('li');
   const b=el('button','row'+(rank===1?' top':''));
   b.setAttribute('aria-expanded','false');
-  b.innerHTML=`<span class="rk">${rank}</span>${region?`<span>${p.nat}</span>`:''}<span class="nm">${esc(p.name)}</span>${region?`<span class="cl">${esc(p.club)}</span>`:''}<span class="sc">${fmt(p.score)}</span>`;
+  b.innerHTML=`<span class="rk">${rank}</span>${region?`<span>${p.nat}</span>`:''}<span class="nm">${esc(p.name)}</span><span class="mt">${esc(p.ps)} ${esc(p.club)}</span><span class="sc">${fmt(p.score)}</span>`;
   b.onclick=()=>{
     const open=b.getAttribute('aria-expanded')==='true';
     b.setAttribute('aria-expanded',String(!open));
     if(open){li.querySelector('.note').remove();return}
     const n=el('div','note',facts(p)+parts(p));
-    const c=el('button','cmp','Add to compare');
+    const c=el('button','cmp','Compare');
     c.onclick=()=>{setCompare(slot,p.name);slot=1-slot;$('#compare').scrollIntoView({behavior:'smooth'})};
     n.append(c);li.append(n);
   };
   li.append(b);return li;
 }
-function column(nat){
-  const all=P.filter(p=>p.nat===nat);
-  const sec=el('div');
-  sec.append(el('div','anton code',nat));
-  sec.firstChild.setAttribute('role','heading');sec.firstChild.setAttribute('aria-level','2');sec.firstChild.setAttribute('aria-label',NAT[nat]);
-  const ol=el('ol');sec.append(ol);
-  const more=el('button','more');
-  const deep=Math.min(50,all.length);let n=10;
-  const draw=()=>{ol.replaceChildren(...all.slice(0,n).map((p,i)=>row(p,i+1,false)));more.textContent=n<deep?`Show top ${deep}`:'Show top 10'};
-  more.onclick=()=>{n=n<deep?deep:10;draw()};
-  draw();sec.append(more);return sec;
+function list(ol,more,all,key,base,cap){
+  const deep=Math.min(cap,all.length),n=Math.min(depth[key],deep);
+  ol.replaceChildren(...all.slice(0,n).map((p,i)=>row(p,i+1,key==='REG')));
+  if(!all.length)ol.append(el('li','none','None in the pool.'));
+  more.hidden=deep<=base;
+  more.textContent=n<deep?`Top ${deep}`:`Top ${base}`;
+  more.onclick=()=>{depth[key]=n<deep?cap:base;draw()};
 }
-function region(){
-  const deep=Math.min(100,P.length);let n=25;const ol=$('#reglist'),more=$('#regmore');
-  const draw=()=>{ol.replaceChildren(...P.slice(0,n).map((p,i)=>row(p,i+1,true)));more.textContent=n<deep?`Show top ${deep}`:'Show top 25'};
-  more.onclick=()=>{n=n<deep?deep:25;draw()};draw();
+function draw(){
+  const box=$('#countries');
+  if(!box.children.length)for(const n of NATS){
+    const d=el('div');d.dataset.nat=n;
+    const h=el('h2','anton code',n);h.style.cssText='border:0;padding:0;margin-top:0';h.setAttribute('aria-label',NAT[n]);
+    d.append(h,el('ol'),el('button','more'));box.append(d);
+  }
+  for(const d of box.children){const n=d.dataset.nat;d.classList.toggle('on',n===nat);list($('ol',d),$('.more',d),pool(n),n,10,50)}
+  list($('#reglist'),$('#regmore'),pool(''),'REG',25,100);
+}
+function bars(){
+  const mk=(host,items,get,set)=>{host.replaceChildren(...items.map(([v,label])=>{const b=el('button',null,label);b.setAttribute('aria-pressed',String(get()===v));b.onclick=()=>{set(v);bars();draw()};return b}))};
+  mk($('#nats'),NATS.map(n=>[n,n]),()=>nat,v=>nat=v);
+  mk($('#pos'),GROUPS,()=>grp,v=>grp=v);
 }
 function setCompare(i,name){document.querySelectorAll('#vs select')[i].value=name;drawCompare(i)}
 function drawCompare(i){
   const side=document.querySelectorAll('#vs .side')[i];
-  const p=P.find(x=>x.name===side.querySelector('select').value);
-  side.querySelector('.out').innerHTML=`<div class="anton big">${fmt(p.score)}</div><p class="who">${p.nat}. ${esc(p.club)}.</p>${parts(p)}`;
+  const p=P.find(x=>x.name===$('select',side).value);
+  $('.out',side).innerHTML=`<div class="tot"><b>${fmt(p.score)}</b><span>${p.nat} ${esc(p.ps)} ${esc(p.club)}</span></div>${parts(p)}`;
 }
 function compare(){
-  const vs=$('#vs');
-  const opts=['USA','MEX','CAN'].map(n=>`<optgroup label="${NAT[n]}">`+P.filter(p=>p.nat===n).map(p=>`<option>${esc(p.name)}</option>`).join('')+'</optgroup>').join('');
+  const opts=NATS.map(n=>`<optgroup label="${NAT[n]}">`+P.filter(p=>p.nat===n).map(p=>`<option>${esc(p.name)}</option>`).join('')+'</optgroup>').join('');
   [P.find(p=>p.nat==='USA'),P.find(p=>p.nat==='MEX')].forEach((d,i)=>{
     const s=el('div','side',`<select aria-label="Player ${i+1}">${opts}</select><div class="out"></div>`);
-    vs.append(s);s.querySelector('select').value=d.name;s.querySelector('select').onchange=()=>drawCompare(i);
+    $('#vs').append(s);$('select',s).value=d.name;$('select',s).onchange=()=>drawCompare(i);
   });
   drawCompare(0);drawCompare(1);
 }
 fetch('data.json').then(r=>r.json()).then(d=>{
   P=d.players.sort((a,b)=>b.score-a.score);
-  const day=s=>new Date(s+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
-  $('#stamp').textContent=`Updated ${day(d.updated)}. Top 50 for each country. First version, still being tuned.`;
-  $('#countries').append(column('USA'),column('MEX'),column('CAN'));
-  region();compare();
-}).catch(()=>{$('#stamp').textContent='The rankings could not be loaded. Try again shortly.'});
+  const dt=new Date(d.updated+'T12:00:00'),wide=matchMedia('(min-width:760px)').matches;
+  $('#date').textContent=dt.toLocaleDateString('en-GB',wide?{weekday:'long',day:'numeric',month:'long',year:'numeric'}:{weekday:'short',day:'numeric',month:'short',year:'numeric'}).replace(/,/g,'');
+  bars();draw();compare();
+}).catch(()=>{$('#countries').textContent='The rankings could not be loaded.'});
 </script>
 </body>
 </html>

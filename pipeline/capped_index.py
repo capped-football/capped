@@ -45,7 +45,7 @@ def score(p, f, club):
     stand = 8 * (.5 * min((NF[1] + NF[2] + FF[1] + FF[2]) / 3, 1) + .5 * (1 if WC[1] + WC[2] > 0 else 0))
     cap = 2 if p['name'] in CAPT else 0
     r1 = lambda v: round(v, 1)
-    return dict(nat=p['nat'], name=p['name'], pos=POS[p['pos']], club=p['club'], league=LEAGUE_NAME[p['league']],
+    return dict(nat=p['nat'], name=p['name'], pos=POS[p['pos']], grp=p['pos'], ps=p.get('fmpos') or p['pos'], club=p['club'], league=LEAGUE_NAME[p['league']],
                 opta=opta, opta_est=bool(club.get('estimate')), born=p.get('born', 0), score=r1(quality + role + fm + natperf + stand + cap),
                 clubpts=r1(quality + role + fm), countrypts=r1(natperf + stand + cap), quality=r1(quality), role=r1(role),
                 form=r1(fm), natperf=r1(natperf), standing=r1(stand), cap=cap, rating=round(r, 2), mins=Sm,
