@@ -118,7 +118,7 @@ def page(p, P, hist, updated):
 </div>
 %s
 </main>
-<footer><span>capped.football <a href="/method.html">Method</a></span><span>Ratings from FotMob. Club strength from the Opta Power Rankings.</span></footer>
+<footer><span>capped.football <a href="/method.html">Method</a></span></footer>
 </div>
 </body>
 </html>
