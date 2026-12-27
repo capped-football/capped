@@ -41,6 +41,7 @@ ol{list-style:none;margin:0;padding:0}
 .row:hover .nm,.row[aria-expanded=true] .nm{text-decoration:underline;text-underline-offset:3px}
 .row:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .rk,.mt{color:var(--soft)}
+.mv{color:var(--ink)}
 .nm{white-space:nowrap}
 .mt{font-size:13px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sc{font-weight:500;position:relative;z-index:0;padding:0 4px}
@@ -110,7 +111,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const NATS=['USA','MEX','CAN'],NAT={USA:'United States',MEX:'Mexico',CAN:'Canada'};
 const GROUPS=[['','All'],['G','GK'],['C','CB'],['B','FB'],['M','MID'],['A','ATT']];
 const PARTS=[['Club',null,'clubpts',60],['Quality','quality','',40],['Role','role','',15],['Form','form','',5],['Country',null,'countrypts',40],['National team','natperf','',30],['Standing','standing','',8],['Captain','cap','',2]];
-let P=[],slot=0,grp='',nat='USA';const depth={USA:10,MEX:10,CAN:10,REG:25};
+let P=[],slot=0,grp='',nat='USA',moved=false;const depth={USA:10,MEX:10,CAN:10,REG:25};
 const fmt=n=>Math.round(n);
 const pool=n=>P.filter(p=>(!n||p.nat===n)&&(!grp||p.grp===grp));
 
@@ -125,14 +126,16 @@ function parts(p){
 }
 function facts(p){
   const wc=p.wc_min?`World Cup: ${p.wc_min} minutes, ${p.wc_rating.toFixed(2)} average.`:'Did not play at the World Cup.';
+  const was=p.prev!=null&&Math.abs(p.score-p.prev)>=.05?` ${p.score>p.prev?'Up':'Down'} ${Math.abs(p.score-p.prev).toFixed(1)} from last week.`:'';
   const club=p.mins?`Club rating ${p.rating.toFixed(2)}, ${p.mins.toLocaleString('en-US')} minutes this season.`:'No club minutes this season.';
-  return `<p>${esc(p.pos)}${p.born?', born '+p.born:''}. ${esc(p.club)}, ${esc(p.league)}. Club strength ${p.opta}${p.opta_est?' (estimate)':''} of 100. ${club} ${wc}</p>`;
+  return `<p>${esc(p.pos)}${p.born?', born '+p.born:''}. ${esc(p.club)}, ${esc(p.league)}. Club strength ${p.opta}${p.opta_est?' (estimate)':''} of 100. ${club} ${wc}${was}</p>`;
 }
-function row(p,rank,region){
+function row(p,rank,region,hi){
   const li=el('li');
-  const b=el('button','row'+(rank===1?' top':''));
+  const b=el('button','row'+(hi?' top':''));
+  const up=p.prank?p.prank-p.rank:0,mv=!grp&&!region&&up?`<span class="mv">${up>0?'\u2191':'\u2193'}${Math.abs(up)}</span> `:'';
   b.setAttribute('aria-expanded','false');
-  b.innerHTML=`<span class="rk">${rank}</span>${region?`<span>${p.nat}</span>`:''}<span class="nm">${esc(p.name)}</span><span class="mt">${esc(p.ps)} ${esc(p.club)}</span><span class="sc">${fmt(p.score)}</span>`;
+  b.innerHTML=`<span class="rk">${rank}</span>${region?`<span>${p.nat}</span>`:''}<span class="nm">${esc(p.name)}</span><span class="mt">${mv}${esc(p.ps)} ${esc(p.club)}</span><span class="sc">${fmt(p.score)}</span>`;
   b.onclick=()=>{
     const open=b.getAttribute('aria-expanded')==='true';
     b.setAttribute('aria-expanded',String(!open));
@@ -146,7 +149,10 @@ function row(p,rank,region){
 }
 function list(ol,more,all,key,base,cap){
   const deep=Math.min(cap,all.length),n=Math.min(depth[key],deep);
-  ol.replaceChildren(...all.slice(0,n).map((p,i)=>row(p,i+1,key==='REG')));
+  const shown=all.slice(0,n);
+  // The yellow marks the biggest riser since last week. Until there is a last week, it marks the leader.
+  const riser=moved?shown.filter(p=>p.prev!=null&&p.score-p.prev>=1).sort((a,b)=>(b.score-b.prev)-(a.score-a.prev))[0]:null;
+  ol.replaceChildren(...shown.map((p,i)=>row(p,i+1,key==='REG',moved?p===riser:i===0)));
   if(!all.length)ol.append(el('li','none','None in the pool.'));
   more.hidden=deep<=base;
   more.textContent=n<deep?`Top ${deep}`:`Top ${base}`;
@@ -182,7 +188,7 @@ function compare(){
   drawCompare(0);drawCompare(1);
 }
 fetch('data.json').then(r=>r.json()).then(d=>{
-  P=d.players.sort((a,b)=>b.score-a.score);
+  P=d.players.sort((a,b)=>b.score-a.score);moved=!!d.prev_date;
   const dt=new Date(d.updated+'T12:00:00'),wide=matchMedia('(min-width:760px)').matches;
   $('#date').textContent=dt.toLocaleDateString('en-GB',wide?{weekday:'long',day:'numeric',month:'long',year:'numeric'}:{weekday:'short',day:'numeric',month:'short',year:'numeric'}).replace(/,/g,'');
   bars();draw();compare();

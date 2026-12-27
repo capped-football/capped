@@ -58,15 +58,26 @@ def main():
     if missing: sys.exit('Missing FotMob row or club rating for: ' + ', '.join(missing))
     out = sorted((score(p, fot['rows'][str(p['id'])], clubs['clubs'][p['club']]) for p in players), key=lambda x: (-x['score'], x['name']))
     path = os.path.join(HERE, '..', 'data.json')
-    try: prev = {x['name']: x['score'] for x in json.load(open(path, encoding='utf-8'))['players']}
-    except Exception: prev = {}
+    hist = os.path.join(HERE, '..', 'history')
+    # Movement is measured against the latest snapshot from an earlier date.
+    earlier = sorted(f for f in os.listdir(hist) if f.endswith('.json') and f[:10] < fot['pulled']) if os.path.isdir(hist) else []
+    prev = json.load(open(os.path.join(hist, earlier[-1]), encoding='utf-8')) if earlier else {}
     for n in ['USA', 'MEX', 'CAN']:
-        print(n + ': ' + ' | '.join('%d %s %.1f' % (i, o['name'], o['score']) for i, o in enumerate([x for x in out if x['nat'] == n][:12], 1)))
-    moves = sorted(((o['score'] - prev[o['name']], o['name']) for o in out if o['name'] in prev), key=lambda t: -abs(t[0]))
-    print('Biggest moves: ' + ', '.join('%s %+.1f' % (n, d) for d, n in moves[:8] if abs(d) >= .05) or 'none')
+        for i, o in enumerate([x for x in out if x['nat'] == n], 1):
+            o['rank'] = i
+            was = prev.get('players', {}).get(o['name'])
+            if was: o['prev'], o['prank'] = was[0], was[1]
+    for n in ['USA', 'MEX', 'CAN']:
+        print(n + ': ' + ' | '.join('%d %s %.1f' % (o['rank'], o['name'], o['score']) for o in [x for x in out if x['nat'] == n][:12]))
+    moves = sorted(((o['score'] - o['prev'], o['name']) for o in out if 'prev' in o), key=lambda t: -abs(t[0]))
+    print('Biggest moves since %s: ' % (earlier[-1][:10] if earlier else 'n/a') + (', '.join('%s %+.1f' % (n, d) for d, n in moves[:10] if abs(d) >= .05) or 'none'))
     if '--check' in sys.argv: return
-    json.dump(dict(updated=fot['pulled'], opta_updated=clubs['updated'], players=out), open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    print('Wrote data.json,', len(out), 'players')
+    json.dump(dict(updated=fot['pulled'], opta_updated=clubs['updated'], prev_date=earlier[-1][:10] if earlier else None, players=out),
+              open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    os.makedirs(hist, exist_ok=True)
+    json.dump(dict(date=fot['pulled'], players={o['name']: [o['score'], o['rank']] for o in out}),
+              open(os.path.join(hist, fot['pulled'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+    print('Wrote data.json and history/%s.json,' % fot['pulled'], len(out), 'players')
 
 
 if __name__ == '__main__':
