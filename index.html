@@ -47,14 +47,14 @@ const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=nu
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const NATS=['USA','MEX','CAN'],NAT={USA:'United States',MEX:'Mexico',CAN:'Canada'};
 const GROUPS=[['','All'],['G','GK'],['C','CB'],['B','FB'],['M','MID'],['A','ATT']];
-const PARTS=[['Club',null,'clubpts',60],['Quality','quality','',40],['Role','role','',15],['Form','form','',5],['Country',null,'countrypts',40],['National team','natperf','',30],['Standing','standing','',8],['Captain','cap','',2]];
+const PARTS=[['Club',null,'clubpts',60],['Performance','quality','',40],['Playing time','role','',15],['Recent form','form','',5],['Country',null,'countrypts',40],['Performance','natperf','',30],['Call-ups','standing','',8],['Captain','cap','',2]];
 let P=[],slot=0,grp='',nat='USA',moved=false;const depth={USA:10,MEX:10,CAN:10,REG:25};
 const fmt=n=>Math.round(n);
 const pool=n=>P.filter(p=>(!n||p.nat===n)&&(!grp||p.grp===grp));
 
 function parts(p){
   let h='<div class="parts">';
-  const list=p.v2?PARTS.map(x=>x[1]==='standing'?['Standing','standing','',6]:x).concat([['Awards','awards','',2]]):PARTS;
+  const list=p.v2?PARTS.map(x=>x[1]==='standing'?['Call-ups','standing','',6]:x).concat([['Awards','awards','',2]]):PARTS;
   for(const [label,key,head,max] of list){
     if(!key){h+=`<div class="hd"><span>${label}</span><span>${p[head].toFixed(1)} of ${max}</span></div>`;continue}
     const v=+p[key];

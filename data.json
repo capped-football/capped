@@ -11,6 +11,13 @@
 "league_mins": 1066,
 "year_mins": 1894,
 "form_avg": 7.78,
+"share": 0.7,
+"pm": [
+3,
+2
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 1405,
 "older_rating": 7.25,
 "caps_fall": 6,
@@ -48,6 +55,13 @@
 "league_mins": 482,
 "year_mins": 2277,
 "form_avg": 6.85,
+"share": 0.36,
+"pm": [
+1,
+2
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 1786,
 "older_rating": 7.31,
 "caps_fall": 6,
@@ -85,6 +99,13 @@
 "league_mins": 982,
 "year_mins": 2263,
 "form_avg": 7.53,
+"share": 0.68,
+"pm": [
+2,
+1
+],
+"wc_squad": true,
+"squads_fall": 2,
 "older_mins": 2730,
 "older_rating": 7.22,
 "caps_fall": 2,
@@ -122,6 +143,13 @@
 "league_mins": 1313,
 "year_mins": 2290,
 "form_avg": 7.02,
+"share": 0.81,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 2071,
 "older_rating": 7.04,
 "caps_fall": 6,
@@ -159,6 +187,13 @@
 "league_mins": 1053,
 "year_mins": 3823,
 "form_avg": 7.13,
+"share": 0.73,
+"pm": [
+2,
+1
+],
+"wc_squad": true,
+"squads_fall": 2,
 "older_mins": 3659,
 "older_rating": 7.14,
 "caps_fall": 2,
@@ -196,6 +231,13 @@
 "league_mins": 1335,
 "year_mins": 4092,
 "form_avg": 7.6,
+"share": 0.99,
+"pm": [
+11,
+2
+],
+"wc_squad": true,
+"squads_fall": 2,
 "older_mins": 2936,
 "older_rating": 7.89,
 "caps_fall": 2,
@@ -233,6 +275,13 @@
 "league_mins": 1831,
 "year_mins": 3565,
 "form_avg": 7.1,
+"share": 1,
+"pm": [
+6,
+0
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 1345,
 "older_rating": 7.4,
 "caps_fall": 6,
@@ -270,6 +319,13 @@
 "league_mins": 1156,
 "year_mins": 2731,
 "form_avg": 6.45,
+"share": 0.71,
+"pm": [
+3,
+0
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 2452,
 "older_rating": 7.3,
 "caps_fall": 6,
@@ -307,6 +363,13 @@
 "league_mins": 602,
 "year_mins": 2306,
 "form_avg": 7.38,
+"share": 0.39,
+"pm": [
+1,
+4
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 2055,
 "older_rating": 7.07,
 "caps_fall": 5,
@@ -344,6 +407,13 @@
 "league_mins": 1640,
 "year_mins": 3265,
 "form_avg": 7.48,
+"share": 0.79,
+"pm": [
+8,
+2
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 1680,
 "older_rating": 7.58,
 "caps_fall": 6,
@@ -381,6 +451,13 @@
 "league_mins": 1360,
 "year_mins": 3009,
 "form_avg": 7.02,
+"share": 0.89,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 4,
 "older_mins": 1943,
 "older_rating": 7.2,
 "caps_fall": 2,
@@ -418,6 +495,13 @@
 "league_mins": 622,
 "year_mins": 1886,
 "form_avg": 7.15,
+"share": 0.46,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 1,
 "older_mins": 1476,
 "older_rating": 7.3,
 "caps_fall": 1,
@@ -455,6 +539,13 @@
 "league_mins": 453,
 "year_mins": 2757,
 "form_avg": 7.73,
+"share": 0.31,
+"pm": [
+2,
+1
+],
+"wc_squad": true,
+"squads_fall": 2,
 "older_mins": 1666,
 "older_rating": 6.96,
 "caps_fall": 2,
@@ -492,6 +583,13 @@
 "league_mins": 1319,
 "year_mins": 2529,
 "form_avg": 7.45,
+"share": 0.86,
+"pm": [
+4,
+0
+],
+"wc_squad": true,
+"squads_fall": 3,
 "older_mins": 1171,
 "older_rating": 7.24,
 "caps_fall": 3,
@@ -529,6 +627,13 @@
 "league_mins": 1253,
 "year_mins": 2240,
 "form_avg": 6.95,
+"share": 0.82,
+"pm": [
+1,
+1
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 1236,
 "older_rating": 6.87,
 "caps_fall": 4,
@@ -566,6 +671,13 @@
 "league_mins": 1331,
 "year_mins": 3298,
 "form_avg": 6.68,
+"share": 0.92,
+"pm": [
+0,
+1
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 3211,
 "older_rating": 6.93,
 "caps_fall": 4,
@@ -603,6 +715,13 @@
 "league_mins": 873,
 "year_mins": 2498,
 "form_avg": 6.95,
+"share": 0.61,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 2501,
 "older_rating": 6.97,
 "caps_fall": 5,
@@ -640,6 +759,13 @@
 "league_mins": 1920,
 "year_mins": 3540,
 "form_avg": 7.17,
+"share": 1,
+"pm": [
+3,
+1
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 1530,
 "older_rating": 6.96,
 "caps_fall": 4,
@@ -677,6 +803,13 @@
 "league_mins": 360,
 "year_mins": 2443,
 "form_avg": 6.9,
+"share": 0.24,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 1697,
 "older_rating": 6.83,
 "caps_fall": 5,
@@ -714,6 +847,13 @@
 "league_mins": 1530,
 "year_mins": 4304,
 "form_avg": 6.57,
+"share": 0.94,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 3477,
 "older_rating": 6.97,
 "caps_fall": 5,
@@ -751,6 +891,13 @@
 "league_mins": 886,
 "year_mins": 2195,
 "form_avg": 7.03,
+"share": 0.58,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 4,
 "older_mins": 2002,
 "older_rating": 6.65,
 "caps_fall": 4,
@@ -788,6 +935,13 @@
 "league_mins": 840,
 "year_mins": 1849,
 "form_avg": 7.57,
+"share": 0.55,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 1925,
 "older_rating": 7.25,
 "caps_fall": 0,
@@ -825,6 +979,13 @@
 "league_mins": 1366,
 "year_mins": 3555,
 "form_avg": 7.33,
+"share": 0.66,
+"pm": [
+3,
+0
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 1673,
 "older_rating": 6.8,
 "caps_fall": 5,
@@ -862,6 +1023,13 @@
 "league_mins": 1524,
 "year_mins": 3842,
 "form_avg": 7.33,
+"share": 1.0,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 1515,
 "older_rating": 7.03,
 "caps_fall": 5,
@@ -899,6 +1067,13 @@
 "league_mins": 1419,
 "year_mins": 3699,
 "form_avg": 7.08,
+"share": 0.93,
+"pm": [
+5,
+0
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 1425,
 "older_rating": 7.41,
 "caps_fall": 4,
@@ -936,6 +1111,13 @@
 "league_mins": 995,
 "year_mins": 3274,
 "form_avg": 6.98,
+"share": 0.65,
+"pm": [
+0,
+1
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 1216,
 "older_rating": 7.1,
 "caps_fall": 5,
@@ -973,6 +1155,13 @@
 "league_mins": 468,
 "year_mins": 1516,
 "form_avg": 6.95,
+"share": 0.31,
+"pm": [
+0,
+2
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 1575,
 "older_rating": 6.77,
 "caps_fall": 4,
@@ -1010,6 +1199,13 @@
 "league_mins": 1215,
 "year_mins": 2734,
 "form_avg": 7.13,
+"share": 0.84,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 2,
 "older_mins": 2958,
 "older_rating": 6.84,
 "caps_fall": 0,
@@ -1047,6 +1243,13 @@
 "league_mins": 1153,
 "year_mins": 3562,
 "form_avg": 7.27,
+"share": 0.8,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 3408,
 "older_rating": 6.97,
 "caps_fall": 0,
@@ -1084,6 +1287,13 @@
 "league_mins": 1089,
 "year_mins": 1858,
 "form_avg": 6.83,
+"share": 0.53,
+"pm": [
+0,
+1
+],
+"wc_squad": true,
+"squads_fall": 3,
 "older_mins": 549,
 "older_rating": 6.43,
 "caps_fall": 3,
@@ -1121,6 +1331,13 @@
 "league_mins": 1444,
 "year_mins": 3148,
 "form_avg": 6.8,
+"share": 0.8,
+"pm": [
+2,
+0
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 959,
 "older_rating": 6.93,
 "caps_fall": 5,
@@ -1158,6 +1375,13 @@
 "league_mins": 106,
 "year_mins": 1401,
 "form_avg": 6.93,
+"share": 0.07,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 653,
 "older_rating": 7.11,
 "caps_fall": 5,
@@ -1195,6 +1419,13 @@
 "league_mins": 1080,
 "year_mins": 2337,
 "form_avg": 6.85,
+"share": 0.71,
+"pm": [
+4,
+0
+],
+"wc_squad": true,
+"squads_fall": 2,
 "older_mins": 756,
 "older_rating": 7.74,
 "caps_fall": 2,
@@ -1232,6 +1463,13 @@
 "league_mins": 841,
 "year_mins": 1933,
 "form_avg": 6.8,
+"share": 0.55,
+"pm": [
+0,
+3
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 393,
 "older_rating": 7.03,
 "caps_fall": 0,
@@ -1269,6 +1507,13 @@
 "league_mins": 1551,
 "year_mins": 2473,
 "form_avg": 7.47,
+"share": 0.86,
+"pm": [
+5,
+2
+],
+"wc_squad": false,
+"squads_fall": 7,
 "older_mins": 2430,
 "older_rating": 7.03,
 "caps_fall": 5,
@@ -1306,6 +1551,13 @@
 "league_mins": 629,
 "year_mins": 3121,
 "form_avg": 6.38,
+"share": 0.39,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 2719,
 "older_rating": 7.17,
 "caps_fall": 6,
@@ -1343,6 +1595,13 @@
 "league_mins": 60,
 "year_mins": 1048,
 "form_avg": 6.13,
+"share": 0.04,
+"pm": [
+2,
+0
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 1075,
 "older_rating": 7.07,
 "caps_fall": 4,
@@ -1380,6 +1639,13 @@
 "league_mins": 1800,
 "year_mins": 3987,
 "form_avg": 7.48,
+"share": 1.0,
+"pm": [
+6,
+0
+],
+"wc_squad": false,
+"squads_fall": 7,
 "older_mins": 958,
 "older_rating": 6.98,
 "caps_fall": 3,
@@ -1417,6 +1683,13 @@
 "league_mins": 728,
 "year_mins": 1229,
 "form_avg": 6.88,
+"share": 0.48,
+"pm": [
+3,
+2
+],
+"wc_squad": true,
+"squads_fall": 4,
 "older_mins": 691,
 "older_rating": 7.08,
 "caps_fall": 3,
@@ -1454,6 +1727,13 @@
 "league_mins": 1830,
 "year_mins": 2585,
 "form_avg": 7.4,
+"share": 1,
+"pm": [
+3,
+0
+],
+"wc_squad": false,
+"squads_fall": 7,
 "older_mins": 840,
 "older_rating": 7.54,
 "caps_fall": 5,
@@ -1491,6 +1771,13 @@
 "league_mins": 771,
 "year_mins": 953,
 "form_avg": 6.87,
+"share": 0.54,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 4,
 "older_mins": 612,
 "older_rating": 6.48,
 "caps_fall": 4,
@@ -1528,6 +1815,13 @@
 "league_mins": 982,
 "year_mins": 1924,
 "form_avg": 6.93,
+"share": 0.64,
+"pm": [
+0,
+1
+],
+"wc_squad": true,
+"squads_fall": 4,
 "older_mins": 1368,
 "older_rating": 6.83,
 "caps_fall": 2,
@@ -1565,6 +1859,13 @@
 "league_mins": 2340,
 "year_mins": 3600,
 "form_avg": 7.97,
+"share": 1,
+"pm": [
+7,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 900,
 "older_rating": 7.07,
 "caps_fall": 0,
@@ -1602,6 +1903,13 @@
 "league_mins": 1195,
 "year_mins": 3351,
 "form_avg": 7.02,
+"share": 0.78,
+"pm": [
+2,
+0
+],
+"wc_squad": true,
+"squads_fall": 4,
 "older_mins": 1824,
 "older_rating": 7.3,
 "caps_fall": 3,
@@ -1639,6 +1947,13 @@
 "league_mins": 1321,
 "year_mins": 2529,
 "form_avg": 7.42,
+"share": 0.64,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 2,
 "older_mins": 2299,
 "older_rating": 6.44,
 "caps_fall": 1,
@@ -1676,6 +1991,13 @@
 "league_mins": 1558,
 "year_mins": 3304,
 "form_avg": 7.05,
+"share": 0.87,
+"pm": [
+3,
+0
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 3295,
 "older_rating": 7.04,
 "caps_fall": 2,
@@ -1713,6 +2035,13 @@
 "league_mins": 1145,
 "year_mins": 2216,
 "form_avg": 7.08,
+"share": 0.8,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 4,
 "older_mins": 2395,
 "older_rating": 6.63,
 "caps_fall": 3,
@@ -1750,6 +2079,13 @@
 "league_mins": 1131,
 "year_mins": 2872,
 "form_avg": 7,
+"share": 0.84,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 2715,
 "older_rating": 6.73,
 "caps_fall": 0,
@@ -1787,6 +2123,13 @@
 "league_mins": 1772,
 "year_mins": 3512,
 "form_avg": 7.13,
+"share": 1,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 5,
 "older_mins": 1388,
 "older_rating": 7.0,
 "caps_fall": 2,
@@ -1824,6 +2167,13 @@
 "league_mins": 1027,
 "year_mins": 1847,
 "form_avg": 7.8,
+"share": 0.57,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 5,
 "older_mins": 2530,
 "older_rating": 6.76,
 "caps_fall": 4,
@@ -1861,6 +2211,13 @@
 "league_mins": 1252,
 "year_mins": 3804,
 "form_avg": 6.73,
+"share": 0.82,
+"pm": [
+4,
+0
+],
+"wc_squad": false,
+"squads_fall": 4,
 "older_mins": 1340,
 "older_rating": 7.0,
 "caps_fall": 3,
@@ -1898,6 +2255,13 @@
 "league_mins": 1347,
 "year_mins": 2293,
 "form_avg": 6.8,
+"share": 0.88,
+"pm": [
+3,
+0
+],
+"wc_squad": false,
+"squads_fall": 5,
 "older_mins": 1186,
 "older_rating": 6.88,
 "caps_fall": 5,
@@ -1935,6 +2299,13 @@
 "league_mins": 1800,
 "year_mins": 3283,
 "form_avg": 7.15,
+"share": 1.0,
+"pm": [
+2,
+1
+],
+"wc_squad": true,
+"squads_fall": 2,
 "older_mins": 1573,
 "older_rating": 6.63,
 "caps_fall": 2,
@@ -1972,6 +2343,13 @@
 "league_mins": 1530,
 "year_mins": 2448,
 "form_avg": 6.65,
+"share": 0.85,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 1462,
 "older_rating": 6.81,
 "caps_fall": 5,
@@ -2009,6 +2387,13 @@
 "league_mins": 1631,
 "year_mins": 4611,
 "form_avg": 7,
+"share": 1,
+"pm": [
+4,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1705,
 "older_rating": 7.47,
 "caps_fall": 0,
@@ -2046,6 +2431,13 @@
 "league_mins": 180,
 "year_mins": 1716,
 "form_avg": 6.73,
+"share": 0.11,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 4,
 "older_mins": 1089,
 "older_rating": 6.92,
 "caps_fall": 1,
@@ -2083,6 +2475,13 @@
 "league_mins": 350,
 "year_mins": 1632,
 "form_avg": 6.9,
+"share": 0.17,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 2078,
 "older_rating": 6.85,
 "caps_fall": 0,
@@ -2120,6 +2519,13 @@
 "league_mins": 1663,
 "year_mins": 3470,
 "form_avg": 7.5,
+"share": 0.8,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 4,
 "older_mins": 2471,
 "older_rating": 7.02,
 "caps_fall": 2,
@@ -2157,6 +2563,13 @@
 "league_mins": 1890,
 "year_mins": 4139,
 "form_avg": 7.25,
+"share": 0.91,
+"pm": [
+5,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 3578,
 "older_rating": 7.26,
 "caps_fall": 0,
@@ -2194,6 +2607,13 @@
 "league_mins": 1538,
 "year_mins": 2993,
 "form_avg": 7.22,
+"share": 0.85,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 7,
 "older_mins": 2898,
 "older_rating": 6.5,
 "caps_fall": 7,
@@ -2231,6 +2651,13 @@
 "league_mins": 1260,
 "year_mins": 2724,
 "form_avg": 6.63,
+"share": 0.93,
+"pm": [
+3,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 3060,
 "older_rating": 6.9,
 "caps_fall": 1,
@@ -2268,6 +2695,13 @@
 "league_mins": 156,
 "year_mins": 569,
 "form_avg": 7.15,
+"share": 0.1,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 2250,
 "older_rating": 7.4,
 "caps_fall": 0,
@@ -2305,6 +2739,13 @@
 "league_mins": 451,
 "year_mins": 2486,
 "form_avg": 6.72,
+"share": 0.33,
+"pm": [
+5,
+0
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 829,
 "older_rating": 7.22,
 "caps_fall": 4,
@@ -2342,6 +2783,13 @@
 "league_mins": 1346,
 "year_mins": 2981,
 "form_avg": 7.07,
+"share": 0.88,
+"pm": [
+0,
+1
+],
+"wc_squad": false,
+"squads_fall": 4,
 "older_mins": 1167,
 "older_rating": 6.87,
 "caps_fall": 1,
@@ -2379,6 +2827,13 @@
 "league_mins": 470,
 "year_mins": 2657,
 "form_avg": 7.18,
+"share": 0.33,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 2,
 "older_mins": 2052,
 "older_rating": 7.0,
 "caps_fall": 1,
@@ -2416,6 +2871,13 @@
 "league_mins": 671,
 "year_mins": 2458,
 "form_avg": 6.78,
+"share": 0.44,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2027,
 "older_rating": 6.94,
 "caps_fall": 0,
@@ -2453,6 +2915,13 @@
 "league_mins": 1465,
 "year_mins": 2574,
 "form_avg": 7.4,
+"share": 0.81,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 3,
 "older_mins": 1791,
 "older_rating": 6.73,
 "caps_fall": 2,
@@ -2490,6 +2959,13 @@
 "league_mins": 771,
 "year_mins": 1505,
 "form_avg": 6.97,
+"share": 0.43,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 2285,
 "older_rating": 6.63,
 "caps_fall": 5,
@@ -2527,6 +3003,13 @@
 "league_mins": 771,
 "year_mins": 2762,
 "form_avg": 7.32,
+"share": 0.54,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2473,
 "older_rating": 6.89,
 "caps_fall": 0,
@@ -2564,6 +3047,13 @@
 "league_mins": 290,
 "year_mins": 491,
 "form_avg": 7.1,
+"share": 0.14,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 1788,
 "older_rating": 6.73,
 "caps_fall": 0,
@@ -2601,6 +3091,13 @@
 "league_mins": 932,
 "year_mins": 2657,
 "form_avg": 7.15,
+"share": 0.45,
+"pm": [
+4,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 877,
 "older_rating": 7.54,
 "caps_fall": 0,
@@ -2638,6 +3135,13 @@
 "league_mins": 1561,
 "year_mins": 1973,
 "form_avg": 6.83,
+"share": 1,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 2,
 "older_mins": 668,
 "older_rating": 6.67,
 "caps_fall": 1,
@@ -2675,6 +3179,13 @@
 "league_mins": 570,
 "year_mins": 1432,
 "form_avg": 7.57,
+"share": 0.35,
+"pm": [
+2,
+0
+],
+"wc_squad": true,
+"squads_fall": 1,
 "older_mins": 2062,
 "older_rating": 7.21,
 "caps_fall": 1,
@@ -2712,6 +3223,13 @@
 "league_mins": 709,
 "year_mins": 1969,
 "form_avg": 7.43,
+"share": 0.46,
+"pm": [
+4,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 993,
 "older_rating": 7.57,
 "caps_fall": 0,
@@ -2749,6 +3267,13 @@
 "league_mins": 1717,
 "year_mins": 2902,
 "form_avg": 6.85,
+"share": 0.95,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 3,
 "older_mins": 2672,
 "older_rating": 6.88,
 "caps_fall": 2,
@@ -2786,6 +3311,13 @@
 "league_mins": 1437,
 "year_mins": 3184,
 "form_avg": 7.12,
+"share": 0.8,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 4,
 "older_mins": 2009,
 "older_rating": 7.52,
 "caps_fall": 3,
@@ -2823,6 +3355,13 @@
 "league_mins": 1617,
 "year_mins": 3362,
 "form_avg": 7.73,
+"share": 0.9,
+"pm": [
+6,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2592,
 "older_rating": 7.21,
 "caps_fall": 0,
@@ -2860,6 +3399,13 @@
 "league_mins": 378,
 "year_mins": 2416,
 "form_avg": 6.53,
+"share": 0.23,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 1592,
 "older_rating": 6.81,
 "caps_fall": 0,
@@ -2897,6 +3443,13 @@
 "league_mins": 1266,
 "year_mins": 2580,
 "form_avg": 7.4,
+"share": 0.7,
+"pm": [
+4,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 3882,
 "older_rating": 7.44,
 "caps_fall": 0,
@@ -2934,6 +3487,13 @@
 "league_mins": 1049,
 "year_mins": 3085,
 "form_avg": 6.18,
+"share": 0.69,
+"pm": [
+0,
+1
+],
+"wc_squad": false,
+"squads_fall": 4,
 "older_mins": 996,
 "older_rating": 6.75,
 "caps_fall": 3,
@@ -2971,6 +3531,13 @@
 "league_mins": 102,
 "year_mins": 567,
 "form_avg": 6.68,
+"share": 0.08,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 6,
 "older_mins": 834,
 "older_rating": 6.91,
 "caps_fall": 4,
@@ -3008,6 +3575,13 @@
 "league_mins": 1711,
 "year_mins": 3216,
 "form_avg": 7.47,
+"share": 0.95,
+"pm": [
+3,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 2151,
 "older_rating": 6.94,
 "caps_fall": 1,
@@ -3045,6 +3619,13 @@
 "league_mins": 1440,
 "year_mins": 3229,
 "form_avg": 6.25,
+"share": 0.8,
+"pm": [
+2,
+0
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 3510,
 "older_rating": 7.11,
 "caps_fall": 2,
@@ -3082,6 +3663,13 @@
 "league_mins": 1448,
 "year_mins": 2541,
 "form_avg": 6.9,
+"share": 0.8,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 2,
 "older_mins": 2835,
 "older_rating": 6.89,
 "caps_fall": 2,
@@ -3119,6 +3707,13 @@
 "league_mins": 270,
 "year_mins": 2428,
 "form_avg": 7.97,
+"share": 0.13,
+"pm": [
+5,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2847,
 "older_rating": 7.06,
 "caps_fall": 0,
@@ -3156,6 +3751,13 @@
 "league_mins": 788,
 "year_mins": 2614,
 "form_avg": 6.73,
+"share": 0.55,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2597,
 "older_rating": 7.21,
 "caps_fall": 0,
@@ -3193,6 +3795,13 @@
 "league_mins": 1992,
 "year_mins": 2826,
 "form_avg": 7.18,
+"share": 1,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 4,
 "older_mins": 2158,
 "older_rating": 6.86,
 "caps_fall": 2,
@@ -3230,6 +3839,13 @@
 "league_mins": 922,
 "year_mins": 2380,
 "form_avg": 7.33,
+"share": 0.6,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 944,
 "older_rating": 7.16,
 "caps_fall": 0,
@@ -3267,6 +3883,13 @@
 "league_mins": 1440,
 "year_mins": 3330,
 "form_avg": 6.83,
+"share": 0.94,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 6,
 "older_mins": 1260,
 "older_rating": 6.84,
 "caps_fall": 1,
@@ -3304,6 +3927,13 @@
 "league_mins": 883,
 "year_mins": 1405,
 "form_avg": 6.58,
+"share": 0.61,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 5,
 "older_mins": 1625,
 "older_rating": 6.66,
 "caps_fall": 4,
@@ -3341,6 +3971,13 @@
 "league_mins": 1579,
 "year_mins": 3127,
 "form_avg": 7.58,
+"share": 0.88,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 3610,
 "older_rating": 7.18,
 "caps_fall": 1,
@@ -3378,6 +4015,13 @@
 "league_mins": 1306,
 "year_mins": 2325,
 "form_avg": 6.82,
+"share": 0.73,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 3,
 "older_mins": 2831,
 "older_rating": 6.88,
 "caps_fall": 1,
@@ -3415,6 +4059,13 @@
 "league_mins": 1620,
 "year_mins": 3824,
 "form_avg": 7.2,
+"share": 1,
+"pm": [
+4,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1714,
 "older_rating": 6.84,
 "caps_fall": 0,
@@ -3452,6 +4103,13 @@
 "league_mins": 1923,
 "year_mins": 3825,
 "form_avg": 7.35,
+"share": 1,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 3018,
 "older_rating": 7.13,
 "caps_fall": 0,
@@ -3489,6 +4147,13 @@
 "league_mins": 1158,
 "year_mins": 3142,
 "form_avg": 6.98,
+"share": 0.76,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 1002,
 "older_rating": 6.96,
 "caps_fall": 0,
@@ -3526,6 +4191,13 @@
 "league_mins": 2088,
 "year_mins": 3712,
 "form_avg": 7.48,
+"share": 1,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 3423,
 "older_rating": 6.81,
 "caps_fall": 0,
@@ -3563,6 +4235,13 @@
 "league_mins": 922,
 "year_mins": 3066,
 "form_avg": 7.03,
+"share": 0.6,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1410,
 "older_rating": 7.22,
 "caps_fall": 0,
@@ -3600,6 +4279,13 @@
 "league_mins": 1916,
 "year_mins": 3680,
 "form_avg": 7.12,
+"share": 1,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 2780,
 "older_rating": 7.21,
 "caps_fall": 1,
@@ -3637,6 +4323,13 @@
 "league_mins": 1586,
 "year_mins": 2090,
 "form_avg": 7.43,
+"share": 0.88,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1625,
 "older_rating": 7.11,
 "caps_fall": 0,
@@ -3674,6 +4367,13 @@
 "league_mins": 1440,
 "year_mins": 1440,
 "form_avg": 7.02,
+"share": 0.89,
+"pm": [
+3,
+0
+],
+"wc_squad": false,
+"squads_fall": 5,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 4,
@@ -3711,6 +4411,13 @@
 "league_mins": 1799,
 "year_mins": 3599,
 "form_avg": 6.32,
+"share": 1.0,
+"pm": [
+3,
+0
+],
+"wc_squad": true,
+"squads_fall": 4,
 "older_mins": 2969,
 "older_rating": 6.86,
 "caps_fall": 1,
@@ -3748,6 +4455,13 @@
 "league_mins": 315,
 "year_mins": 658,
 "form_avg": 7.15,
+"share": 0.19,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 4,
 "older_mins": 990,
 "older_rating": 7.13,
 "caps_fall": 2,
@@ -3785,6 +4499,13 @@
 "league_mins": 1980,
 "year_mins": 3510,
 "form_avg": 7.52,
+"share": 1,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2880,
 "older_rating": 6.79,
 "caps_fall": 0,
@@ -3822,6 +4543,13 @@
 "league_mins": 2051,
 "year_mins": 3191,
 "form_avg": 7.15,
+"share": 1,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 4,
 "older_mins": 2307,
 "older_rating": 6.54,
 "caps_fall": 4,
@@ -3859,6 +4587,13 @@
 "league_mins": 1440,
 "year_mins": 3086,
 "form_avg": 7.45,
+"share": 0.94,
+"pm": [
+2,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 1403,
 "older_rating": 6.64,
 "caps_fall": 0,
@@ -3896,6 +4631,13 @@
 "league_mins": 1890,
 "year_mins": 3240,
 "form_avg": 7.07,
+"share": 1,
+"pm": [
+4,
+0
+],
+"wc_squad": false,
+"squads_fall": 2,
 "older_mins": 2250,
 "older_rating": 7.21,
 "caps_fall": 0,
@@ -3933,6 +4675,13 @@
 "league_mins": 1440,
 "year_mins": 3240,
 "form_avg": 7.28,
+"share": 0.94,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1665,
 "older_rating": 7.0,
 "caps_fall": 0,
@@ -3970,6 +4719,13 @@
 "league_mins": 1348,
 "year_mins": 2757,
 "form_avg": 7.38,
+"share": 0.75,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 7,
 "older_mins": 2379,
 "older_rating": 7.33,
 "caps_fall": 5,
@@ -4007,6 +4763,13 @@
 "league_mins": 1980,
 "year_mins": 3920,
 "form_avg": 7.25,
+"share": 1,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 3076,
 "older_rating": 7.22,
 "caps_fall": 0,
@@ -4044,6 +4807,13 @@
 "league_mins": 1269,
 "year_mins": 2361,
 "form_avg": 7.3,
+"share": 0.83,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1529,
 "older_rating": 6.78,
 "caps_fall": 0,
@@ -4081,6 +4851,13 @@
 "league_mins": 0,
 "year_mins": 840,
 "form_avg": 6.78,
+"share": 0.0,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 5,
 "older_mins": 450,
 "older_rating": 6.52,
 "caps_fall": 1,
@@ -4118,6 +4895,13 @@
 "league_mins": 0,
 "year_mins": 917,
 "form_avg": 6.15,
+"share": 0.0,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 902,
 "older_rating": 7.08,
 "caps_fall": 4,
@@ -4155,6 +4939,13 @@
 "league_mins": 884,
 "year_mins": 1220,
 "form_avg": 6.87,
+"share": 0.58,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 248,
 "older_rating": 7.15,
 "caps_fall": 1,
@@ -4192,6 +4983,13 @@
 "league_mins": 1421,
 "year_mins": 2575,
 "form_avg": 7.03,
+"share": 0.88,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 0,
@@ -4229,6 +5027,13 @@
 "league_mins": 857,
 "year_mins": 1635,
 "form_avg": 7.12,
+"share": 0.56,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 698,
 "older_rating": 6.6,
 "caps_fall": 0,
@@ -4266,6 +5071,13 @@
 "league_mins": 1187,
 "year_mins": 1912,
 "form_avg": 7.2,
+"share": 0.73,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2369,
 "older_rating": 7.37,
 "caps_fall": 0,
@@ -4303,6 +5115,13 @@
 "league_mins": 1229,
 "year_mins": 3015,
 "form_avg": 6.97,
+"share": 0.8,
+"pm": [
+4,
+0
+],
+"wc_squad": false,
+"squads_fall": 4,
 "older_mins": 1582,
 "older_rating": 6.95,
 "caps_fall": 3,
@@ -4340,6 +5159,13 @@
 "league_mins": 1890,
 "year_mins": 3330,
 "form_avg": 7.6,
+"share": 1,
+"pm": [
+4,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 3420,
 "older_rating": 7.0,
 "caps_fall": 0,
@@ -4377,6 +5203,13 @@
 "league_mins": 995,
 "year_mins": 2522,
 "form_avg": 6.62,
+"share": 0.65,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 920,
 "older_rating": 6.95,
 "caps_fall": 0,
@@ -4414,6 +5247,13 @@
 "league_mins": 0,
 "year_mins": 1463,
 "form_avg": 6.68,
+"share": 0.0,
+"pm": [
+2,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 1162,
 "older_rating": 7.02,
 "caps_fall": 0,
@@ -4451,6 +5291,13 @@
 "league_mins": 429,
 "year_mins": 779,
 "form_avg": 6.55,
+"share": 0.32,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 2,
 "older_mins": 670,
 "older_rating": 6.58,
 "caps_fall": 1,
@@ -4488,6 +5335,13 @@
 "league_mins": 631,
 "year_mins": 1950,
 "form_avg": 6.5,
+"share": 0.41,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 4,
 "older_mins": 611,
 "older_rating": 6.65,
 "caps_fall": 4,
@@ -4525,6 +5379,13 @@
 "league_mins": 1494,
 "year_mins": 2385,
 "form_avg": 7.58,
+"share": 0.83,
+"pm": [
+5,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1992,
 "older_rating": 6.96,
 "caps_fall": 0,
@@ -4562,6 +5423,13 @@
 "league_mins": 1059,
 "year_mins": 3243,
 "form_avg": 6.92,
+"share": 0.69,
+"pm": [
+3,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1470,
 "older_rating": 7.19,
 "caps_fall": 0,
@@ -4599,6 +5467,13 @@
 "league_mins": 878,
 "year_mins": 2762,
 "form_avg": 6.72,
+"share": 0.57,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 2,
 "older_mins": 1095,
 "older_rating": 6.81,
 "caps_fall": 2,
@@ -4636,6 +5511,13 @@
 "league_mins": 666,
 "year_mins": 1200,
 "form_avg": 6.92,
+"share": 0.37,
+"pm": [
+0,
+1
+],
+"wc_squad": true,
+"squads_fall": 3,
 "older_mins": 1250,
 "older_rating": 6.69,
 "caps_fall": 3,
@@ -4673,6 +5555,13 @@
 "league_mins": 1592,
 "year_mins": 3027,
 "form_avg": 6.85,
+"share": 0.88,
+"pm": [
+3,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 589,
 "older_rating": 7.24,
 "caps_fall": 1,
@@ -4710,6 +5599,13 @@
 "league_mins": 557,
 "year_mins": 1248,
 "form_avg": 6.65,
+"share": 0.36,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 3,
 "older_mins": 445,
 "older_rating": 6.57,
 "caps_fall": 2,
@@ -4747,6 +5643,13 @@
 "league_mins": 1676,
 "year_mins": 2799,
 "form_avg": 7.2,
+"share": 0.93,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 2459,
 "older_rating": 6.82,
 "caps_fall": 1,
@@ -4784,6 +5687,13 @@
 "league_mins": 596,
 "year_mins": 2544,
 "form_avg": 6.87,
+"share": 0.39,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1523,
 "older_rating": 6.98,
 "caps_fall": 0,
@@ -4821,6 +5731,13 @@
 "league_mins": 1440,
 "year_mins": 2848,
 "form_avg": 7.37,
+"share": 0.94,
+"pm": [
+0,
+1
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1246,
 "older_rating": 6.76,
 "caps_fall": 0,
@@ -4858,6 +5775,13 @@
 "league_mins": 1419,
 "year_mins": 2798,
 "form_avg": 7.28,
+"share": 0.93,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 1321,
 "older_rating": 6.78,
 "caps_fall": 1,
@@ -4895,6 +5819,13 @@
 "league_mins": 0,
 "year_mins": 0,
 "form_avg": 0,
+"share": 0.0,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 1988,
 "older_rating": 6.72,
 "caps_fall": 0,
@@ -4932,6 +5863,13 @@
 "league_mins": 0,
 "year_mins": 1615,
 "form_avg": 6.78,
+"share": 0.0,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 2550,
 "older_rating": 6.75,
 "caps_fall": 0,
@@ -4969,6 +5907,13 @@
 "league_mins": 1546,
 "year_mins": 3004,
 "form_avg": 6.7,
+"share": 0.86,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 1558,
 "older_rating": 6.84,
 "caps_fall": 1,
@@ -5006,6 +5951,13 @@
 "league_mins": 0,
 "year_mins": 1241,
 "form_avg": 6.85,
+"share": 0.0,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2475,
 "older_rating": 7.49,
 "caps_fall": 0,
@@ -5043,6 +5995,13 @@
 "league_mins": 1429,
 "year_mins": 2493,
 "form_avg": 7.13,
+"share": 0.84,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 2,
 "older_mins": 2911,
 "older_rating": 6.49,
 "caps_fall": 1,
@@ -5080,6 +6039,13 @@
 "league_mins": 733,
 "year_mins": 1808,
 "form_avg": 6.92,
+"share": 0.48,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 558,
 "older_rating": 6.72,
 "caps_fall": 0,
@@ -5117,6 +6083,13 @@
 "league_mins": 1108,
 "year_mins": 2119,
 "form_avg": 7.1,
+"share": 0.62,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 1039,
 "older_rating": 6.9,
 "caps_fall": 1,
@@ -5154,6 +6127,13 @@
 "league_mins": 1093,
 "year_mins": 2137,
 "form_avg": 6.98,
+"share": 0.61,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2194,
 "older_rating": 6.93,
 "caps_fall": 0,
@@ -5191,6 +6171,13 @@
 "league_mins": 26,
 "year_mins": 183,
 "form_avg": 5.65,
+"share": 0.02,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 677,
 "older_rating": 6.92,
 "caps_fall": 0,
@@ -5228,6 +6215,13 @@
 "league_mins": 671,
 "year_mins": 671,
 "form_avg": 7.43,
+"share": 0.37,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 2,
 "older_mins": 2281,
 "older_rating": 7.24,
 "caps_fall": 1,
@@ -5265,6 +6259,13 @@
 "league_mins": 881,
 "year_mins": 1331,
 "form_avg": 6.98,
+"share": 0.49,
+"pm": [
+3,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2479,
 "older_rating": 6.48,
 "caps_fall": 0,
@@ -5302,6 +6303,13 @@
 "league_mins": 2290,
 "year_mins": 3188,
 "form_avg": 7.22,
+"share": 1,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 617,
 "older_rating": 6.45,
 "caps_fall": 0,
@@ -5339,6 +6347,13 @@
 "league_mins": 0,
 "year_mins": 1334,
 "form_avg": 6.37,
+"share": 0.0,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 3038,
 "older_rating": 6.9,
 "caps_fall": 0,
@@ -5376,6 +6391,13 @@
 "league_mins": 788,
 "year_mins": 1499,
 "form_avg": 7.23,
+"share": 0.46,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2446,
 "older_rating": 6.98,
 "caps_fall": 0,
@@ -5413,6 +6435,13 @@
 "league_mins": 1197,
 "year_mins": 2437,
 "form_avg": 7.4,
+"share": 0.89,
+"pm": [
+3,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 0,
@@ -5450,6 +6479,13 @@
 "league_mins": 1247,
 "year_mins": 2416,
 "form_avg": 6.77,
+"share": 0.69,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 1517,
 "older_rating": 6.77,
 "caps_fall": 1,
@@ -5487,6 +6523,13 @@
 "league_mins": 1233,
 "year_mins": 2329,
 "form_avg": 7.22,
+"share": 0.81,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 687,
 "older_rating": 7.13,
 "caps_fall": 0,
@@ -5524,6 +6567,13 @@
 "league_mins": 1188,
 "year_mins": 1264,
 "form_avg": 7.25,
+"share": 0.66,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 0,
@@ -5561,6 +6611,13 @@
 "league_mins": 547,
 "year_mins": 1901,
 "form_avg": 7.2,
+"share": 0.36,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1144,
 "older_rating": 6.8,
 "caps_fall": 0,
@@ -5598,6 +6655,13 @@
 "league_mins": 1800,
 "year_mins": 3870,
 "form_avg": 6.85,
+"share": 1,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 5,
 "older_mins": 3960,
 "older_rating": 6.94,
 "caps_fall": 1,
@@ -5635,6 +6699,13 @@
 "league_mins": 285,
 "year_mins": 1780,
 "form_avg": 6.37,
+"share": 0.19,
+"pm": [
+5,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 393,
 "older_rating": 7.5,
 "caps_fall": 0,
@@ -5672,6 +6743,13 @@
 "league_mins": 1248,
 "year_mins": 2213,
 "form_avg": 7.22,
+"share": 0.69,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 920,
 "older_rating": 6.55,
 "caps_fall": 1,
@@ -5709,6 +6787,13 @@
 "league_mins": 471,
 "year_mins": 1131,
 "form_avg": 6.82,
+"share": 0.31,
+"pm": [
+1,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 533,
 "older_rating": 6.78,
 "caps_fall": 0,
@@ -5746,6 +6831,13 @@
 "league_mins": 355,
 "year_mins": 780,
 "form_avg": 6.88,
+"share": 0.22,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 1820,
 "older_rating": 7.14,
 "caps_fall": 1,
@@ -5783,6 +6875,13 @@
 "league_mins": 580,
 "year_mins": 774,
 "form_avg": 7.05,
+"share": 0.38,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 1994,
 "older_rating": 6.97,
 "caps_fall": 0,
@@ -5820,6 +6919,13 @@
 "league_mins": 881,
 "year_mins": 2186,
 "form_avg": 7.05,
+"share": 0.49,
+"pm": [
+2,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 2002,
 "older_rating": 6.97,
 "caps_fall": 0,
@@ -5857,6 +6963,13 @@
 "league_mins": 1004,
 "year_mins": 3806,
 "form_avg": 6.72,
+"share": 0.66,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1320,
 "older_rating": 7.05,
 "caps_fall": 0,
@@ -5894,6 +7007,13 @@
 "league_mins": 1049,
 "year_mins": 1235,
 "form_avg": 6.83,
+"share": 0.58,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1531,
 "older_rating": 7.27,
 "caps_fall": 0,
@@ -5931,6 +7051,13 @@
 "league_mins": 1553,
 "year_mins": 2993,
 "form_avg": 6.65,
+"share": 0.86,
+"pm": [
+4,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 345,
 "older_rating": 6.73,
 "caps_fall": 0,
@@ -5968,6 +7095,13 @@
 "league_mins": 652,
 "year_mins": 2314,
 "form_avg": 6.83,
+"share": 0.36,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2024,
 "older_rating": 6.68,
 "caps_fall": 0,
@@ -6005,6 +7139,13 @@
 "league_mins": 1031,
 "year_mins": 2703,
 "form_avg": 6.95,
+"share": 0.5,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 933,
 "older_rating": 7.08,
 "caps_fall": 0,
@@ -6042,6 +7183,13 @@
 "league_mins": 622,
 "year_mins": 1474,
 "form_avg": 7.03,
+"share": 0.35,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2132,
 "older_rating": 7.2,
 "caps_fall": 0,
@@ -6079,6 +7227,13 @@
 "league_mins": 718,
 "year_mins": 2450,
 "form_avg": 6.85,
+"share": 0.47,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2961,
 "older_rating": 6.9,
 "caps_fall": 0,
@@ -6116,6 +7271,13 @@
 "league_mins": 364,
 "year_mins": 2124,
 "form_avg": 6.67,
+"share": 0.24,
+"pm": [
+3,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 600,
 "older_rating": 6.98,
 "caps_fall": 0,
@@ -6153,6 +7315,13 @@
 "league_mins": 199,
 "year_mins": 1465,
 "form_avg": 6.98,
+"share": 0.15,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1505,
 "older_rating": 6.92,
 "caps_fall": 0,
@@ -6190,6 +7359,13 @@
 "league_mins": 1348,
 "year_mins": 2177,
 "form_avg": 6.7,
+"share": 0.75,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2573,
 "older_rating": 6.7,
 "caps_fall": 0,
@@ -6227,6 +7403,13 @@
 "league_mins": 1212,
 "year_mins": 2352,
 "form_avg": 7.52,
+"share": 0.71,
+"pm": [
+3,
+0
+],
+"wc_squad": false,
+"squads_fall": 2,
 "older_mins": 1990,
 "older_rating": 6.66,
 "caps_fall": 1,
@@ -6264,6 +7447,13 @@
 "league_mins": 997,
 "year_mins": 1550,
 "form_avg": 7.03,
+"share": 0.55,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 0,
@@ -6301,6 +7491,13 @@
 "league_mins": 1845,
 "year_mins": 3329,
 "form_avg": 6.47,
+"share": 1,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2232,
 "older_rating": 6.87,
 "caps_fall": 0,
@@ -6338,6 +7535,13 @@
 "league_mins": 816,
 "year_mins": 926,
 "form_avg": 7.48,
+"share": 0.6,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1192,
 "older_rating": 7.06,
 "caps_fall": 0,
@@ -6375,6 +7579,13 @@
 "league_mins": 709,
 "year_mins": 1597,
 "form_avg": 6.95,
+"share": 0.39,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1542,
 "older_rating": 6.74,
 "caps_fall": 0,
@@ -6412,6 +7623,13 @@
 "league_mins": 630,
 "year_mins": 1662,
 "form_avg": 6.57,
+"share": 0.41,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1170,
 "older_rating": 6.79,
 "caps_fall": 0,
@@ -6449,6 +7667,13 @@
 "league_mins": 813,
 "year_mins": 1714,
 "form_avg": 6.65,
+"share": 0.53,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 928,
 "older_rating": 6.83,
 "caps_fall": 0,
@@ -6486,6 +7711,13 @@
 "league_mins": 648,
 "year_mins": 1959,
 "form_avg": 7.02,
+"share": 0.42,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 604,
 "older_rating": 6.73,
 "caps_fall": 0,
@@ -6523,6 +7755,13 @@
 "league_mins": 929,
 "year_mins": 1346,
 "form_avg": 6.93,
+"share": 0.52,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2644,
 "older_rating": 7.5,
 "caps_fall": 0,
@@ -6560,6 +7799,13 @@
 "league_mins": 160,
 "year_mins": 322,
 "form_avg": 6.73,
+"share": 0.08,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 1518,
 "older_rating": 6.78,
 "caps_fall": 0,
@@ -6597,6 +7843,13 @@
 "league_mins": 510,
 "year_mins": 1673,
 "form_avg": 7.25,
+"share": 0.33,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1331,
 "older_rating": 7.09,
 "caps_fall": 0,
@@ -6634,6 +7887,13 @@
 "league_mins": 1101,
 "year_mins": 2516,
 "form_avg": 6.75,
+"share": 0.61,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1162,
 "older_rating": 7.08,
 "caps_fall": 0,
@@ -6671,6 +7931,13 @@
 "league_mins": 971,
 "year_mins": 2920,
 "form_avg": 6.75,
+"share": 0.63,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1861,
 "older_rating": 6.73,
 "caps_fall": 0,
@@ -6708,6 +7975,13 @@
 "league_mins": 610,
 "year_mins": 1970,
 "form_avg": 6.77,
+"share": 0.34,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2528,
 "older_rating": 6.98,
 "caps_fall": 0,
@@ -6745,6 +8019,13 @@
 "league_mins": 295,
 "year_mins": 2047,
 "form_avg": 6.8,
+"share": 0.16,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2217,
 "older_rating": 7.18,
 "caps_fall": 0,
@@ -6782,6 +8063,13 @@
 "league_mins": 39,
 "year_mins": 1256,
 "form_avg": 7.22,
+"share": 0.02,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 0,
@@ -6819,6 +8107,13 @@
 "league_mins": 1386,
 "year_mins": 3030,
 "form_avg": 6.4,
+"share": 0.77,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 3286,
 "older_rating": 6.64,
 "caps_fall": 1,
@@ -6856,6 +8151,13 @@
 "league_mins": 0,
 "year_mins": 480,
 "form_avg": 7.15,
+"share": 0.0,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 750,
 "older_rating": 6.94,
 "caps_fall": 0,
@@ -6893,6 +8195,13 @@
 "league_mins": 969,
 "year_mins": 2184,
 "form_avg": 6.42,
+"share": 0.54,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 1227,
 "older_rating": 6.91,
 "caps_fall": 0,
@@ -6930,6 +8239,13 @@
 "league_mins": 171,
 "year_mins": 285,
 "form_avg": 6.43,
+"share": 0.12,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 821,
 "older_rating": 6.58,
 "caps_fall": 0,
@@ -6967,6 +8283,13 @@
 "league_mins": 446,
 "year_mins": 703,
 "form_avg": 6.7,
+"share": 0.29,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 63,
 "older_rating": 6.48,
 "caps_fall": 0,
@@ -7004,6 +8327,13 @@
 "league_mins": 248,
 "year_mins": 839,
 "form_avg": 6.65,
+"share": 0.16,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 420,
 "older_rating": 6.84,
 "caps_fall": 0,
@@ -7041,6 +8371,13 @@
 "league_mins": 0,
 "year_mins": 135,
 "form_avg": 6.3,
+"share": 0.0,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2475,
 "older_rating": 6.49,
 "caps_fall": 0,
@@ -7078,6 +8415,13 @@
 "league_mins": 620,
 "year_mins": 1680,
 "form_avg": 6.67,
+"share": 0.41,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 581,
 "older_rating": 6.7,
 "caps_fall": 0,
@@ -7115,6 +8459,13 @@
 "league_mins": 0,
 "year_mins": 1605,
 "form_avg": 7.07,
+"share": 0.0,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2175,
 "older_rating": 6.85,
 "caps_fall": 0,
@@ -7152,6 +8503,13 @@
 "league_mins": 509,
 "year_mins": 1405,
 "form_avg": 6.47,
+"share": 0.28,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1060,
 "older_rating": 7.05,
 "caps_fall": 0,
@@ -7189,6 +8547,13 @@
 "league_mins": 1415,
 "year_mins": 3684,
 "form_avg": 6.55,
+"share": 0.71,
+"pm": [
+4,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 3275,
 "older_rating": 6.63,
 "caps_fall": 0,
@@ -7226,6 +8591,13 @@
 "league_mins": 645,
 "year_mins": 1912,
 "form_avg": 6.68,
+"share": 0.36,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1411,
 "older_rating": 6.74,
 "caps_fall": 0,
@@ -7263,6 +8635,13 @@
 "league_mins": 943,
 "year_mins": 1191,
 "form_avg": 6.75,
+"share": 0.52,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 648,
 "older_rating": 6.45,
 "caps_fall": 0,
@@ -7300,6 +8679,13 @@
 "league_mins": 173,
 "year_mins": 1155,
 "form_avg": 6.45,
+"share": 0.11,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 283,
 "older_rating": 6.71,
 "caps_fall": 0,
@@ -7337,6 +8723,13 @@
 "league_mins": 131,
 "year_mins": 773,
 "form_avg": 6.27,
+"share": 0.06,
+"pm": [
+0,
+0
+],
+"wc_squad": true,
+"squads_fall": 0,
 "older_mins": 462,
 "older_rating": 6.8,
 "caps_fall": 0,
@@ -7374,6 +8767,13 @@
 "league_mins": 0,
 "year_mins": 935,
 "form_avg": 6.77,
+"share": 0.0,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1425,
 "older_rating": 6.74,
 "caps_fall": 0,
@@ -7411,6 +8811,13 @@
 "league_mins": 196,
 "year_mins": 787,
 "form_avg": 6.22,
+"share": 0.11,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 4,
 "older_mins": 406,
 "older_rating": 6.14,
 "caps_fall": 1,
@@ -7448,6 +8855,13 @@
 "league_mins": 987,
 "year_mins": 2368,
 "form_avg": 6.78,
+"share": 0.91,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 6,
 "older_mins": 1318,
 "older_rating": 7.5,
 "caps_fall": 5,
@@ -7485,6 +8899,13 @@
 "league_mins": 778,
 "year_mins": 1093,
 "form_avg": 6.4,
+"share": 0.43,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 2,
 "older_mins": 1556,
 "older_rating": 6.78,
 "caps_fall": 1,
@@ -7522,6 +8943,13 @@
 "league_mins": 952,
 "year_mins": 1942,
 "form_avg": 6.38,
+"share": 0.62,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 0,
@@ -7559,6 +8987,13 @@
 "league_mins": 356,
 "year_mins": 433,
 "form_avg": 6,
+"share": 0.26,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1133,
 "older_rating": 6.08,
 "caps_fall": 0,
@@ -7596,6 +9031,13 @@
 "league_mins": 288,
 "year_mins": 1823,
 "form_avg": 6.32,
+"share": 0.18,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 3,
 "older_mins": 2090,
 "older_rating": 6.86,
 "caps_fall": 2,
@@ -7633,6 +9075,13 @@
 "league_mins": 618,
 "year_mins": 1251,
 "form_avg": 6.63,
+"share": 0.34,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 1558,
 "older_rating": 6.6,
 "caps_fall": 1,
@@ -7670,6 +9119,13 @@
 "league_mins": 419,
 "year_mins": 686,
 "form_avg": 6.68,
+"share": 0.23,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 1,
 "older_mins": 1830,
 "older_rating": 7.31,
 "caps_fall": 0,
@@ -7707,6 +9163,13 @@
 "league_mins": 121,
 "year_mins": 318,
 "form_avg": 6.67,
+"share": 0.07,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 298,
 "older_rating": 6.75,
 "caps_fall": 0,
@@ -7744,6 +9207,13 @@
 "league_mins": 1152,
 "year_mins": 2898,
 "form_avg": 6.28,
+"share": 0.64,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 3057,
 "older_rating": 6.68,
 "caps_fall": 0,
@@ -7781,6 +9251,13 @@
 "league_mins": 623,
 "year_mins": 1358,
 "form_avg": 6.57,
+"share": 0.35,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1642,
 "older_rating": 6.84,
 "caps_fall": 0,
@@ -7818,6 +9295,13 @@
 "league_mins": 27,
 "year_mins": 289,
 "form_avg": 6.75,
+"share": 0.01,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1125,
 "older_rating": 6.47,
 "caps_fall": 0,
@@ -7855,6 +9339,13 @@
 "league_mins": 0,
 "year_mins": 1146,
 "form_avg": 7.05,
+"share": 0.0,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1538,
 "older_rating": 6.7,
 "caps_fall": 0,
@@ -7892,6 +9383,13 @@
 "league_mins": 0,
 "year_mins": 450,
 "form_avg": 6.84,
+"share": 0.0,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1875,
 "older_rating": 6.62,
 "caps_fall": 0,
@@ -7929,6 +9427,13 @@
 "league_mins": 567,
 "year_mins": 975,
 "form_avg": 6.67,
+"share": 0.27,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1231,
 "older_rating": 6.63,
 "caps_fall": 0,
@@ -7966,6 +9471,13 @@
 "league_mins": 424,
 "year_mins": 2252,
 "form_avg": 7.07,
+"share": 0.21,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1705,
 "older_rating": 6.75,
 "caps_fall": 0,
@@ -8003,6 +9515,13 @@
 "league_mins": 10,
 "year_mins": 778,
 "form_avg": 6.57,
+"share": 0.01,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2175,
 "older_rating": 6.87,
 "caps_fall": 0,
@@ -8040,6 +9559,13 @@
 "league_mins": 135,
 "year_mins": 1601,
 "form_avg": 6.52,
+"share": 0.07,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1372,
 "older_rating": 6.73,
 "caps_fall": 0,
@@ -8077,6 +9603,13 @@
 "league_mins": 41,
 "year_mins": 124,
 "form_avg": 6.22,
+"share": 0.03,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 198,
 "older_rating": 6.5,
 "caps_fall": 0,
@@ -8114,6 +9647,13 @@
 "league_mins": 1080,
 "year_mins": 1504,
 "form_avg": 6.7,
+"share": 0.67,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1305,
 "older_rating": 6.76,
 "caps_fall": 0,
@@ -8151,6 +9691,13 @@
 "league_mins": 120,
 "year_mins": 706,
 "form_avg": 6.62,
+"share": 0.07,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 817,
 "older_rating": 6.62,
 "caps_fall": 0,
@@ -8188,6 +9735,13 @@
 "league_mins": 10,
 "year_mins": 313,
 "form_avg": 6.5,
+"share": 0.01,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 338,
 "older_rating": 6.21,
 "caps_fall": 0,
@@ -8225,6 +9779,13 @@
 "league_mins": 46,
 "year_mins": 1215,
 "form_avg": 6.23,
+"share": 0.03,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 372,
 "older_rating": 6.66,
 "caps_fall": 0,
@@ -8262,6 +9823,13 @@
 "league_mins": 594,
 "year_mins": 1792,
 "form_avg": 7.23,
+"share": 0.47,
+"pm": [
+2,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1980,
 "older_rating": 6.66,
 "caps_fall": 0,
@@ -8299,6 +9867,13 @@
 "league_mins": 31,
 "year_mins": 1320,
 "form_avg": 6.28,
+"share": 0.02,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 5,
 "older_mins": 715,
 "older_rating": 6.27,
 "caps_fall": 3,
@@ -8336,6 +9911,13 @@
 "league_mins": 180,
 "year_mins": 1235,
 "form_avg": 6.65,
+"share": 0.11,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 6,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 5,
@@ -8373,6 +9955,13 @@
 "league_mins": 848,
 "year_mins": 1413,
 "form_avg": 6.53,
+"share": 0.47,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1195,
 "older_rating": 6.56,
 "caps_fall": 0,
@@ -8410,6 +9999,13 @@
 "league_mins": 107,
 "year_mins": 312,
 "form_avg": 6.25,
+"share": 0.07,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 89,
 "older_rating": 6.52,
 "caps_fall": 0,
@@ -8447,6 +10043,13 @@
 "league_mins": 203,
 "year_mins": 203,
 "form_avg": 6.82,
+"share": 0.1,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 372,
 "older_rating": 6.7,
 "caps_fall": 0,
@@ -8484,6 +10087,13 @@
 "league_mins": 609,
 "year_mins": 1472,
 "form_avg": 6.23,
+"share": 0.29,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2110,
 "older_rating": 6.63,
 "caps_fall": 0,
@@ -8521,6 +10131,13 @@
 "league_mins": 451,
 "year_mins": 500,
 "form_avg": 6.03,
+"share": 0.33,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 0,
@@ -8558,6 +10175,13 @@
 "league_mins": 0,
 "year_mins": 810,
 "form_avg": 6.08,
+"share": 0.0,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2025,
 "older_rating": 6.89,
 "caps_fall": 0,
@@ -8595,6 +10219,13 @@
 "league_mins": 121,
 "year_mins": 1502,
 "form_avg": 6.32,
+"share": 0.06,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2100,
 "older_rating": 6.83,
 "caps_fall": 0,
@@ -8632,6 +10263,13 @@
 "league_mins": 0,
 "year_mins": 0,
 "form_avg": 0,
+"share": 0.0,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1125,
 "older_rating": 6.92,
 "caps_fall": 0,
@@ -8669,6 +10307,13 @@
 "league_mins": 708,
 "year_mins": 1554,
 "form_avg": 7.08,
+"share": 0.66,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1110,
 "older_rating": 6.45,
 "caps_fall": 0,
@@ -8706,6 +10351,13 @@
 "league_mins": 1440,
 "year_mins": 1627,
 "form_avg": 0,
+"share": 0.89,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 0,
@@ -8743,6 +10395,13 @@
 "league_mins": 119,
 "year_mins": 512,
 "form_avg": 6.42,
+"share": 0.09,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1500,
 "older_rating": 6.25,
 "caps_fall": 0,
@@ -8780,6 +10439,13 @@
 "league_mins": 89,
 "year_mins": 332,
 "form_avg": 6.35,
+"share": 0.07,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 0,
@@ -8817,6 +10483,13 @@
 "league_mins": 109,
 "year_mins": 1511,
 "form_avg": 6.87,
+"share": 0.1,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 975,
 "older_rating": 6.68,
 "caps_fall": 0,
@@ -8854,6 +10527,13 @@
 "league_mins": 325,
 "year_mins": 1485,
 "form_avg": 6.42,
+"share": 0.36,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1279,
 "older_rating": 6.4,
 "caps_fall": 0,
@@ -8891,6 +10571,13 @@
 "league_mins": 7,
 "year_mins": 1171,
 "form_avg": 6.68,
+"share": 0.01,
+"pm": [
+1,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 2175,
 "older_rating": 6.9,
 "caps_fall": 0,
@@ -8928,6 +10615,13 @@
 "league_mins": 240,
 "year_mins": 433,
 "form_avg": 6.48,
+"share": 0.22,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1350,
 "older_rating": 6.67,
 "caps_fall": 0,
@@ -8965,6 +10659,13 @@
 "league_mins": 58,
 "year_mins": 622,
 "form_avg": 6.37,
+"share": 0.05,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 0,
@@ -9002,6 +10703,13 @@
 "league_mins": 328,
 "year_mins": 1678,
 "form_avg": 6.25,
+"share": 0.3,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 608,
 "older_rating": 6.56,
 "caps_fall": 0,
@@ -9039,6 +10747,13 @@
 "league_mins": 0,
 "year_mins": 0,
 "form_avg": 0,
+"share": 0.0,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 188,
 "older_rating": 6.07,
 "caps_fall": 0,
@@ -9076,6 +10791,13 @@
 "league_mins": 150,
 "year_mins": 780,
 "form_avg": 6.15,
+"share": 0.14,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 1425,
 "older_rating": 6.94,
 "caps_fall": 0,
@@ -9113,6 +10835,13 @@
 "league_mins": 0,
 "year_mins": 0,
 "form_avg": 0,
+"share": 0.0,
+"pm": [
+0,
+0
+],
+"wc_squad": false,
+"squads_fall": 0,
 "older_mins": 0,
 "older_rating": 0,
 "caps_fall": 0,

@@ -85,3 +85,20 @@ a.row.me .nm{font-weight:500}
 .u20 .nm{white-space:normal}
 .u20 .sub{display:block;color:var(--soft);font-size:13px;font-weight:400}
 @media (max-width:759px){.u20 .three{gap:36px}}
+
+/* player page: the score explained, and the position table */
+.why{display:grid;grid-template-columns:9.5em minmax(0,1fr) auto;gap:0 20px;max-width:900px}
+.why>*{padding:7px 0;border-bottom:1px solid var(--line)}
+.why .hd{grid-column:1/-1;display:flex;justify-content:space-between;font-weight:500;border-bottom:0;padding-top:16px}
+.why .py{color:var(--soft)}
+.why .pp{text-align:right;white-space:nowrap;font-weight:500}
+.ct{display:grid;grid-template-columns:2.2em 3em minmax(0,1.4fr) minmax(0,1fr) 4.5em 4em 4.5em 3em;column-gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.ct>:nth-child(n+5){text-align:right}
+.ct.hd2{color:var(--soft);font-size:13px}
+.ct.me .nm{font-weight:500}
+.ct.me{box-shadow:inset 3px 0 0 var(--ink);padding-left:8px;margin-left:-11px}
+a.ct:hover .nm{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:759px){
+ .why{grid-template-columns:minmax(0,1fr) auto}.why .pl{grid-column:1;border-bottom:0;padding-bottom:0}.why .pp{grid-column:2;grid-row:span 2;align-self:center;border-bottom:1px solid var(--line)}.why .py{grid-column:1;padding-top:0;font-size:13px}
+ .ct{grid-template-columns:2em 2.8em minmax(0,1fr) 3.2em 3em}.ct .c1,.ct .c2{display:none}.ct .c2:nth-child(5){display:block}
+}

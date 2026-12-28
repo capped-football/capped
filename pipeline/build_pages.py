@@ -9,6 +9,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SITE = 'https://capped.football'
 E = html.escape
 NAT = {'USA': 'United States', 'MEX': 'Mexico', 'CAN': 'Canada'}
+THE = {'USA': 'the United States', 'MEX': 'Mexico', 'CAN': 'Canada'}
 GROUP = {'G': 'goalkeepers', 'C': 'centre backs', 'B': 'fullbacks', 'M': 'midfielders', 'A': 'attackers'}
 PARTS = [('Club', None, 'clubpts', 60), ('Quality', 'quality', '', 40), ('Role', 'role', '', 15), ('Form', 'form', '', 5),
          ('Country', None, 'countrypts', 40), ('National team', 'natperf', '', 30), ('Standing', 'standing', '', 8), ('Captain', 'cap', '', 2)]
@@ -31,14 +32,47 @@ def short(d):
 
 
 def parts(p):
-    out = ['<div class="parts">']
-    plist = [('Standing', 'standing', '', 6) if x[1] == 'standing' else x for x in PARTS] + [('Awards', 'awards', '', 2)] if p.get('v2') else PARTS
-    for label, key, head, mx in plist:
-        if not key:
-            out.append('<div class="hd"><span>%s</span><span>%.1f of %d</span></div>' % (label, p[head], mx)); continue
-        v = float(p[key])
-        out.append('<span>%s</span><span class="bar2"><i style="width:%.0f%%"></i></span><span>%.1f / %d</span>' % (label, max(0, min(100, v / mx * 100)), v, mx))
+    """Each part of the score with the fact behind it, in plain words."""
+    v2 = p.get('v2')
+    def line(label, why, pts, mx):
+        return '<span class="pl">%s</span><span class="py">%s</span><span class="pp">%.1f / %d</span>' % (label, why, pts, mx)
+    plural = lambda n, w: '%d %s%s' % (n, w, '' if n == 1 else 's')
+    if p['year_mins'] or p.get('older_mins'):
+        q = '%.2f average rating, weighted to recent matches. %s, %s.' % (p['rating'], E(p['club']), E(p['league']))
+    else:
+        q = 'No club matches in the last two years.'
+    role = '%d%% of his club\'s league minutes this season.' % round(p['share'] * 100) if p['league_mins'] else 'No league minutes this season.'
+    if p['form_avg'] and p['rating']:
+        gap = p['form_avg'] - p['rating']
+        form = '%.2f in his last six, %s his average.' % (p['form_avg'], 'above' if gap > .1 else 'below' if gap < -.1 else 'level with')
+    else:
+        form = 'No recent matches.'
+    if p['nat_mins']:
+        nt = ('%.2f at the World Cup. ' % p['wc_rating'] if p['wc_min'] and p['wc_rating'] else '') + '{:,} minutes for {} in 2026.'.format(p['nat_mins'], THE[p['nat']])
+    else:
+        nt = 'No minutes for %s in 2026.' % THE[p['nat']]
+    stand = ('In the World Cup squad. ' if p['wc_squad'] else 'Not in the World Cup squad. ') + ('%s since.' % plural(p['squads_fall'], 'squad') if p['squads_fall'] else 'No call-ups since.')
+    out = ['<div class="why">',
+           '<div class="hd"><span>Club</span><span>%.1f of 60</span></div>' % p['clubpts'],
+           line('Performance', q, p['quality'], 40), line('Playing time', role, p['role'], 15), line('Recent form', form, p['form'], 5),
+           '<div class="hd"><span>Country</span><span>%.1f of 40</span></div>' % p['countrypts'],
+           line('Performance', nt, p['natperf'], 30), line('Call-ups', stand, p['standing'], 6 if v2 else 8)]
+    if v2:
+        a, c = p['pm']
+        aw = ('%s: %s for his club, %s for his country.' % (plural(a + c, 'player of the match award'), a, c)) if a + c else 'No player of the match awards in the last year.'
+        out.append(line('Awards', aw, p['awards'], 2))
+    if p['cap']: out.append(line('Captain', 'National team captain.', p['cap'], 2))
     return ''.join(out) + '</div>'
+
+
+def compare(p, P):
+    """His position across all three countries: the top eight, plus him if he is outside it."""
+    grp = [q for q in P if q['grp'] == p['grp']]
+    show = grp[:8] if p in grp[:8] else grp[:7] + [p]
+    head = '<div class="ct hd2"><span>#</span><span></span><span>Player</span><span class="c1">Club</span><span class="c2">Rating</span><span class="c2">Club</span><span class="c2">Country</span><span>Score</span></div>'
+    body = ''.join('<a class="ct%s" href="/players/%s/"><span class="rk">%d</span><span class="ps">%s</span><span class="nm">%s</span><span class="c1 mt">%s</span><span class="c2">%s</span><span class="c2">%.0f</span><span class="c2">%.0f</span><span class="sc">%d</span></a>'
+                   % (' me' if q is p else '', q['slug'], grp.index(q) + 1, q['nat'], E(q['name']), E(q['club']), '%.2f' % q['rating'] if q['rating'] else '', q['clubpts'], q['countrypts'], round(q['score'])) for q in show)
+    return head + body
 
 
 def rows(players, me, rank_of):
@@ -123,11 +157,9 @@ def page(p, P, hist, updated, last):
 <li>%s of %d across USA, Mexico and Canada</li>%s
 </ul>
 </div>
-<div class="two">
 <section><h2>Where the score comes from</h2>%s</section>
-<section><h2>The numbers</h2><div class="kv">%s</div></section>
-<section><h2>Around him</h2>%s</section>
-<section><h2>%s %s</h2>%s</section>
+<section><h2>%s across USA, Mexico and Canada</h2>%s</section>
+<div class="two">
 %s
 </div>
 %s
@@ -139,8 +171,7 @@ def page(p, P, hist, updated, last):
 ''' % (E(title), E(desc), '\n<meta name="robots" content="noindex">' if thin else '', SITE, p['slug'], E(title), E(desc), SITE, ld,
        day(updated), E(p['name']), E(NAT[p['nat']]), E(p['club']), E(p['league']), ' Born %d.' % p['born'] if p.get('born') else '',
        round(p['score']), ordinal(p['rank']), len(nat), p['nat'], ordinal(grp_rank), len(grp), p['nat'], GROUP[p['grp']],
-       ordinal(reg_rank), len(P), moved, parts(p), ''.join(kv),
-       rows(around, p, lambda q: q['rank']), p['nat'], GROUP[p['grp']], rows(grp[:6] if p in grp[:6] else grp[:5] + [p], p, lambda q: grp.index(q) + 1), last_html,
+       ordinal(reg_rank), len(P), moved, parts(p), GROUP[p['grp']].capitalize(), compare(p, P), last_html,
        hist_html), thin
 
 
