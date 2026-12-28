@@ -15,11 +15,12 @@ by_id = {p['id']: p for p in players}
 num = lambda x: int(float(x)) if float(x) == int(float(x)) else float(x)
 rows, notes = {}, []
 for line in open(sys.argv[1], encoding='utf-8').read().strip().split('\n'):
-    nums, pos, born, team, lg, latest = line.split('|')
+    f = line.split('|'); nums, pos, born, team, lg, latest = f[:6]; extra = f[6:]
     v = [num(x) if x else 0 for x in nums.split(',')]
     pid = int(v[0])
     if pid not in by_id: notes.append('not in players.json: %s (%s)' % (pid, team)); continue
     rows[str(pid)] = dict(S=[v[1], v[2]], L=v[3], Y=[v[4], v[5]], form=v[6], WC=v[7:11], NF=v[11:15], FF=v[15:19], NP=[v[19], v[20]])
+    if len(extra) >= 3: rows[str(pid)].update(cap=int(extra[0] or 0), pm=[int(extra[1] or 0), int(extra[2] or 0)])
     p = by_id[pid]
     if pos: p['fmpos'] = pos
     if born: p['born'] = int(born)

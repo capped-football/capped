@@ -50,10 +50,16 @@ def score(p, f, club):
     prior = cl(q * L ** 1.5 / .75); natperf = 30 * (nq * sh + prior * (1 - sh)) * min(Wm / 1000, 1)
     stand = 8 * (.5 * min((NF[1] + NF[2] + FF[1] + FF[2]) / 3, 1) + .5 * (1 if WC[1] + WC[2] > 0 else 0))
     cap = 2 if p['name'] in CAPT else 0
+    awards = 0
+    if 'pm' in f:   # rows pulled since captaincy and awards were added
+        # Captain: 2 for the national team captain, 1 for a club captain. Awards: player of the match, 0.4 each for club and 0.8 for country, up to 2.
+        cap = 2 if p['name'] in CAPT else (1 if f.get('cap') else 0)
+        awards = min(2, .4 * f['pm'][0] + .8 * f['pm'][1])
+        stand = stand * 6 / 8   # Standing is worth 6 once awards take 2
     r1 = lambda v: round(v, 1)
     return dict(nat=p['nat'], name=p['name'], slug=slug(p['name']), league_mins=Lm, year_mins=Ym, form_avg=form, caps_fall=NF[1] + FF[1], nat_mins=WC[0] + NF[0] + FF[0] + NP[0], pos=POS[p['pos']], grp=p['pos'], ps=p.get('fmpos') or p['pos'], club=p['club'], league=LEAGUE_NAME[p['league']],
-                opta=opta, opta_est=bool(club.get('estimate')), born=p.get('born', 0), score=r1(quality + role + fm + natperf + stand + cap),
-                clubpts=r1(quality + role + fm), countrypts=r1(natperf + stand + cap), quality=r1(quality), role=r1(role),
+                opta=opta, opta_est=bool(club.get('estimate')), born=p.get('born', 0), score=r1(quality + role + fm + natperf + stand + cap + awards), awards=r1(awards), v2='pm' in f,
+                clubpts=r1(quality + role + fm), countrypts=r1(natperf + stand + cap + awards), quality=r1(quality), role=r1(role),
                 form=r1(fm), natperf=r1(natperf), standing=r1(stand), cap=cap, rating=round(r, 2), mins=Sm,
                 wc_min=WC[0], wc_rating=WC[3])
 

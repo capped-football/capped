@@ -44,6 +44,9 @@
       lg: lg[0], latest: rm[0] ? T(rm[0]).slice(0, 10) : '',
       pos: mainPos(d), born: d.birthDate && d.birthDate.utcTime ? +d.birthDate.utcTime.slice(0, 4) : 0,
       team: d.primaryTeam ? d.primaryTeam.teamName : '',
+      cap: d.isCaptain ? 1 : 0,                                   // club captain
+      pm: [club.filter(m => m.playerOfTheMatch).length, nat.filter(m => m.playerOfTheMatch).length],   // player of the match awards: club, country
+      last: rm.filter(m => m.minutesPlayed > 0).slice(0, 5).map(m => [T(m).slice(0, 10), m.teamName, m.opponentTeamName, m.leagueName, m.minutesPlayed, m.ratingProps ? m.ratingProps.rating : '']),
     };
   };
   const load = () => JSON.parse(localStorage.capped_pull || '{}');
@@ -66,8 +69,16 @@
   window.cappedStart = players => { window.__capDone = false; localStorage.removeItem('capped_errs'); cappedPull(players).then(() => { window.__capDone = true; }); return 'started ' + players.length; };
   window.cappedProgress = () => ({ stored: Object.keys(load()).length, done: !!window.__capDone, errs: JSON.parse(localStorage.capped_errs || '[]') });
   window.cappedDump = () => JSON.stringify({ pulled: new Date().toISOString().slice(0, 10), rows: load() });
-  // Compact form, one line per player: id,Sm,Sr,L,Ym,Yr,form,WC*4,NF*4,FF*4,NPm,NPr|pos|born|team|league|latest
+  // Compact form, one line per player: id,Sm,Sr,L,Ym,Yr,form,WC*4,NF*4,FF*4,NPm,NPr|pos|born|team|league|latest|clubCaptain|awardsClub|awardsCountry
   window.cappedCsv = (from = 0, to = 1e9) => Object.entries(load()).slice(from, to).map(([id, r]) =>
-    [id, ...r.S, r.L, ...r.Y, r.form, ...r.WC, ...r.NF, ...r.FF, ...r.NP].join(',') + '|' + [r.pos, r.born, r.team, r.lg, r.latest].join('|')).join('\n');
+    [id, ...r.S, r.L, ...r.Y, r.form, ...r.WC, ...r.NF, ...r.FF, ...r.NP].join(',') + '|' + [r.pos, r.born, r.team, r.lg, r.latest, r.cap, r.pm[0], r.pm[1]].join('|')).join('\n');
+  // Last five matches, one line per player: id|date;team;opponent;competition;minutes;rating|...
+  window.cappedLast = (from = 0, to = 1e9) => Object.entries(load()).slice(from, to).map(([id, r]) => id + '|' + (r.last || []).map(m => m.join(';')).join('|')).join('\n');
+  // To see what older seasons FotMob exposes for one player (for a 24-month window): await cappedProbe(688295)
+  window.cappedProbe = async id => {
+    const html = await (await fetch('/players/' + id)).text();
+    const d = JSON.parse(html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/)[1]).props.pageProps.data;
+    return JSON.stringify({ statSeasons: d.statSeasons, matchesUrl: d.matchesUrl, matchFilters: d.matchFilters, career: d.careerHistory }).slice(0, 6000);
+  };
   window.cappedReset = () => { localStorage.removeItem('capped_pull'); return 'cleared'; };
 })();
