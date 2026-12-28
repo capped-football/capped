@@ -60,7 +60,7 @@ def page(p, P, hist, updated):
         if p['form_avg']: add('Last six matches', '%.2f' % p['form_avg'])
     else:
         add('Minutes this season', '0')
-    add('Club strength (Opta)', '%s of 100%s' % (p['opta'], ', estimate' if p['opta_est'] else ''))
+    add('Club strength', '%s of 100%s' % (p['opta'], ', estimate' if p['opta_est'] else ''))
     if p['wc_min']: add('2026 World Cup', '%d minutes, %.2f' % (p['wc_min'], p['wc_rating']))
     add('Appearances since the World Cup', str(p['caps_fall']))
     add('National team minutes, 2026', '{:,}'.format(p['nat_mins']))
