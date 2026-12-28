@@ -67,7 +67,9 @@ def score(p, f, club):
     # For country, an adjusted 6.6 is a poor game and earns nothing; 7.8 earns full marks.
     Rn = sum(w * m * rt for w, m, rt in parts if rt) / Wr if Wr else 0
     nq = cl((Rn + adj - 6.6) / 1.2) if Rn else .4; real = WC[0] + NF[0] + FF[0] + NP[0]; sh = real / (real + 600)   # confidence follows real minutes, not weighted ones
-    prior = cl(q * L ** 1.5 / .75); natperf = 30 * (nq * sh + prior * (1 - sh)) * min(Wm / 1000, 1)
+    prior = cl(q * L ** 1.5 / .75); vol = min(Wm / 1000, 1)
+    # With little or no time for his country, a player still keeps 30% of what his club level projects.
+    natperf = 30 * ((nq * sh + prior * (1 - sh)) * vol + .3 * prior * (1 - vol))
     stand = 8 * (.5 * min((NF[1] + NF[2] + FF[1] + FF[2]) / 3, 1) + .5 * (1 if WC[1] + WC[2] > 0 else 0))
     cap = 2 if p['name'] in CAPT else 0
     awards = 0
@@ -78,7 +80,7 @@ def score(p, f, club):
         stand = stand * 6 / 8   # Standing is worth 6 once awards take 2
     r1 = lambda v: round(v, 1)
     return dict(id=p['id'], nat=p['nat'], name=p['name'], slug=slug(p['name']), league_mins=Lm, year_mins=Ym, form_avg=form, share=round(share, 2), pm=f.get('pm', [0, 0]), wc_squad=WC[1] + WC[2] > 0, squads_fall=NF[1] + NF[2] + FF[1] + FF[2], older_mins=round(older(f)[0]), older_rating=round(older(f)[1], 2), caps_fall=NF[1] + FF[1], nat_mins=WC[0] + NF[0] + FF[0] + NP[0], pos=POS[p['pos']], grp=p['pos'], ps=p.get('fmpos') or p['pos'], club=p['club'], league=LEAGUE_NAME[p['league']],
-                opta=opta, opta_est=bool(club.get('estimate')), born=p.get('born', 0), score=r1(quality + role + fm + natperf + stand + cap + awards), awards=r1(awards), v2='pm' in f,
+                opta=opta, opta_est=bool(club.get('estimate')), born=p.get('born', 0), nat_vol=round(vol, 2), club_rank=club.get('rank', 0), value=f.get('tm', 0), score=r1(quality + role + fm + natperf + stand + cap + awards), awards=r1(awards), v2='pm' in f,
                 clubpts=r1(quality + role + fm), countrypts=r1(natperf + stand + cap + awards), quality=r1(quality), role=r1(role),
                 form=r1(fm), natperf=r1(natperf), standing=r1(stand), cap=cap, rating=round(r, 2), mins=Sm,
                 wc_min=WC[0], wc_rating=WC[3])

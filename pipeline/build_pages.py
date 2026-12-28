@@ -39,6 +39,7 @@ def parts(p):
     plural = lambda n, w: '%d %s%s' % (n, w, '' if n == 1 else 's')
     if p['year_mins'] or p.get('older_mins'):
         q = '%.2f average rating, weighted to recent matches. %s, %s.' % (p['rating'], E(p['club']), E(p['league']))
+        if p.get('club_rank'): q += ' Club ranked %s in the world.' % ordinal(p['club_rank'])
     else:
         q = 'No club matches in the last two years.'
     role = '%d%% of his club\'s league minutes this season.' % round(p['share'] * 100) if p['league_mins'] else 'No league minutes this season.'
@@ -51,8 +52,9 @@ def parts(p):
         nt = ('%.2f at the World Cup. ' % p['wc_rating'] if p['wc_min'] and p['wc_rating'] else '') + '{:,} minutes for {} in 2026.'.format(p['nat_mins'], THE[p['nat']])
     else:
         nt = 'No minutes for %s in 2026.' % THE[p['nat']]
+    if p.get('nat_vol', 1) < .5 and p['natperf'] >= 1: nt += ' Too little to judge, so most of this is projected from his club level.'
     stand = ('In the World Cup squad. ' if p['wc_squad'] else 'Not in the World Cup squad. ') + ('%s since.' % plural(p['squads_fall'], 'squad') if p['squads_fall'] else 'No call-ups since.')
-    out = ['<div class="why">',
+    out = ['<div class="why">', '<div class="cols"><span>Part</span><span>Based on</span><span>Points</span></div>',
            '<div class="hd"><span>Club</span><span>%.1f of 60</span></div>' % p['clubpts'],
            line('Performance', q, p['quality'], 40), line('Playing time', role, p['role'], 15), line('Recent form', form, p['form'], 5),
            '<div class="hd"><span>Country</span><span>%.1f of 40</span></div>' % p['countrypts'],

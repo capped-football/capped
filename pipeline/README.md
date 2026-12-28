@@ -19,7 +19,7 @@ How the scores on capped.football get refreshed. Written so a person or an agent
    - `cappedSave()` downloads everything as `capped_pull.txt`. The owner has to allow the download and give read access to the Downloads folder.
    - Then `python3 pipeline/ingest.py capped_pull.txt` and `python3 pipeline/ingest_youth.py capped_pull.txt`. Read the notes they print.
 2. **Opta.** Open https://dataviz.theanalyst.com/opta-power-rankings/ and run `pull_opta.js` in the page. `await cappedOptaScrape()`
-   reads the top 2,000 clubs. `cappedOpta(CLUBS)`, with CLUBS the `clubs` object from `clubs.json`, returns one `Club|rating` line per club.
+   reads the top 2,000 clubs. `cappedOpta(CLUBS)`, with CLUBS the `clubs` object from `clubs.json`, returns one `Club|rating|rank` line per club (rank is the club's place in the world table, shown on player pages).
    Save that as `opta.txt` and run `python3 pipeline/opta_update.py opta.txt <date>`. Clubs marked `estimate` are outside the table and keep the default.
 3. **Pool changes.** If a player has moved club, update `club` and `league` in `players.json` and add the club to `clubs.json`.
 4. **League games.** In `capped_index.py`, update the games-played count for each league in `LG`.
