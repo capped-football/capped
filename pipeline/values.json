@@ -1,0 +1,1489 @@
+{
+ "players": {
+  "Adri Mehmeti": {
+   "v": 8000000,
+   "id": 1193844,
+   "club": "",
+   "c": 5
+  },
+  "Aidan Morris": {
+   "v": 15000000,
+   "id": 513968,
+   "club": "",
+   "c": 5
+  },
+  "Alejandro Zendejas": {
+   "v": 8000000,
+   "id": 351505,
+   "club": "",
+   "c": 4
+  },
+  "Alex Freeman": {
+   "v": 30000000,
+   "id": 985806,
+   "club": "",
+   "c": 5
+  },
+  "Anthony Markanich": {
+   "v": 4000000,
+   "id": 972467,
+   "club": "",
+   "c": 4
+  },
+  "Antonee Robinson": {
+   "v": 20000000,
+   "id": 349701,
+   "club": "",
+   "c": 5
+  },
+  "Auston Trusty": {
+   "v": 5500000,
+   "id": 389253,
+   "club": "",
+   "c": 5
+  },
+  "Ben Cremaschi": {
+   "v": 3800000,
+   "id": 999127,
+   "club": "",
+   "c": 4
+  },
+  "Brenden Aaronson": {
+   "v": 20000000,
+   "id": 393323,
+   "club": "",
+   "c": 5
+  },
+  "Brian Schwake": {
+   "v": 1000000,
+   "id": 747967,
+   "club": "",
+   "c": 5
+  },
+  "Brian White": {
+   "v": 5000000,
+   "id": 562555,
+   "club": "",
+   "c": 5
+  },
+  "Brooklyn Raines": {
+   "v": 2500000,
+   "id": 940016,
+   "club": "",
+   "c": 5
+  },
+  "Bryan Reynolds": {
+   "v": 7000000,
+   "id": 475208,
+   "club": "",
+   "c": 3
+  },
+  "Cade Cowell": {
+   "v": 3800000,
+   "id": 647235,
+   "club": "",
+   "c": 5
+  },
+  "Caleb Wiley": {
+   "v": 6000000,
+   "id": 746833,
+   "club": "",
+   "c": 5
+  },
+  "Cameron Carter-Vickers": {
+   "v": 8000000,
+   "id": 341049,
+   "club": "",
+   "c": 5
+  },
+  "Cavan Sullivan": {
+   "v": 10000000,
+   "id": 1009732,
+   "club": "",
+   "c": 5
+  },
+  "Charlie Kelman": {
+   "v": 2000000,
+   "id": 633492,
+   "club": "",
+   "c": 5
+  },
+  "Chris Brady": {
+   "v": 2500000,
+   "id": 765504,
+   "club": "",
+   "c": 5
+  },
+  "Chris Richards": {
+   "v": 28000000,
+   "id": 578539,
+   "club": "",
+   "c": 5
+  },
+  "Christian Pulisic": {
+   "v": 35000000,
+   "id": 315779,
+   "club": "",
+   "c": 5
+  },
+  "Cole Campbell": {
+   "v": 6000000,
+   "id": 866579,
+   "club": "",
+   "c": 5
+  },
+  "Cristian Roldan": {
+   "v": 3500000,
+   "id": 354792,
+   "club": "",
+   "c": 5
+  },
+  "Damion Downs": {
+   "v": 4000000,
+   "id": 820241,
+   "club": "",
+   "c": 5
+  },
+  "Daniel Munie": {
+   "v": 2500000,
+   "id": 638416,
+   "club": "",
+   "c": 5
+  },
+  "Diego Kochen": {
+   "v": 3500000,
+   "id": 938144,
+   "club": "",
+   "c": 5
+  },
+  "Diego Luna": {
+   "v": 8000000,
+   "id": 880626,
+   "club": "",
+   "c": 5
+  },
+  "Djordje Mihailovic": {
+   "v": 5500000,
+   "id": 484756,
+   "club": "",
+   "c": 5
+  },
+  "Drew Murray": {
+   "v": 400000,
+   "id": 1010903,
+   "club": "",
+   "c": 5
+  },
+  "Emmanuel Sabbi": {
+   "v": 2500000,
+   "id": 381187,
+   "club": "",
+   "c": 5
+  },
+  "Erik Palmer-Brown": {
+   "v": 1200000,
+   "id": 282199,
+   "club": "",
+   "c": 5
+  },
+  "Ethan Kohler": {
+   "v": 800000,
+   "id": 1000301,
+   "club": "",
+   "c": 5
+  },
+  "Folarin Balogun": {
+   "v": 40000000,
+   "id": 503770,
+   "club": "",
+   "c": 5
+  },
+  "Francis Westfield": {
+   "v": 2500000,
+   "id": 999299,
+   "club": "",
+   "c": 4
+  },
+  "Gabriel Slonina": {
+   "v": 2500000,
+   "id": 656316,
+   "club": "",
+   "c": 5
+  },
+  "Gabriel Wesseh": {
+   "v": 4000000,
+   "id": 1396131,
+   "club": "",
+   "c": 5
+  },
+  "George Bello": {
+   "v": 3500000,
+   "id": 504147,
+   "club": "",
+   "c": 5
+  },
+  "George Campbell": {
+   "v": 3500000,
+   "id": 585769,
+   "club": "",
+   "c": 5
+  },
+  "Gianluca Busio": {
+   "v": 7000000,
+   "id": 504209,
+   "club": "",
+   "c": 5
+  },
+  "Giovanni Reyna": {
+   "v": 10000000,
+   "id": 504215,
+   "club": "",
+   "c": 5
+  },
+  "Haji Wright": {
+   "v": 14000000,
+   "id": 315291,
+   "club": "",
+   "c": 5
+  },
+  "James Sands": {
+   "v": 5000000,
+   "id": 393321,
+   "club": "",
+   "c": 3
+  },
+  "Jesús Ferreira": {
+   "v": 4500000,
+   "id": 474249,
+   "club": "",
+   "c": 5
+  },
+  "Joe Scally": {
+   "v": 6000000,
+   "id": 504153,
+   "club": "",
+   "c": 5
+  },
+  "John Tolkin": {
+   "v": 1800000,
+   "id": 683812,
+   "club": "",
+   "c": 5
+  },
+  "Johnny Cardoso": {
+   "v": 20000000,
+   "id": 689505,
+   "club": "",
+   "c": 5
+  },
+  "Jonathan Gomez": {
+   "v": 1000000,
+   "id": 674501,
+   "club": "",
+   "c": 5
+  },
+  "Josh Sargent": {
+   "v": 16000000,
+   "id": 393325,
+   "club": "",
+   "c": 5
+  },
+  "Joshua Wynder": {
+   "v": 900000,
+   "id": 866086,
+   "club": "",
+   "c": 5
+  },
+  "Julian Hall": {
+   "v": 8000000,
+   "id": 1054470,
+   "club": "",
+   "c": 5
+  },
+  "Justin Che": {
+   "v": 1000000,
+   "id": 796429,
+   "club": "",
+   "c": 5
+  },
+  "Justin Ellis": {
+   "v": 2000000,
+   "id": 1008429,
+   "club": "",
+   "c": 5
+  },
+  "Kevin Paredes": {
+   "v": 1500000,
+   "id": 711517,
+   "club": "",
+   "c": 5
+  },
+  "Kristoffer Lund": {
+   "v": 4000000,
+   "id": 623773,
+   "club": "",
+   "c": 5
+  },
+  "Landon Emenalo": {
+   "v": 1000000,
+   "id": 1108471,
+   "club": "",
+   "c": 5
+  },
+  "Lennard Maloney": {
+   "v": 2000000,
+   "id": 392710,
+   "club": "",
+   "c": 5
+  },
+  "Logan Farrington": {
+   "v": 4000000,
+   "id": 1214806,
+   "club": "",
+   "c": 5
+  },
+  "Luca Bombino": {
+   "v": 4000000,
+   "id": 1137865,
+   "club": "",
+   "c": 5
+  },
+  "Malik Jakupovic": {
+   "v": 300000,
+   "id": 1315993,
+   "club": "",
+   "c": 5
+  },
+  "Malik Tillman": {
+   "v": 30000000,
+   "id": 467437,
+   "club": "",
+   "c": 5
+  },
+  "Mark McKenzie": {
+   "v": 7000000,
+   "id": 429259,
+   "club": "",
+   "c": 5
+  },
+  "Marlon Fossey": {
+   "v": 3000000,
+   "id": 408562,
+   "club": "",
+   "c": 5
+  },
+  "Marvin Dills": {
+   "v": 1000000,
+   "id": 1124856,
+   "club": "",
+   "c": 5
+  },
+  "Mathis Albert": {
+   "v": 8000000,
+   "id": 1193849,
+   "club": "",
+   "c": 5
+  },
+  "Matt Freese": {
+   "v": 2000000,
+   "id": 500309,
+   "club": "",
+   "c": 3
+  },
+  "Matt Turner": {
+   "v": 2500000,
+   "id": 425306,
+   "club": "",
+   "c": 5
+  },
+  "Matthew Corcoran": {
+   "v": 1500000,
+   "id": 886747,
+   "club": "",
+   "c": 3
+  },
+  "Mauricio Cuevas": {
+   "v": 1500000,
+   "id": 670800,
+   "club": "",
+   "c": 5
+  },
+  "Max Arfsten": {
+   "v": 6500000,
+   "id": 993063,
+   "club": "",
+   "c": 5
+  },
+  "Miles Robinson": {
+   "v": 3500000,
+   "id": 468022,
+   "club": "",
+   "c": 5
+  },
+  "Nathan Harriel": {
+   "v": 1500000,
+   "id": 610627,
+   "club": "",
+   "c": 5
+  },
+  "Neil Pierre": {
+   "v": 3000000,
+   "id": 1007391,
+   "club": "",
+   "c": 5
+  },
+  "Niko Tsakiris": {
+   "v": 5000000,
+   "id": 973420,
+   "club": "",
+   "c": 5
+  },
+  "Nimfasha Berchimas": {
+   "v": 1500000,
+   "id": 1000273,
+   "club": "",
+   "c": 3
+  },
+  "Nolan Norris": {
+   "v": 500000,
+   "id": 830602,
+   "club": "",
+   "c": 5
+  },
+  "Owen Wolff": {
+   "v": 4000000,
+   "id": 797414,
+   "club": "",
+   "c": 5
+  },
+  "Patrick Agyemang": {
+   "v": 8000000,
+   "id": 1089574,
+   "club": "",
+   "c": 5
+  },
+  "Patrick Schulte": {
+   "v": 3500000,
+   "id": 649397,
+   "club": "",
+   "c": 5
+  },
+  "Peyton Miller": {
+   "v": 6000000,
+   "id": 1016918,
+   "club": "",
+   "c": 5
+  },
+  "Quinn Sullivan": {
+   "v": 5000000,
+   "id": 795232,
+   "club": "",
+   "c": 5
+  },
+  "Reed Baker-Whiting": {
+   "v": 800000,
+   "id": 793957,
+   "club": "",
+   "c": 5
+  },
+  "Ricardo Pepi": {
+   "v": 27000000,
+   "id": 627207,
+   "club": "",
+   "c": 5
+  },
+  "Robert Deziel Jr.": {
+   "v": 3000000,
+   "id": 821923,
+   "club": "",
+   "c": 5
+  },
+  "Rokas Pukstas": {
+   "v": 5000000,
+   "id": 887816,
+   "club": "",
+   "c": 5
+  },
+  "Roman Celentano": {
+   "v": 2500000,
+   "id": 972454,
+   "club": "",
+   "c": 5
+  },
+  "Samuel Adeniran": {
+   "v": 5000000,
+   "id": 643088,
+   "club": "",
+   "c": 5
+  },
+  "Santiago Castaneda": {
+   "v": 10000000,
+   "id": 1005509,
+   "club": "",
+   "c": 5
+  },
+  "Sean Zawadzki": {
+   "v": 2500000,
+   "id": 600170,
+   "club": "",
+   "c": 5
+  },
+  "Sebastian Berhalter": {
+   "v": 12000000,
+   "id": 734761,
+   "club": "",
+   "c": 5
+  },
+  "Sergiño Dest": {
+   "v": 22000000,
+   "id": 361104,
+   "club": "",
+   "c": 5
+  },
+  "Snyder Brunell": {
+   "v": 3000000,
+   "id": 999382,
+   "club": "",
+   "c": 5
+  },
+  "Taha Habroune": {
+   "v": 5000000,
+   "id": 1093277,
+   "club": "",
+   "c": 5
+  },
+  "Tanner Tessmann": {
+   "v": 12000000,
+   "id": 670096,
+   "club": "",
+   "c": 5
+  },
+  "Tate Johnson": {
+   "v": 3000000,
+   "id": 1005510,
+   "club": "",
+   "c": 5
+  },
+  "Timothy Tillman": {
+   "v": 3000000,
+   "id": 310662,
+   "club": "",
+   "c": 3
+  },
+  "Timothy Weah": {
+   "v": 20000000,
+   "id": 370846,
+   "club": "",
+   "c": 5
+  },
+  "Tristan Blackmon": {
+   "v": 3500000,
+   "id": 562383,
+   "club": "",
+   "c": 5
+  },
+  "Tyler Adams": {
+   "v": 35000000,
+   "id": 332705,
+   "club": "",
+   "c": 5
+  },
+  "Weston McKennie": {
+   "v": 25000000,
+   "id": 332697,
+   "club": "",
+   "c": 5
+  },
+  "Yunus Musah": {
+   "v": 22000000,
+   "id": 503991,
+   "club": "",
+   "c": 5
+  },
+  "Zack Steffen": {
+   "v": 1500000,
+   "id": 221624,
+   "club": "",
+   "c": 5
+  },
+  "Zavier Gozo": {
+   "v": 12000000,
+   "id": 1007383,
+   "club": "",
+   "c": 5
+  },
+  "Alan Cervantes": {
+   "v": 4000000,
+   "id": 400173,
+   "club": "",
+   "c": 5
+  },
+  "Alejandro Gómez": {
+   "v": 4000000,
+   "id": 504104,
+   "club": "",
+   "c": 5
+  },
+  "Alex Padilla": {
+   "v": 3000000,
+   "id": 834483,
+   "club": "",
+   "c": 5
+  },
+  "Alexis Gutiérrez": {
+   "v": 3500000,
+   "id": 371171,
+   "club": "",
+   "c": 5
+  },
+  "Alexis Vega": {
+   "v": 7000000,
+   "id": 424689,
+   "club": "",
+   "c": 5
+  },
+  "Alexéi Domínguez": {
+   "v": 4000000,
+   "id": 955338,
+   "club": "",
+   "c": 5
+  },
+  "Armando González": {
+   "v": 10000000,
+   "id": 837619,
+   "club": "",
+   "c": 5
+  },
+  "Brian Gutiérrez": {
+   "v": 6000000,
+   "id": 724443,
+   "club": "",
+   "c": 3
+  },
+  "Bryan González": {
+   "v": 6000000,
+   "id": 704556,
+   "club": "",
+   "c": 3
+  },
+  "Carlos Acevedo": {
+   "v": 2500000,
+   "id": 356042,
+   "club": "",
+   "c": 5
+  },
+  "Carlos Moreno": {
+   "v": 3500000,
+   "id": 661481,
+   "club": "",
+   "c": 5
+  },
+  "Carlos Rodríguez": {
+   "v": 6500000,
+   "id": 534620,
+   "club": "",
+   "c": 5
+  },
+  "César Huerta": {
+   "v": 2500000,
+   "id": 540315,
+   "club": "",
+   "c": 5
+  },
+  "César Montes": {
+   "v": 7000000,
+   "id": 387687,
+   "club": "",
+   "c": 5
+  },
+  "Dagoberto Espinoza": {
+   "v": 5000000,
+   "id": 959193,
+   "club": "",
+   "c": 5
+  },
+  "Denzell García": {
+   "v": 6000000,
+   "id": 997057,
+   "club": "",
+   "c": 5
+  },
+  "Diego Campillo": {
+   "v": 7000000,
+   "id": 802857,
+   "club": "",
+   "c": 3
+  },
+  "Diego Lainez": {
+   "v": 6000000,
+   "id": 371174,
+   "club": "",
+   "c": 5
+  },
+  "Edson Álvarez": {
+   "v": 7000000,
+   "id": 401356,
+   "club": "",
+   "c": 5
+  },
+  "Eduardo Águila": {
+   "v": 4000000,
+   "id": 1035924,
+   "club": "",
+   "c": 5
+  },
+  "Efraín Álvarez": {
+   "v": 7000000,
+   "id": 504113,
+   "club": "",
+   "c": 3
+  },
+  "Elías Montiel": {
+   "v": 9000000,
+   "id": 1125592,
+   "club": "",
+   "c": 5
+  },
+  "Everardo López": {
+   "v": 5500000,
+   "id": 955303,
+   "club": "",
+   "c": 5
+  },
+  "Fidel Ambríz": {
+   "v": 3500000,
+   "id": 723240,
+   "club": "",
+   "c": 5
+  },
+  "Germán Berterame": {
+   "v": 12000000,
+   "id": 401572,
+   "club": "",
+   "c": 5
+  },
+  "Gilberto Mora": {
+   "v": 25000000,
+   "id": 1155723,
+   "club": "",
+   "c": 5
+  },
+  "Guillermo Martínez": {
+   "v": 1000000,
+   "id": 347932,
+   "club": "",
+   "c": 5
+  },
+  "Henrique Simeone": {
+   "v": 500000,
+   "id": 1263461,
+   "club": "",
+   "c": 5
+  },
+  "Hirving Lozano": {
+   "v": 3000000,
+   "id": 316889,
+   "club": "",
+   "c": 5
+  },
+  "Hugo Camberos": {
+   "v": 6500000,
+   "id": 955223,
+   "club": "",
+   "c": 3
+  },
+  "Iker Fimbres": {
+   "v": 4000000,
+   "id": 1095326,
+   "club": "",
+   "c": 5
+  },
+  "Isaías Violante": {
+   "v": 5000000,
+   "id": 668496,
+   "club": "",
+   "c": 5
+  },
+  "Israel Reyes": {
+   "v": 6000000,
+   "id": 687558,
+   "club": "",
+   "c": 5
+  },
+  "Jairo Torres": {
+   "v": 2800000,
+   "id": 371185,
+   "club": "",
+   "c": 5
+  },
+  "Jeremy Márquez": {
+   "v": 7000000,
+   "id": 737125,
+   "club": "",
+   "c": 5
+  },
+  "Jesús Angulo": {
+   "v": 3000000,
+   "id": 312568,
+   "club": "",
+   "c": 5
+  },
+  "Jesús Gallardo": {
+   "v": 2000000,
+   "id": 344854,
+   "club": "",
+   "c": 5
+  },
+  "Jesús Garza": {
+   "v": 4500000,
+   "id": 691075,
+   "club": "",
+   "c": 5
+  },
+  "Jesús Orozco": {
+   "v": 7000000,
+   "id": 915155,
+   "club": "",
+   "c": 4
+  },
+  "Johan Vásquez": {
+   "v": 14000000,
+   "id": 532937,
+   "club": "",
+   "c": 5
+  },
+  "Jordán Carrillo": {
+   "v": 5000000,
+   "id": 740574,
+   "club": "",
+   "c": 3
+  },
+  "Jorge Ruvalcaba": {
+   "v": 6000000,
+   "id": 950873,
+   "club": "",
+   "c": 5
+  },
+  "Jorge Sánchez": {
+   "v": 2800000,
+   "id": 356044,
+   "club": "",
+   "c": 5
+  },
+  "José Antonio Rodríguez": {
+   "v": 500000,
+   "id": 131074,
+   "club": "",
+   "c": 4
+  },
+  "Juan Echilvestre": {
+   "v": 25000,
+   "id": 1305998,
+   "club": "",
+   "c": 5
+  },
+  "Julián Araujo": {
+   "v": 5000000,
+   "id": 513970,
+   "club": "",
+   "c": 3
+  },
+  "Julián Quiñones": {
+   "v": 12000000,
+   "id": 416090,
+   "club": "",
+   "c": 5
+  },
+  "Kevin Castañeda": {
+   "v": 4000000,
+   "id": 599732,
+   "club": "",
+   "c": 3
+  },
+  "Kevin Álvarez": {
+   "v": 3000000,
+   "id": 572705,
+   "club": "",
+   "c": 5
+  },
+  "Luis Chávez": {
+   "v": 5000000,
+   "id": 331059,
+   "club": "",
+   "c": 5
+  },
+  "Luis Malagón": {
+   "v": 4500000,
+   "id": 423619,
+   "club": "",
+   "c": 5
+  },
+  "Luis Rey": {
+   "v": 3000000,
+   "id": 686445,
+   "club": "Deportivo Guadalajara",
+   "c": 2,
+   "fixed": true
+  },
+  "Luis Romo": {
+   "v": 2500000,
+   "id": 532938,
+   "club": "",
+   "c": 3
+  },
+  "Marcel Ruíz": {
+   "v": 5000000,
+   "id": 597728,
+   "club": "",
+   "c": 5
+  },
+  "Mateo Chávez": {
+   "v": 8000000,
+   "id": 1066953,
+   "club": "",
+   "c": 5
+  },
+  "Obed Vargas": {
+   "v": 10000000,
+   "id": 889435,
+   "club": "",
+   "c": 5
+  },
+  "Orbelín Pineda": {
+   "v": 5000000,
+   "id": 334042,
+   "club": "",
+   "c": 5
+  },
+  "Ramón Juárez": {
+   "v": 5000000,
+   "id": 699797,
+   "club": "",
+   "c": 5
+  },
+  "Raúl Jiménez": {
+   "v": 1500000,
+   "id": 206040,
+   "club": "",
+   "c": 3
+  },
+  "Raúl Rangel": {
+   "v": 7500000,
+   "id": 802855,
+   "club": "",
+   "c": 3
+  },
+  "Richard Ledezma": {
+   "v": 5500000,
+   "id": 575367,
+   "club": "",
+   "c": 3
+  },
+  "Roberto Alvarado": {
+   "v": 12000000,
+   "id": 353583,
+   "club": "",
+   "c": 3
+  },
+  "Rodrigo Huescas": {
+   "v": 6000000,
+   "id": 668529,
+   "club": "",
+   "c": 3
+  },
+  "Santiago Giménez": {
+   "v": 18000000,
+   "id": 552955,
+   "club": "",
+   "c": 5
+  },
+  "Santiago Sandoval": {
+   "v": 7500000,
+   "id": 1260851,
+   "club": "",
+   "c": 3
+  },
+  "Víctor Guzmán": {
+   "v": 5000000,
+   "id": 686444,
+   "club": "",
+   "c": 5
+  },
+  "Yohan Orozco": {
+   "v": 0,
+   "id": 1233673,
+   "club": "",
+   "c": 3
+  },
+  "Álvaro Fidalgo": {
+   "v": 3500000,
+   "id": 261503,
+   "club": "",
+   "c": 5
+  },
+  "Ángel Sepúlveda": {
+   "v": 400000,
+   "id": 160700,
+   "club": "",
+   "c": 3
+  },
+  "Érick Sánchez": {
+   "v": 6000000,
+   "id": 370875,
+   "club": "",
+   "c": 5
+  },
+  "Érik Lira": {
+   "v": 12000000,
+   "id": 602324,
+   "club": "",
+   "c": 5
+  },
+  "Óscar García": {
+   "v": 6000000,
+   "id": 1087243,
+   "club": "",
+   "c": 5
+  },
+  "Alfie Jones": {
+   "v": 5000000,
+   "id": 340990,
+   "club": "",
+   "c": 5
+  },
+  "Ali Ahmed": {
+   "v": 4000000,
+   "id": 995642,
+   "club": "",
+   "c": 5
+  },
+  "Alistair Johnston": {
+   "v": 7000000,
+   "id": 637446,
+   "club": "",
+   "c": 5
+  },
+  "Alphonso Davies": {
+   "v": 45000000,
+   "id": 424204,
+   "club": "",
+   "c": 5
+  },
+  "Aribim Pepple": {
+   "v": 500000,
+   "id": 696502,
+   "club": "",
+   "c": 5
+  },
+  "Charles-Andreas Brym": {
+   "v": 500000,
+   "id": 595028,
+   "club": "",
+   "c": 5
+  },
+  "Cyle Larin": {
+   "v": 3500000,
+   "id": 343463,
+   "club": "",
+   "c": 5
+  },
+  "Daniel Jebbison": {
+   "v": 8000000,
+   "id": 746740,
+   "club": "",
+   "c": 5
+  },
+  "Dayne St. Clair": {
+   "v": 3500000,
+   "id": 439750,
+   "club": "",
+   "c": 5
+  },
+  "Deandre Kerr": {
+   "v": 750000,
+   "id": 718098,
+   "club": "",
+   "c": 5
+  },
+  "Derek Cornelius": {
+   "v": 2000000,
+   "id": 328609,
+   "club": "",
+   "c": 5
+  },
+  "Dieu-Merci Michel": {
+   "v": 450000,
+   "id": 921090,
+   "club": "",
+   "c": 3
+  },
+  "Dominick Zator": {
+   "v": 150000,
+   "id": 496606,
+   "club": "",
+   "c": 5
+  },
+  "Iké Ugbo": {
+   "v": 800000,
+   "id": 339943,
+   "club": "",
+   "c": 5
+  },
+  "Ismaël Koné": {
+   "v": 23000000,
+   "id": 921655,
+   "club": "",
+   "c": 5
+  },
+  "Jacen Russell-Rowe": {
+   "v": 6000000,
+   "id": 683625,
+   "club": "",
+   "c": 5
+  },
+  "Jacob Shaffelburg": {
+   "v": 2500000,
+   "id": 637632,
+   "club": "",
+   "c": 3
+  },
+  "Jahkeele Marshall-Rutty": {
+   "v": 2000000,
+   "id": 640852,
+   "club": "",
+   "c": 5
+  },
+  "James Pantemis": {
+   "v": 1000000,
+   "id": 429217,
+   "club": "",
+   "c": 5
+  },
+  "Jamie Knight-Lebel": {
+   "v": 300000,
+   "id": 1002286,
+   "club": "",
+   "c": 5
+  },
+  "Jayden Hibbert": {
+   "v": 400000,
+   "id": 1223311,
+   "club": "",
+   "c": 5
+  },
+  "Jayden Nelson": {
+   "v": 1200000,
+   "id": 635445,
+   "club": "",
+   "c": 5
+  },
+  "Jeevan Badwal": {
+   "v": 3000000,
+   "id": 1067259,
+   "club": "",
+   "c": 5
+  },
+  "Joel Waterman": {
+   "v": 1500000,
+   "id": 441738,
+   "club": "",
+   "c": 5
+  },
+  "Jonathan David": {
+   "v": 25000000,
+   "id": 533738,
+   "club": "",
+   "c": 5
+  },
+  "Jonathan Osorio": {
+   "v": 1000000,
+   "id": 260807,
+   "club": "",
+   "c": 5
+  },
+  "Jonathan Sirois": {
+   "v": 800000,
+   "id": 749407,
+   "club": "",
+   "c": 5
+  },
+  "Justin Smith": {
+   "v": 800000,
+   "id": 904712,
+   "club": "",
+   "c": 5
+  },
+  "Kamal Miller": {
+   "v": 2500000,
+   "id": 487504,
+   "club": "",
+   "c": 5
+  },
+  "Kosi Thompson": {
+   "v": 850000,
+   "id": 893148,
+   "club": "",
+   "c": 5
+  },
+  "Kwasi Poku": {
+   "v": 250000,
+   "id": 939647,
+   "club": "",
+   "c": 5
+  },
+  "Kyle Hiebert": {
+   "v": 1000000,
+   "id": 982519,
+   "club": "",
+   "c": 5
+  },
+  "Lazar Stefanovic": {
+   "v": 300000,
+   "id": 1010899,
+   "club": "",
+   "c": 5
+  },
+  "Liam Fraser": {
+   "v": 400000,
+   "id": 377109,
+   "club": "",
+   "c": 5
+  },
+  "Liam Millar": {
+   "v": 6000000,
+   "id": 487417,
+   "club": "",
+   "c": 5
+  },
+  "Luc de Fougerolles": {
+   "v": 5000000,
+   "id": 921995,
+   "club": "",
+   "c": 5
+  },
+  "Luca Petrasso": {
+   "v": 800000,
+   "id": 494826,
+   "club": "",
+   "c": 5
+  },
+  "Luka Gavran": {
+   "v": 800000,
+   "id": 972875,
+   "club": "",
+   "c": 5
+  },
+  "Malik Henry": {
+   "v": 500000,
+   "id": 1381448,
+   "club": "",
+   "c": 5
+  },
+  "Marcelo Flores": {
+   "v": 3500000,
+   "id": 668495,
+   "club": "",
+   "c": 5
+  },
+  "Marius Aiyenero": {
+   "v": 150000,
+   "id": 1054480,
+   "club": "",
+   "c": 3
+  },
+  "Mark-Anthony Kaye": {
+   "v": 300000,
+   "id": 343553,
+   "club": "",
+   "c": 5
+  },
+  "Mathieu Choinière": {
+   "v": 1000000,
+   "id": 589006,
+   "club": "",
+   "c": 3
+  },
+  "Matteo de Brienne": {
+   "v": 700000,
+   "id": 797623,
+   "club": "",
+   "c": 5
+  },
+  "Maxime Crépeau": {
+   "v": 1800000,
+   "id": 189014,
+   "club": "",
+   "c": 5
+  },
+  "Mo Farsi": {
+   "v": 2500000,
+   "id": 674013,
+   "club": "",
+   "c": 4
+  },
+  "Moïse Bombito": {
+   "v": 6000000,
+   "id": 1089202,
+   "club": "",
+   "c": 5
+  },
+  "Nathan Saliba": {
+   "v": 15000000,
+   "id": 842420,
+   "club": "",
+   "c": 5
+  },
+  "Niko Sigur": {
+   "v": 5000000,
+   "id": 1045375,
+   "club": "",
+   "c": 5
+  },
+  "Noah Abatneh": {
+   "v": 200000,
+   "id": 817966,
+   "club": "",
+   "c": 5
+  },
+  "Owen Goodman": {
+   "v": 400000,
+   "id": 814848,
+   "club": "",
+   "c": 5
+  },
+  "Promise David": {
+   "v": 20000000,
+   "id": 888785,
+   "club": "",
+   "c": 5
+  },
+  "Raheem Edwards": {
+   "v": 800000,
+   "id": 367429,
+   "club": "",
+   "c": 5
+  },
+  "Ralph Priso": {
+   "v": 800000,
+   "id": 657271,
+   "club": "",
+   "c": 5
+  },
+  "Rayan Elloumi": {
+   "v": 1200000,
+   "id": 1273985,
+   "club": "",
+   "c": 5
+  },
+  "Richie Laryea": {
+   "v": 1000000,
+   "id": 417348,
+   "club": "",
+   "c": 5
+  },
+  "Sam Adekugbe": {
+   "v": 500000,
+   "id": 287578,
+   "club": "",
+   "c": 5
+  },
+  "Samuel Piette": {
+   "v": 600000,
+   "id": 189019,
+   "club": "",
+   "c": 5
+  },
+  "Santiago López": {
+   "v": 4000000,
+   "id": 1000687,
+   "club": "",
+   "c": 3
+  },
+  "Scott Kennedy": {
+   "v": 300000,
+   "id": 418300,
+   "club": "",
+   "c": 5
+  },
+  "Shola Jimoh": {
+   "v": 250000,
+   "id": 1164953,
+   "club": "",
+   "c": 5
+  },
+  "Stephen Afrifa": {
+   "v": 500000,
+   "id": 1089573,
+   "club": "",
+   "c": 5
+  },
+  "Stephen Eustáquio": {
+   "v": 4500000,
+   "id": 512913,
+   "club": "",
+   "c": 5
+  },
+  "Tajon Buchanan": {
+   "v": 18000000,
+   "id": 638793,
+   "club": "",
+   "c": 5
+  },
+  "Tani Oluwaseyi": {
+   "v": 7000000,
+   "id": 972465,
+   "club": "",
+   "c": 5
+  },
+  "Theo Bair": {
+   "v": 1500000,
+   "id": 501709,
+   "club": "",
+   "c": 5
+  },
+  "Thomas Hasal": {
+   "v": 200000,
+   "id": 487505,
+   "club": "",
+   "c": 3
+  },
+  "Tiago Coimbra": {
+   "v": 200000,
+   "id": 1002288,
+   "club": "",
+   "c": 5
+  },
+  "Tom McGill": {
+   "v": 500000,
+   "id": 406556,
+   "club": "",
+   "c": 5
+  },
+  "Victor Loturi": {
+   "v": 1200000,
+   "id": 670119,
+   "club": "",
+   "c": 5
+  },
+  "Zac McGraw": {
+   "v": 300000,
+   "id": 788522,
+   "club": "",
+   "c": 5
+  },
+  "Zorhan Bassong": {
+   "v": 1000000,
+   "id": 531835,
+   "club": "",
+   "c": 5
+  },
+  "Paxten Aaronson": {
+   "v": 6000000,
+   "id": 795738,
+   "club": "Colorado Rapids",
+   "c": 5,
+   "fixed": true
+  }
+ },
+ "updated": "2026-12-28"
+}
