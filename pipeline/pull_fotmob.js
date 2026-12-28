@@ -24,6 +24,16 @@
     const m = ps.find(x => x.isMainPosition) || ps.slice().sort((x, y) => (y.occurences || 0) - (x.occurences || 0))[0];
     return m && m.strPosShort ? m.strPosShort.label : '';
   };
+  // Season totals from the career table: [season, appearances, average rating], newest first, up to three seasons.
+  const seasons = d => {
+    const es = ((((d.careerHistory || {}).careerItems || {}).senior || {}).seasonEntries) || [];
+    const by = new Map();
+    es.forEach(e => {
+      const a = +e.appearances || 0, r = e.rating && +e.rating.rating || 0;
+      const o = by.get(e.seasonName) || { a: 0, ra: 0, rs: 0 }; o.a += a; if (r && a) { o.ra += a; o.rs += a * r; } by.set(e.seasonName, o);
+    });
+    return [...by.entries()].slice(0, 3).map(([n, o]) => [n, o.a, o.ra ? +(o.rs / o.ra).toFixed(2) : 0]);
+  };
   const summarise = (p, d) => {
     const rm = d.recentMatches || [];
     const nat = rm.filter(m => m.teamName === TEAM[p.nat]), club = rm.filter(m => !Object.values(TEAM).includes(m.teamName));
@@ -47,6 +57,7 @@
       cap: d.isCaptain ? 1 : 0,                                   // club captain
       pm: [club.filter(m => m.playerOfTheMatch).length, nat.filter(m => m.playerOfTheMatch).length],   // player of the match awards: club, country
       last: rm.filter(m => m.minutesPlayed > 0).slice(0, 5).map(m => [T(m).slice(0, 10), m.teamName, m.opponentTeamName, m.leagueName, m.minutesPlayed, m.ratingProps ? m.ratingProps.rating : '']),
+      hist: seasons(d), sapps: S[1],
     };
   };
   const load = () => JSON.parse(localStorage.capped_pull || '{}');
@@ -81,4 +92,61 @@
     return JSON.stringify({ statSeasons: d.statSeasons, matchesUrl: d.matchesUrl, matchFilters: d.matchFilters, career: d.careerHistory }).slice(0, 6000);
   };
   window.cappedReset = () => { localStorage.removeItem('capped_pull'); return 'cleared'; };
+
+  // ---- U20 pool: youth national team squads plus any senior-pool player born 2007 or later ----
+  const YOUTH_TEAMS = [['USA', 'U20', 5876], ['USA', 'U19', 675263], ['USA', 'U18', 1846113], ['USA', 'U17', 5975], ['MEX', 'U20', 5880], ['MEX', 'U17', 5971], ['CAN', 'U20', 5869], ['CAN', 'U17', 265235]];
+  const YNT = /^(USA|Mexico|Canada) U\d+$/;
+  const pageData = async path => { const html = await (await fetch(path)).text(); return JSON.parse(html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/)[1]).props.pageProps; };
+  window.cappedYouthSquads = async (minYear = 2007) => {
+    const Y = {}, info = [];
+    for (const [nat, lvl, id] of YOUTH_TEAMS) {
+      try {
+        const fd = Object.values((await pageData('/teams/' + id + '/squad')).fallback)[0]; let n = 0;
+        for (const g of (fd.squad && fd.squad.squad) || []) {
+          if (g.title === 'coach') continue;
+          for (const m of g.members) {
+            const yr = +(m.dateOfBirth || '0').slice(0, 4); if (yr < minYear) continue; n++;
+            const o = Y[m.id] || (Y[m.id] = { id: m.id, nat, name: m.name, born: yr, dob: m.dateOfBirth, club: m.cname, grp: g.title, lv: [] }); o.lv.push(lvl);
+          }
+        }
+        info.push(nat + ' ' + lvl + ': ' + n);
+      } catch (e) { info.push(nat + ' ' + lvl + ' ERR ' + e.message); }
+      await new Promise(r => setTimeout(r, 400));
+    }
+    localStorage.capped_youth = JSON.stringify(Y);
+    const list = Object.values(Y).map(y => ({ id: y.id, nat: y.nat, name: y.name })), have = new Set(list.map(p => +p.id)), rows = load();
+    for (const [id, r] of Object.entries(rows)) if (r.born >= minYear && !have.has(+id)) list.push({ id: +id, nat: r.nat || '', name: '' });
+    localStorage.capped_ylist = JSON.stringify(list);
+    return { info, pool: list.length };
+  };
+  const ysum = (p, d) => {
+    const rm = d.recentMatches || [], a3 = ms => agg(ms).filter((_, i) => i !== 2);     // [minutes, appearances, rating]
+    const sn = rm.filter(m => Object.values(TEAM).includes(m.teamName)), yn = rm.filter(m => YNT.test(m.teamName));
+    const club = rm.filter(m => !Object.values(TEAM).includes(m.teamName) && !YNT.test(m.teamName));
+    const by = {}; club.forEach(m => { const k = m.teamName + ' / ' + m.leagueName; (by[k] = by[k] || []).push(m); });
+    const lg = Object.entries(by).map(([k, ms]) => [k, ...a3(ms)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 4);
+    return { C: a3(club), lg, YN: a3(yn), SN: a3(sn), pos: mainPos(d), dob: d.birthDate && d.birthDate.utcTime ? d.birthDate.utcTime.slice(0, 10) : '', team: d.primaryTeam ? d.primaryTeam.teamName : '' };
+  };
+  window.cappedYouthStart = () => {
+    const players = JSON.parse(localStorage.capped_ylist || '[]'); window.__yDone = false; window.__yErrs = []; localStorage.removeItem('capped_ypull');
+    (async () => {
+      for (const p of players) {
+        try { const d = (await pageData('/players/' + p.id)).data; const rows = JSON.parse(localStorage.capped_ypull || '{}'); rows[p.id] = ysum(p, d); localStorage.capped_ypull = JSON.stringify(rows); }
+        catch (e) { window.__yErrs.push(p.id + ': ' + e.message); }
+        await new Promise(r => setTimeout(r, 500));
+      }
+      window.__yDone = true;
+    })();
+    return 'started ' + players.length;
+  };
+  window.cappedYouthProgress = () => ({ stored: Object.keys(JSON.parse(localStorage.capped_ypull || '{}')).length, done: !!window.__yDone, errs: window.__yErrs || [] });
+
+  // ---- Save everything as one file in the browser's Downloads folder (needs the owner's permission to download) ----
+  window.cappedSave = () => {
+    const g = k => JSON.parse(localStorage[k] || 'null');
+    const text = JSON.stringify({ pulled: new Date().toISOString().slice(0, 10), senior: load(), youth: g('capped_youth') || {}, ypull: g('capped_ypull') || {}, ylist: g('capped_ylist') || [] });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain' })); a.download = 'capped_pull.txt';
+    document.body.appendChild(a); a.click(); a.remove();
+    return { bytes: text.length };
+  };
 })();

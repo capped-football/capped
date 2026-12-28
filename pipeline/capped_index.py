@@ -31,17 +31,37 @@ def slug(name):
     return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', name).encode('ascii', 'ignore').decode().lower()).strip('-')
 
 
+def older(f):
+    """Estimated minutes and average rating for the year before the last 12 months, from season totals."""
+    h = f.get('hist') or []
+    if not h: return 0, 0
+    mpa = min(90, f['S'][0] / f['sapps']) if f.get('sapps', 0) >= 5 else 75      # minutes per appearance
+    split = '/' in h[0][0]                                                         # autumn-to-spring season
+    cur = [x for x in h if x[0] == h[0][0] or ('/' in x[0]) != split and x[0][:4] == h[0][0][:4]]
+    prev = [x for x in h if x not in cur]
+    if split: parts = [(x[1] * .5, x[2]) for x in prev[:2]]                        # half of each of the two seasons before
+    else: parts = [(x[1], x[2]) for x in prev[:1]]                                 # the whole previous calendar-year season
+    parts = [(a, r) for a, r in parts if a and r]
+    apps = sum(a for a, _ in parts)
+    return (apps * mpa, sum(a * r for a, r in parts) / apps) if apps else (0, 0)
+
+
 def score(p, f, club):
     Sm, Sr = f['S']; Lm = f['L']; Ym, Yr = f['Y']; form = f['form']
     WC, NF, FF, NP = f['WC'], f['NF'], f['FF'], f['NP']
     opta = club['opta']; lgL, G = LG[p['league']]
     L = .5 * cl((opta - 70) / 25) + .5 * lgL; adj = ADJ[p['pos']]
-    old = max(Ym - Sm, 0); den = 3 * Sm + old
-    r = ((3 * Sm * Sr + old * ((Yr * Ym - Sr * Sm) / old if old else 0)) / den) if den else 0
-    perf = cl((r + adj - 6.3) / 1.5) if r else .4; conf = min(Ym / 1500, 1)
-    q = (perf * conf + .4 * (1 - conf)) * min(Ym / 600, 1); quality = 40 * q * L ** 1.5   # no club minutes, no club points
+    # Club rating over about 24 months, weighted for recency: this season 3x, the rest of the last 12 months 1x,
+    # the year before that 0.5x. The older year comes from season totals (appearances and average rating).
+    old = max(Ym - Sm, 0); old_r = (Yr * Ym - Sr * Sm) / old if old else 0
+    Mo, Ro = older(f)
+    den = 3 * Sm + old + .5 * Mo
+    r = (3 * Sm * Sr + old * old_r + .5 * Mo * Ro) / den if den else 0
+    E = Ym + .5 * Mo                                    # effective minutes: older minutes count half
+    perf = cl((r + adj - 6.3) / 1.5) if r else .4; conf = min(E / 1500, 1)
+    q = (perf * conf + .4 * (1 - conf)) * min(E / 600, 1); quality = 40 * q * L ** 1.5   # no club minutes, no club points
     share = min(Lm / (90 * G), 1); role = 15 * min(share / .8, 1) * L
-    fm = 5 * cl(.5 + (form - r) / 2.0) if r and form else (2.5 if Ym >= 600 else 0)
+    fm = 5 * cl(.5 + (form - r) / 2.0) if r and form and Ym else (2.5 if E >= 600 else 0)
     parts = [(3, WC[0], WC[3]), (1.5, NF[0], NF[3]), (1, FF[0], FF[3]), (.75, NP[0], NP[1])]
     Wm = sum(w * m for w, m, _ in parts); Wr = sum(w * m for w, m, rt in parts if rt)
     # For country, an adjusted 6.6 is a poor game and earns nothing; 7.8 earns full marks.
@@ -57,7 +77,7 @@ def score(p, f, club):
         awards = min(2, .4 * f['pm'][0] + .8 * f['pm'][1])
         stand = stand * 6 / 8   # Standing is worth 6 once awards take 2
     r1 = lambda v: round(v, 1)
-    return dict(nat=p['nat'], name=p['name'], slug=slug(p['name']), league_mins=Lm, year_mins=Ym, form_avg=form, caps_fall=NF[1] + FF[1], nat_mins=WC[0] + NF[0] + FF[0] + NP[0], pos=POS[p['pos']], grp=p['pos'], ps=p.get('fmpos') or p['pos'], club=p['club'], league=LEAGUE_NAME[p['league']],
+    return dict(id=p['id'], nat=p['nat'], name=p['name'], slug=slug(p['name']), league_mins=Lm, year_mins=Ym, form_avg=form, older_mins=round(older(f)[0]), older_rating=round(older(f)[1], 2), caps_fall=NF[1] + FF[1], nat_mins=WC[0] + NF[0] + FF[0] + NP[0], pos=POS[p['pos']], grp=p['pos'], ps=p.get('fmpos') or p['pos'], club=p['club'], league=LEAGUE_NAME[p['league']],
                 opta=opta, opta_est=bool(club.get('estimate')), born=p.get('born', 0), score=r1(quality + role + fm + natperf + stand + cap + awards), awards=r1(awards), v2='pm' in f,
                 clubpts=r1(quality + role + fm), countrypts=r1(natperf + stand + cap + awards), quality=r1(quality), role=r1(role),
                 form=r1(fm), natperf=r1(natperf), standing=r1(stand), cap=cap, rating=round(r, 2), mins=Sm,

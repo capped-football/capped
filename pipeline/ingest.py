@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Turn the browser dump into fotmob.json and refresh each player's club.
+"""Turn the browser pull file into fotmob.json and last5.json, and refresh each player's club.
 
-Usage: python3 pipeline/ingest.py pull.csv 2026-12-27
-pull.csv is the text returned by cappedCsv() in the browser, one line per player.
+Usage: python3 pipeline/ingest.py capped_pull.txt
+The file is what cappedSave() in pull_fotmob.js downloads: {"pulled": date, "senior": {id: row}, ...}.
 teams.json maps FotMob team names to the club name and league code used on the site.
 """
 import json, os, sys
@@ -11,26 +11,24 @@ path = lambda f: os.path.join(HERE, f)
 players = json.load(open(path('players.json'), encoding='utf-8'))
 teams = json.load(open(path('teams.json'), encoding='utf-8'))
 clubs = json.load(open(path('clubs.json'), encoding='utf-8'))
-by_id = {p['id']: p for p in players}
-num = lambda x: int(float(x)) if float(x) == int(float(x)) else float(x)
-rows, notes = {}, []
-for line in open(sys.argv[1], encoding='utf-8').read().strip().split('\n'):
-    f = line.split('|'); nums, pos, born, team, lg, latest = f[:6]; extra = f[6:]
-    v = [num(x) if x else 0 for x in nums.split(',')]
-    pid = int(v[0])
-    if pid not in by_id: notes.append('not in players.json: %s (%s)' % (pid, team)); continue
-    rows[str(pid)] = dict(S=[v[1], v[2]], L=v[3], Y=[v[4], v[5]], form=v[6], WC=v[7:11], NF=v[11:15], FF=v[15:19], NP=[v[19], v[20]])
-    if len(extra) >= 3: rows[str(pid)].update(cap=int(extra[0] or 0), pm=[int(extra[1] or 0), int(extra[2] or 0)])
-    p = by_id[pid]
-    if pos: p['fmpos'] = pos
-    if born: p['born'] = int(born)
+pull = json.load(open(sys.argv[1], encoding='utf-8'))
+KEEP = ('S', 'L', 'Y', 'form', 'WC', 'NF', 'FF', 'NP', 'cap', 'pm', 'hist', 'sapps')
+rows, last, notes = {}, {}, []
+for p in players:
+    r = pull['senior'].get(str(p['id']))
+    if not r: notes.append('no row for ' + p['name']); continue
+    rows[str(p['id'])] = {k: r[k] for k in KEEP if k in r}
+    last[str(p['id'])] = r.get('last', [])
+    if r.get('pos'): p['fmpos'] = r['pos']
+    if r.get('born'): p['born'] = r['born']
+    team = r.get('team', '')
     if team not in teams: notes.append('unknown team for %s: %s (add it to teams.json and clubs.json)' % (p['name'], team)); continue
     t = teams[team]
     if t['club'] != p['club']:
         notes.append('%s moved: %s -> %s' % (p['name'], p['club'], t['club'])); p['club'], p['league'] = t['club'], t['league']
     if t['club'] not in clubs['clubs']: notes.append('no Opta rating for %s' % t['club'])
-missing = [p['name'] for p in players if str(p['id']) not in rows]
-if missing: notes.append('no row for: ' + ', '.join(missing))
-json.dump(dict(pulled=sys.argv[2], rows=rows), open(path('fotmob.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-json.dump(players, open(path('players.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print(len(rows), 'rows written'); print('\n'.join(notes) or 'no notes')
+dump = lambda o, f, **k: json.dump(o, open(path(f), 'w', encoding='utf-8'), ensure_ascii=False, **k)
+dump(dict(pulled=pull['pulled'], rows=rows), 'fotmob.json', indent=0)
+dump(dict(pulled=pull['pulled'], last=last), 'last5.json')
+dump(players, 'players.json', indent=1)
+print(len(rows), 'rows written for', pull['pulled']); print('\n'.join(notes) or 'no notes')

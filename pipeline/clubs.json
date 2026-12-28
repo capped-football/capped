@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "default": 66.0,
  "clubs": {
   "AVS": {
-   "opta": 73.6,
+   "opta": 73.1,
    "opta_name": "AVS"
   },
   "AZ": {
@@ -11,7 +11,7 @@
    "opta_name": "AZ"
   },
   "Al Qadsiah": {
-   "opta": 84.6,
+   "opta": 84.5,
    "opta_name": "Qadsiah"
   },
   "Apollon Limassol": {
@@ -39,7 +39,7 @@
    "estimate": true
   },
   "Atlético San Luis": {
-   "opta": 78.7,
+   "opta": 78.8,
    "opta_name": "San Luis"
   },
   "Bayern": {
@@ -83,7 +83,7 @@
    "opta_name": "Charlton"
   },
   "Chelsea": {
-   "opta": 92.4,
+   "opta": 92.9,
    "opta_name": "Chelsea"
   },
   "Chicago Fire": {
@@ -111,7 +111,7 @@
    "opta_name": "Columbus"
   },
   "Coventry": {
-   "opta": 87.9,
+   "opta": 87.4,
    "opta_name": "Coventry"
   },
   "Crown Legacy": {
@@ -123,7 +123,7 @@
    "opta_name": "Cruz Azul"
   },
   "Crystal Palace": {
-   "opta": 88.2,
+   "opta": 88.4,
    "opta_name": "Palace"
   },
   "Derby": {
@@ -211,7 +211,7 @@
    "opta_name": "København"
   },
   "LA Galaxy": {
-   "opta": 79.7,
+   "opta": 79.8,
    "opta_name": "Galaxy"
   },
   "LAFC": {

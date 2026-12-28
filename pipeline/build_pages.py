@@ -24,6 +24,12 @@ def day(d):
     return '%d %s %d' % (t.day, t.strftime('%B'), t.year)
 
 
+def short(d):
+    import datetime
+    t = datetime.date.fromisoformat(d)
+    return '%d %s' % (t.day, t.strftime('%b'))
+
+
 def parts(p):
     out = ['<div class="parts">']
     plist = [('Standing', 'standing', '', 6) if x[1] == 'standing' else x for x in PARTS] + [('Awards', 'awards', '', 2)] if p.get('v2') else PARTS
@@ -41,7 +47,7 @@ def rows(players, me, rank_of):
         % (' me' if q is me else '', q['slug'], rank_of(q), E(q['ps']), E(q['name']), E(q['club']), round(q['score'])) for q in players) + '</ol>'
 
 
-def page(p, P, hist, updated):
+def page(p, P, hist, updated, last):
     nat = [q for q in P if q['nat'] == p['nat']]
     grp = [q for q in nat if q['grp'] == p['grp']]
     reg_rank = P.index(p) + 1
@@ -55,7 +61,7 @@ def page(p, P, hist, updated):
     kv = []
     add = lambda k, v: kv.append('<span>%s</span><span>%s</span>' % (k, v))
     if p['mins']:
-        add('Club rating, 12 months', '%.2f' % p['rating'])
+        add('Club rating, weighted to recent', '%.2f' % p['rating'])
         add('Minutes this season', '{:,}'.format(p['mins']))
         add('League minutes this season', '{:,}'.format(p['league_mins']))
         if p['form_avg']: add('Last six matches', '%.2f' % p['form_avg'])
@@ -65,6 +71,12 @@ def page(p, P, hist, updated):
     if p['wc_min']: add('2026 World Cup', '%d minutes, %.2f' % (p['wc_min'], p['wc_rating']))
     add('Appearances since the World Cup', str(p['caps_fall']))
     add('National team minutes, 2026', '{:,}'.format(p['nat_mins']))
+    ms = last.get(str(p.get('id')), [])
+    last_html = ''
+    if ms:
+        last_html = '<section><h2>Last five matches</h2><div class="kv">' + ''.join(
+            '<span>%s. %s v %s<br><span class="rk">%s</span></span><span>%s min%s</span>' % (short(m[0]), E(m[1]), E(m[2]), E(m[3]), m[4], ', %s' % m[5] if m[5] else '')
+            for m in ms) + '</div></section>'
     track = [(d, h['players'][p['name']]) for d, h in hist if p['name'] in h['players']]
     hist_html = ''
     if len(track) > 1:
@@ -96,7 +108,7 @@ def page(p, P, hist, updated):
 <div class="wrap">
 <header>
   <a class="anton" href="/">CAPPED</a>
-  <nav><span class="date">%s</span><a href="/#region">Region</a><a href="/#compare">Compare</a><a href="/method.html">Method</a></nav>
+  <nav><span class="date">%s</span><a href="/u20/">U20</a><a href="/#region">Region</a><a href="/#compare">Compare</a><a href="/method.html">Method</a></nav>
 </header>
 <main>
 <div class="who">
@@ -116,6 +128,7 @@ def page(p, P, hist, updated):
 <section><h2>The numbers</h2><div class="kv">%s</div></section>
 <section><h2>Around him</h2>%s</section>
 <section><h2>%s %s</h2>%s</section>
+%s
 </div>
 %s
 </main>
@@ -127,7 +140,7 @@ def page(p, P, hist, updated):
        day(updated), E(p['name']), E(NAT[p['nat']]), E(p['club']), E(p['league']), ' Born %d.' % p['born'] if p.get('born') else '',
        round(p['score']), ordinal(p['rank']), len(nat), p['nat'], ordinal(grp_rank), len(grp), p['nat'], GROUP[p['grp']],
        ordinal(reg_rank), len(P), moved, parts(p), ''.join(kv),
-       rows(around, p, lambda q: q['rank']), p['nat'], GROUP[p['grp']], rows(grp[:6] if p in grp[:6] else grp[:5] + [p], p, lambda q: grp.index(q) + 1),
+       rows(around, p, lambda q: q['rank']), p['nat'], GROUP[p['grp']], rows(grp[:6] if p in grp[:6] else grp[:5] + [p], p, lambda q: grp.index(q) + 1), last_html,
        hist_html), thin
 
 
@@ -135,12 +148,14 @@ def main():
     d = json.load(open(os.path.join(ROOT, 'data.json'), encoding='utf-8'))
     P = sorted(d['players'], key=lambda x: (-x['score'], x['name']))
     hist = sorted((os.path.basename(f)[:10], json.load(open(f, encoding='utf-8'))) for f in glob.glob(os.path.join(ROOT, 'history', '*.json')))
+    lp = os.path.join(ROOT, 'pipeline', 'last5.json')
+    last = json.load(open(lp, encoding='utf-8'))['last'] if os.path.exists(lp) else {}
     out = os.path.join(ROOT, 'players')
     shutil.rmtree(out, ignore_errors=True)
-    urls = [SITE + '/', SITE + '/method.html']
+    urls = [SITE + '/', SITE + '/u20/', SITE + '/method.html']
     thin_n = 0
     for p in P:
-        text, thin = page(p, P, hist, d['updated'])
+        text, thin = page(p, P, hist, d['updated'], last)
         os.makedirs(os.path.join(out, p['slug']), exist_ok=True)
         open(os.path.join(out, p['slug'], 'index.html'), 'w', encoding='utf-8').write(text)
         if thin: thin_n += 1

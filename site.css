@@ -54,7 +54,7 @@ footer{margin-top:56px;padding-top:12px;border-top:1px solid var(--line);color:v
 @media (min-width:760px){.reg .note{padding-left:9em}}
 @media (max-width:759px){
  .wrap{padding:0 18px 48px}header{padding-top:22px}header .anton{font-size:36px}
- header nav a{display:none}.date{font-size:13px}
+ header nav a{display:none}header nav a[href='/u20/']{display:inline}.date{font-size:13px}
  .nats{display:flex}
  .three{grid-template-columns:1fr;margin-top:18px}.three>div{display:none}.three>div.on{display:block}
  .code{font-size:96px}

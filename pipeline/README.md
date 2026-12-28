@@ -11,19 +11,20 @@ How the scores on capped.football get refreshed. Written so a person or an agent
 
 ## Steps
 
-1. **FotMob.** Open any player page on www.fotmob.com in a normal browser. Run `pull_fotmob.js` in the page, then
-   `cappedReset()` and `cappedStart(PLAYERS)`, where PLAYERS is `players.json`. It returns at once. Call `cappedProgress()`
-   every half minute until `done` is true and `errs` is empty (about 1.5 seconds a player; much slower if the tab is hidden).
-   If it is interrupted, run `cappedStart` again with only the players that have no row yet. Do not reset.
-   Save the text from `cappedCsv()` as `pull.csv` (ask for it in slices, `cappedCsv(0, 85)` and so on), then run
-   `python3 pipeline/ingest.py pull.csv <date>`. It writes `fotmob.json`, updates clubs for players who moved, and lists anything to check.
+1. **FotMob.** Open any player page on www.fotmob.com in a normal browser and run `pull_fotmob.js` in the page.
+   - Senior pool: `cappedReset()` then `cappedStart(PLAYERS)`, where PLAYERS is `players.json` as `{id, nat, name}`. It returns at once.
+     Call `cappedProgress()` every half minute until `done` is true and `errs` is empty (about 1.5 seconds a player; slower if the tab is hidden).
+     If interrupted, run `cappedStart` again with only the players that have no row yet. Do not reset.
+   - U20 pool: `await cappedYouthSquads()` reads the youth national team squads, then `cappedYouthStart()` and poll `cappedYouthProgress()`.
+   - `cappedSave()` downloads everything as `capped_pull.txt`. The owner has to allow the download and give read access to the Downloads folder.
+   - Then `python3 pipeline/ingest.py capped_pull.txt` and `python3 pipeline/ingest_youth.py capped_pull.txt`. Read the notes they print.
 2. **Opta.** Open https://dataviz.theanalyst.com/opta-power-rankings/ and run `pull_opta.js` in the page. `await cappedOptaScrape()`
    reads the top 2,000 clubs. `cappedOpta(CLUBS)`, with CLUBS the `clubs` object from `clubs.json`, returns one `Club|rating` line per club.
    Save that as `opta.txt` and run `python3 pipeline/opta_update.py opta.txt <date>`. Clubs marked `estimate` are outside the table and keep the default.
 3. **Pool changes.** If a player has moved club, update `club` and `league` in `players.json` and add the club to `clubs.json`.
 4. **League games.** In `capped_index.py`, update the games-played count for each league in `LG`.
 5. **Check.** `python3 pipeline/capped_index.py --check` prints the top tens and the biggest moves without saving.
-6. **Publish.** `python3 pipeline/capped_index.py` writes `data.json` and a snapshot in `history/`. Then `python3 pipeline/build_pages.py` rebuilds every page under `players/`, plus `sitemap.xml`. Commit and push to `main`. The site updates in about a minute.
+6. **Publish.** `python3 pipeline/capped_index.py` writes `data.json` and a snapshot in `history/`. Then `python3 pipeline/build_pages.py` rebuilds every page under `players/`, plus `sitemap.xml`, and `python3 pipeline/build_u20.py` rebuilds `u20/`. Commit and push to `main`. The site updates in about a minute.
    Movement on the site is measured against the latest snapshot from an earlier date, so run it once per update, not repeatedly on different dates.
 
 ## Stop and ask a person when
