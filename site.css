@@ -78,3 +78,10 @@ footer{margin-top:56px;padding-top:12px;border-top:1px solid var(--line);color:v
 a.row{text-decoration:none}
 a.row.me .nm{font-weight:500}
 @media (max-width:759px){.two{grid-template-columns:1fr}.lead b{font-size:60px}}
+
+/* U20 lists: name on one line, birth year and club underneath, so nothing is cut off */
+.u20 .three>div{display:block}
+.u20 .row{grid-template-columns:2.2em 2.6em minmax(0,1fr) auto;align-items:start}
+.u20 .nm{white-space:normal}
+.u20 .sub{display:block;color:var(--soft);font-size:13px;font-weight:400}
+@media (max-width:759px){.u20 .three{gap:36px}}

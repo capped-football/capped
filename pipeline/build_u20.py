@@ -57,29 +57,29 @@ def main():
     P = sorted((score(p, rows) for p in y['players'] if p['born'] >= 2007), key=lambda x: (-x['score'], x['name']))
     import datetime
     t = datetime.date.fromisoformat(y['pulled']); date = '%d %s %d' % (t.day, t.strftime('%B'), t.year)
-    cols = []
+    ordinal = lambda n: '%d%s' % (n, 'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th'))
+    senior = {p['id']: p for p in json.load(open(os.path.join(ROOT, 'data.json'), encoding='utf-8'))['players']}
+    by_nat = {n: [q for q in P if q['nat'] == n] for n in NATS}
     for n in NATS:
-        rows = []
-        for i, p in enumerate([q for q in P if q['nat'] == n][:30], 1):
-            page = os.path.exists(os.path.join(ROOT, 'players', p['slug'], 'index.html')) and p['senior_pool']
-            tag, end = ('a class="row%s" href="/players/%s/"' % (' top' if i == 1 else '', p['slug']), 'a') if page else ('div class="row%s"' % (' top' if i == 1 else ''), 'div')
-            rows.append('<li><%s><span class="rk">%d</span><span class="ps">%s</span><span class="nm">%s</span><span class="mt">%d %s</span><span class="sc">%d</span></%s></li>'
-                        % (tag, i, E(p['pos']), E(p['name']), p['born'], E(p['team']), round(p['score']), end))
-        cols.append('<div class="on"><h2 class="anton code" style="border:0;padding:0;margin-top:0" aria-label="%s">%s</h2><ol>%s</ol></div>' % (NAME[n], n, ''.join(rows)))
-    page = '''<!doctype html>
+        for i, p in enumerate(by_nat[n], 1): p['rank'] = i
+
+    def row(p, me=None):
+        return ('<li><a class="row%s" href="/u20/%s/"><span class="rk">%d</span><span class="ps">%s</span><span class="nm">%s<span class="sub">%d. %s</span></span><span class="sc">%d</span></a></li>'
+                % (' top' if p['rank'] == 1 and me is None else (' me' if p is me else ''), p['slug'], p['rank'], E(p['pos']), E(p['name']), p['born'], E(p['team']), round(p['score'])))
+
+    head = '''<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Capped U20: the best players born 2007 or later for USA, Mexico and Canada</title>
-<meta name="description" content="A ranking of the under-20 player pools for the United States, Mexico and Canada, by how much senior football each player gets, at what level, and how young he is.">
-<link rel="canonical" href="https://capped.football/u20/">
-<meta property="og:title" content="Capped U20">
+<title>%s</title>
+<meta name="description" content="%s">%s
+<link rel="canonical" href="https://capped.football%s">
+<meta property="og:title" content="%s">
 <meta property="og:image" content="https://capped.football/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%%3E%%3Crect width='32' height='32' fill='%%23111'/%%3E%%3Cpath d='M22 12a7 7 0 1 0 0 8' fill='none' stroke='%%23FFE14A' stroke-width='5'/%%3E%%3C/svg%%3E">
 <link rel="stylesheet" href="/site.css">
-<style>.u20 .three>div{display:block}div.row{cursor:default}@media (max-width:759px){.u20 .three{gap:36px}}</style>
 </head>
 <body>
 <div class="wrap u20">
@@ -88,16 +88,46 @@ def main():
   <nav><span class="date">%s</span><a href="/u20/">U20</a><a href="/#region">Region</a><a href="/#compare">Compare</a><a href="/method.html">Method</a></nav>
 </header>
 <main>
-<div class="bar"><span><b style="font-weight:500">U20</b></span><span class="date">Born 2007 or later</span></div>
-<section class="three" aria-label="U20 rankings by country">%s</section>
-</main>
-<footer><span>capped.football <a href="/method.html">Method</a></span></footer>
-</div>
-</body>
-</html>
-''' % (date, ''.join(cols))
+'''
+    foot = '</main>\n<footer><span>capped.football <a href="/method.html">Method</a></span></footer>\n</div>\n</body>\n</html>\n'
+    # one page per U20 player
+    import shutil
+    for d0 in os.listdir(os.path.join(ROOT, 'u20')) if os.path.isdir(os.path.join(ROOT, 'u20')) else []:
+        if os.path.isdir(os.path.join(ROOT, 'u20', d0)): shutil.rmtree(os.path.join(ROOT, 'u20', d0))
+    urls = []
+    for p in P:
+        pool = by_nat[p['nat']]; i = pool.index(p); around = pool[max(0, i - 2):i + 3]
+        thin = p['C'][0] < 300 and p['SN'][0] + p['YN'][0] < 90
+        kv = []
+        add = lambda k, v: kv.append('<span>%s</span><span>%s</span>' % (k, v))
+        add('Club minutes, last 12 months', '{:,}'.format(p['C'][0]))
+        if p['C'][2]: add('Club rating', '%.2f' % p['C'][2])
+        for e in p['lg']: add(E(e[0].replace(' / ', ', ')), '{:,} min{}'.format(e[1], ', %.2f' % e[3] if e[3] else ''))
+        add('Senior national team minutes', '{:,}'.format(p['SN'][0]))
+        add('Youth national team minutes', '{:,}'.format(p['YN'][0]))
+        bars = '<div class="parts">' + ''.join('<span>%s</span><span class="bar2"><i style="width:%.0f%%"></i></span><span>%.1f / %d</span>' % (lab, max(0, min(100, v / mx * 100)), v, mx)
+                                                for lab, v, mx in (('Senior football', p['senior'], 60), ('Age', p['age'], 15), ('National team', p['natpts'], 25))) + '</div>'
+        sp = senior.get(p['id'])
+        sen = '<li><a href="/players/%s/">Senior ranking: %s in the %s pool</a></li>' % (sp['slug'], ordinal(sp['rank']), p['nat']) if sp else ''
+        title = '%s: Capped U20 score %d, %s in the %s under-20 pool' % (p['name'], round(p['score']), ordinal(p['rank']), p['nat'])
+        desc = '%s, born %d, %s. %s of %d %s players born 2007 or later.' % (p['name'], p['born'], p['team'], ordinal(p['rank']), len(pool), NAME[p['nat']])
+        body = ('<div class="who"><h1>%s</h1><p>%s. %s. Born %d.</p></div><div class="lead"><b>%d</b><ul><li>%s of %d in the %s U20 pool</li><li>%s of %d across USA, Mexico and Canada</li>%s</ul></div>'
+                '<div class="two"><section><h2>Where the score comes from</h2>%s</section><section><h2>The numbers</h2><div class="kv">%s</div></section>'
+                '<section><h2>Around him</h2><ol>%s</ol></section></div>') % (
+                E(p['name']), E(NAME[p['nat']]), E(p['team']), p['born'], round(p['score']), ordinal(p['rank']), len(pool), p['nat'], ordinal(P.index(p) + 1), len(P), sen,
+                bars, ''.join(kv), ''.join(row(q, p) for q in around))
+        os.makedirs(os.path.join(ROOT, 'u20', p['slug']), exist_ok=True)
+        open(os.path.join(ROOT, 'u20', p['slug'], 'index.html'), 'w', encoding='utf-8').write(
+            head % (E(title), E(desc), '\n<meta name="robots" content="noindex">' if thin else '', '/u20/%s/' % p['slug'], E(title), date) + body + foot)
+        if not thin: urls.append('https://capped.football/u20/%s/' % p['slug'])
+    cols = ['<div class="on"><h2 class="anton code" style="border:0;padding:0;margin-top:0" aria-label="%s">%s</h2><ol>%s</ol></div>' % (NAME[n], n, ''.join(row(p) for p in by_nat[n][:30])) for n in NATS]
+    listing = (head % ('Capped U20: the best players born 2007 or later for USA, Mexico and Canada',
+                       'A ranking of the under-20 player pools for the United States, Mexico and Canada, by how much senior football each player gets, at what level, and how young he is.',
+                       '', '/u20/', 'Capped U20', date)
+               + '<div class="bar"><span><b style="font-weight:500">U20</b></span><span class="date">Born 2007 or later</span></div>\n<section class="three" aria-label="U20 rankings by country">%s</section>\n' % ''.join(cols) + foot)
+    json.dump(urls, open(os.path.join(ROOT, 'pipeline', 'u20_urls.json'), 'w'))
     os.makedirs(os.path.join(ROOT, 'u20'), exist_ok=True)
-    open(os.path.join(ROOT, 'u20', 'index.html'), 'w', encoding='utf-8').write(page)
+    open(os.path.join(ROOT, 'u20', 'index.html'), 'w', encoding='utf-8').write(listing)
     json.dump(dict(updated=y['pulled'], players=P), open(os.path.join(ROOT, 'u20', 'data.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     for n in NATS:
         print(n + ': ' + ' | '.join('%d %s (%d) %.0f' % (i, p['name'], p['born'], p['score']) for i, p in enumerate([q for q in P if q['nat'] == n][:12], 1)))

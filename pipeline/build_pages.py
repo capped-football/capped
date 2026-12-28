@@ -160,6 +160,8 @@ def main():
         open(os.path.join(out, p['slug'], 'index.html'), 'w', encoding='utf-8').write(text)
         if thin: thin_n += 1
         else: urls.append('%s/players/%s/' % (SITE, p['slug']))
+    up = os.path.join(ROOT, 'pipeline', 'u20_urls.json')
+    if os.path.exists(up): urls += json.load(open(up))
     open(os.path.join(ROOT, 'sitemap.xml'), 'w').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (u, d['updated']) for u in urls) + '</urlset>\n')

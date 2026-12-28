@@ -43,7 +43,8 @@
 "age": 10,
 "natpts": 20,
 "main": "Liga MX",
-"slug": "gilberto-mora"
+"slug": "gilberto-mora",
+"rank": 1
 },
 {
 "id": 1630736,
@@ -93,7 +94,8 @@
 "age": 15,
 "natpts": 5.6,
 "main": "MLS",
-"slug": "cavan-sullivan"
+"slug": "cavan-sullivan",
+"rank": 1
 },
 {
 "id": 1489675,
@@ -143,7 +145,8 @@
 "age": 10,
 "natpts": 11.2,
 "main": "MLS",
-"slug": "julian-hall"
+"slug": "julian-hall",
+"rank": 2
 },
 {
 "id": 1715268,
@@ -187,7 +190,8 @@
 "age": 15,
 "natpts": 3.1,
 "main": "MLS",
-"slug": "adri-mehmeti"
+"slug": "adri-mehmeti",
+"rank": 3
 },
 {
 "id": 1517896,
@@ -237,7 +241,8 @@
 "age": 5,
 "natpts": 5.1,
 "main": "MLS",
-"slug": "neil-pierre"
+"slug": "neil-pierre",
+"rank": 4
 },
 {
 "id": 1786010,
@@ -283,7 +288,8 @@
 "age": 5,
 "natpts": 8.2,
 "main": "Liga MX",
-"slug": "santiago-sandoval"
+"slug": "santiago-sandoval",
+"rank": 2
 },
 {
 "id": 1626138,
@@ -339,7 +345,8 @@
 "age": 5,
 "natpts": 4.8,
 "main": "MLS",
-"slug": "justin-ellis"
+"slug": "justin-ellis",
+"rank": 5
 },
 {
 "id": 1473789,
@@ -383,7 +390,8 @@
 "age": 5,
 "natpts": 1.6,
 "main": "MLS",
-"slug": "peyton-miller"
+"slug": "peyton-miller",
+"rank": 6
 },
 {
 "id": 1732500,
@@ -429,7 +437,8 @@
 "age": 10,
 "natpts": 4.2,
 "main": "MLS",
-"slug": "cooper-sanchez"
+"slug": "cooper-sanchez",
+"rank": 7
 },
 {
 "id": 1724410,
@@ -481,7 +490,8 @@
 "age": 10,
 "natpts": 4.5,
 "main": "MLS Next Pro",
-"slug": "christopher-cupps"
+"slug": "christopher-cupps",
+"rank": 8
 },
 {
 "id": 1683714,
@@ -533,7 +543,8 @@
 "age": 5,
 "natpts": 0,
 "main": "MLS",
-"slug": "harbor-miller"
+"slug": "harbor-miller",
+"rank": 9
 },
 {
 "id": 1455818,
@@ -589,7 +600,8 @@
 "age": 5,
 "natpts": 0.6,
 "main": "MLS",
-"slug": "zavier-gozo"
+"slug": "zavier-gozo",
+"rank": 10
 },
 {
 "id": 1642174,
@@ -641,7 +653,8 @@
 "age": 5,
 "natpts": 0,
 "main": "MLS",
-"slug": "ervin-torres"
+"slug": "ervin-torres",
+"rank": 11
 },
 {
 "id": 1529380,
@@ -693,7 +706,8 @@
 "age": 5,
 "natpts": 0,
 "main": "MLS",
-"slug": "snyder-brunell"
+"slug": "snyder-brunell",
+"rank": 12
 },
 {
 "id": 1513255,
@@ -751,7 +765,8 @@
 "age": 5,
 "natpts": 0,
 "main": "MLS",
-"slug": "jonathan-shore"
+"slug": "jonathan-shore",
+"rank": 13
 },
 {
 "id": 1603101,
@@ -797,7 +812,8 @@
 "age": 4.0,
 "natpts": 5.6,
 "main": "Liga MX",
-"slug": "hugo-camberos"
+"slug": "hugo-camberos",
+"rank": 3
 },
 {
 "id": 1780433,
@@ -849,7 +865,8 @@
 "age": 8.1,
 "natpts": 5,
 "main": "Premier League",
-"slug": "sergei-kozlovskiy"
+"slug": "sergei-kozlovskiy",
+"rank": 1
 },
 {
 "id": 1781385,
@@ -889,7 +906,8 @@
 "age": 8.3,
 "natpts": 0,
 "main": "MLS Next Pro",
-"slug": "enrique-martinez"
+"slug": "enrique-martinez",
+"rank": 14
 },
 {
 "id": 1767542,
@@ -945,7 +963,8 @@
 "age": 11.4,
 "natpts": 0,
 "main": "MLS Next Pro",
-"slug": "malik-jakupovic"
+"slug": "malik-jakupovic",
+"rank": 15
 },
 {
 "id": 1781979,
@@ -991,7 +1010,8 @@
 "age": 8.1,
 "natpts": 2.7,
 "main": "MLS Next Pro",
-"slug": "matthew-arana"
+"slug": "matthew-arana",
+"rank": 4
 },
 {
 "id": 1682230,
@@ -1037,7 +1057,8 @@
 "age": 3.3,
 "natpts": 5,
 "main": "MLS Next Pro",
-"slug": "liam-mackenzie"
+"slug": "liam-mackenzie",
+"rank": 2
 },
 {
 "id": 1666617,
@@ -1077,7 +1098,8 @@
 "age": 3.4,
 "natpts": 0,
 "main": "MLS Next Pro",
-"slug": "darius-randell"
+"slug": "darius-randell",
+"rank": 16
 },
 {
 "id": 1801113,
@@ -1117,7 +1139,8 @@
 "age": 3.1,
 "natpts": 5,
 "main": "Liga de Expansión MX",
-"slug": "samir-inda"
+"slug": "samir-inda",
+"rank": 5
 },
 {
 "id": 1685596,
@@ -1173,7 +1196,8 @@
 "age": 4.5,
 "natpts": 1.1,
 "main": "MLS",
-"slug": "rayan-elloumi"
+"slug": "rayan-elloumi",
+"rank": 3
 },
 {
 "id": 1746764,
@@ -1217,7 +1241,8 @@
 "age": 6.4,
 "natpts": 0,
 "main": "Eliteserien",
-"slug": "gabriel-wesseh"
+"slug": "gabriel-wesseh",
+"rank": 17
 },
 {
 "id": 1626272,
@@ -1269,7 +1294,8 @@
 "age": 6.7,
 "natpts": 0,
 "main": "Regionalliga",
-"slug": "ramiz-hamouda"
+"slug": "ramiz-hamouda",
+"rank": 18
 },
 {
 "id": 1692797,
@@ -1325,7 +1351,8 @@
 "age": 8.0,
 "natpts": 2.8,
 "main": "Regionalliga",
-"slug": "mathis-albert"
+"slug": "mathis-albert",
+"rank": 19
 },
 {
 "id": 1624002,
@@ -1383,7 +1410,8 @@
 "age": 3.6,
 "natpts": 5,
 "main": "MLS",
-"slug": "colin-guske"
+"slug": "colin-guske",
+"rank": 20
 },
 {
 "id": 1439804,
@@ -1427,7 +1455,8 @@
 "age": 5.2,
 "natpts": 1.4,
 "main": "MLS Next Pro",
-"slug": "nimfasha-berchimas"
+"slug": "nimfasha-berchimas",
+"rank": 21
 },
 {
 "id": 1577179,
@@ -1467,7 +1496,8 @@
 "age": 4.0,
 "natpts": 3.4,
 "main": "Liga de Expansión MX",
-"slug": "sebastian-liceaga"
+"slug": "sebastian-liceaga",
+"rank": 6
 },
 {
 "id": 1887568,
@@ -1513,7 +1543,8 @@
 "age": 2.9,
 "natpts": 3.1,
 "main": "Liga de Expansión MX",
-"slug": "carlos-hernandez"
+"slug": "carlos-hernandez",
+"rank": 7
 },
 {
 "id": 1884084,
@@ -1553,7 +1584,8 @@
 "age": 3.2,
 "natpts": 4.8,
 "main": "MLS Next Pro",
-"slug": "felix-samson"
+"slug": "felix-samson",
+"rank": 4
 },
 {
 "id": 1780483,
@@ -1593,7 +1625,8 @@
 "age": 4.1,
 "natpts": 4.8,
 "main": "MLS Next Pro",
-"slug": "dylan-judelson"
+"slug": "dylan-judelson",
+"rank": 5
 },
 {
 "id": 1478368,
@@ -1651,7 +1684,8 @@
 "age": 2.6,
 "natpts": 5,
 "main": "MLS",
-"slug": "ruben-ramos"
+"slug": "ruben-ramos",
+"rank": 22
 },
 {
 "id": 1740150,
@@ -1697,7 +1731,8 @@
 "age": 4.4,
 "natpts": 5.1,
 "main": "MLS Next Pro",
-"slug": "marius-aiyenero"
+"slug": "marius-aiyenero",
+"rank": 6
 },
 {
 "id": 1580701,
@@ -1743,7 +1778,8 @@
 "age": 4.8,
 "natpts": 5.3,
 "main": "MLS Next Pro",
-"slug": "richard-chukwu"
+"slug": "richard-chukwu",
+"rank": 7
 },
 {
 "id": 1780459,
@@ -1783,7 +1819,8 @@
 "age": 3.7,
 "natpts": 4.0,
 "main": "MLS Next Pro",
-"slug": "timothy-fortier"
+"slug": "timothy-fortier",
+"rank": 8
 },
 {
 "id": 1845739,
@@ -1823,7 +1860,8 @@
 "age": 2.8,
 "natpts": 3.6,
 "main": "Ettan",
-"slug": "max-vogele"
+"slug": "max-vogele",
+"rank": 9
 },
 {
 "id": 1781181,
@@ -1863,7 +1901,8 @@
 "age": 5.7,
 "natpts": 0,
 "main": "MLS Next Pro",
-"slug": "jonathan-ransom"
+"slug": "jonathan-ransom",
+"rank": 10
 },
 {
 "id": 2035343,
@@ -1903,7 +1942,8 @@
 "age": 5.9,
 "natpts": 3.1,
 "main": "MLS Next Pro",
-"slug": "jonathan-de-la-fuente"
+"slug": "jonathan-de-la-fuente",
+"rank": 8
 },
 {
 "id": 1793881,
@@ -1955,7 +1995,8 @@
 "age": 3.0,
 "natpts": 0,
 "main": "Regionalliga",
-"slug": "marvin-dills"
+"slug": "marvin-dills",
+"rank": 23
 },
 {
 "id": 1772460,
@@ -2001,7 +2042,8 @@
 "age": 2.3,
 "natpts": 4.7,
 "main": "MLS Next Pro",
-"slug": "joshua-torquato"
+"slug": "joshua-torquato",
+"rank": 24
 },
 {
 "id": 1677143,
@@ -2057,7 +2099,8 @@
 "age": 4.1,
 "natpts": 0,
 "main": "Premier League 2",
-"slug": "landon-emenalo"
+"slug": "landon-emenalo",
+"rank": 25
 },
 {
 "id": 1732519,
@@ -2103,7 +2146,8 @@
 "age": 1.8,
 "natpts": 5,
 "main": "MLS Next Pro",
-"slug": "kayne-rizvanovich"
+"slug": "kayne-rizvanovich",
+"rank": 26
 },
 {
 "id": 1778340,
@@ -2155,7 +2199,8 @@
 "age": 3.7,
 "natpts": 1.4,
 "main": "MLS Next Pro",
-"slug": "antone-bossenberry"
+"slug": "antone-bossenberry",
+"rank": 11
 },
 {
 "id": 1780479,
@@ -2195,7 +2240,8 @@
 "age": 3.4,
 "natpts": 4.3,
 "main": "MLS Next Pro",
-"slug": "clovis-archange"
+"slug": "clovis-archange",
+"rank": 12
 },
 {
 "id": 1626969,
@@ -2247,7 +2293,8 @@
 "age": 2.8,
 "natpts": 0,
 "main": "MLS",
-"slug": "daniel-pinter"
+"slug": "daniel-pinter",
+"rank": 27
 },
 {
 "id": 1781494,
@@ -2293,7 +2340,8 @@
 "age": 1.6,
 "natpts": 5,
 "main": "MLS Next Pro",
-"slug": "jaidyn-contreras"
+"slug": "jaidyn-contreras",
+"rank": 28
 },
 {
 "id": 1621326,
@@ -2333,7 +2381,8 @@
 "age": 2.4,
 "natpts": 2.4,
 "main": "Liga MX",
-"slug": "luis-gomez"
+"slug": "luis-gomez",
+"rank": 9
 },
 {
 "id": 1766066,
@@ -2379,7 +2428,8 @@
 "age": 2.1,
 "natpts": 2.2,
 "main": "Premier League",
-"slug": "emrick-fotsing"
+"slug": "emrick-fotsing",
+"rank": 13
 },
 {
 "id": 1832995,
@@ -2431,7 +2481,8 @@
 "age": 1.9,
 "natpts": 3.7,
 "main": "Liga MX",
-"slug": "cristobal-alfaro"
+"slug": "cristobal-alfaro",
+"rank": 10
 },
 {
 "id": 1926960,
@@ -2471,7 +2522,8 @@
 "age": 1.2,
 "natpts": 5,
 "main": "Liga MX",
-"slug": "henrique-simeone"
+"slug": "henrique-simeone",
+"rank": 11
 },
 {
 "id": 2369309,
@@ -2511,7 +2563,8 @@
 "age": 0.8,
 "natpts": 4.7,
 "main": "UEFA Youth League",
-"slug": "din-klapija"
+"slug": "din-klapija",
+"rank": 29
 },
 {
 "id": 1846742,
@@ -2551,7 +2604,8 @@
 "age": 1.8,
 "natpts": 3.4,
 "main": "Liga MX",
-"slug": "luis-gamboa"
+"slug": "luis-gamboa",
+"rank": 12
 },
 {
 "id": 1660444,
@@ -2597,7 +2651,8 @@
 "age": 2.6,
 "natpts": 0.3,
 "main": "Premier League",
-"slug": "shola-jimoh"
+"slug": "shola-jimoh",
+"rank": 14
 },
 {
 "id": 1958654,
@@ -2637,7 +2692,8 @@
 "age": 0.6,
 "natpts": 4.3,
 "main": "Liga MX",
-"slug": "luis-carmona"
+"slug": "luis-carmona",
+"rank": 13
 },
 {
 "id": 2355969,
@@ -2677,7 +2733,8 @@
 "age": 1.5,
 "natpts": 3.6,
 "main": "Liga de Expansión MX",
-"slug": "gerson-gutierrez"
+"slug": "gerson-gutierrez",
+"rank": 14
 },
 {
 "id": 1729726,
@@ -2729,7 +2786,8 @@
 "age": 0.9,
 "natpts": 4.5,
 "main": "Premier League",
-"slug": "owen-graham-roache"
+"slug": "owen-graham-roache",
+"rank": 15
 },
 {
 "id": 1667774,
@@ -2781,7 +2839,8 @@
 "age": 2.4,
 "natpts": 0,
 "main": "Regionalliga",
-"slug": "pedro-guimaraes"
+"slug": "pedro-guimaraes",
+"rank": 30
 },
 {
 "id": 2090276,
@@ -2827,7 +2886,8 @@
 "age": 2.1,
 "natpts": 1.4,
 "main": "Leagues Cup",
-"slug": "mono-martinez"
+"slug": "mono-martinez",
+"rank": 15
 },
 {
 "id": 2013263,
@@ -2867,7 +2927,8 @@
 "age": 0.7,
 "natpts": 2.2,
 "main": "MLS Next Pro",
-"slug": "valter-sedin"
+"slug": "valter-sedin",
+"rank": 16
 },
 {
 "id": 1553208,
@@ -2913,7 +2974,8 @@
 "age": 1.5,
 "natpts": 3.0,
 "main": "MLS Next Pro",
-"slug": "da-vian-kimbrough"
+"slug": "da-vian-kimbrough",
+"rank": 16
 },
 {
 "id": 1729961,
@@ -2959,7 +3021,8 @@
 "age": 0.5,
 "natpts": 3.8,
 "main": "Liga MX",
-"slug": "juan-sigala"
+"slug": "juan-sigala",
+"rank": 17
 },
 {
 "id": 1910396,
@@ -2999,7 +3062,8 @@
 "age": 0.2,
 "natpts": 5,
 "main": "Liga MX",
-"slug": "juan-echilvestre"
+"slug": "juan-echilvestre",
+"rank": 18
 },
 {
 "id": 1817893,
@@ -3039,7 +3103,8 @@
 "age": 0.7,
 "natpts": 1.0,
 "main": "Liga MX",
-"slug": "nelson-cedillo"
+"slug": "nelson-cedillo",
+"rank": 19
 },
 {
 "id": 2355968,
@@ -3079,7 +3144,8 @@
 "age": 0.6,
 "natpts": 0.5,
 "main": "Liga de Expansión MX",
-"slug": "diego-covarrubias"
+"slug": "diego-covarrubias",
+"rank": 20
 },
 {
 "id": 1820603,
@@ -3119,7 +3185,8 @@
 "age": 0.1,
 "natpts": 3.3,
 "main": "UEFA Youth League",
-"slug": "xantiago-oyharcabal"
+"slug": "xantiago-oyharcabal",
+"rank": 31
 },
 {
 "id": 1780467,
@@ -3152,7 +3219,8 @@
 "age": 0,
 "natpts": 4.9,
 "main": "",
-"slug": "nathaniel-abraham"
+"slug": "nathaniel-abraham",
+"rank": 17
 },
 {
 "id": 1891028,
@@ -3185,7 +3253,8 @@
 "age": 0,
 "natpts": 4.6,
 "main": "",
-"slug": "edwin-soto"
+"slug": "edwin-soto",
+"rank": 21
 },
 {
 "id": 1938872,
@@ -3218,7 +3287,8 @@
 "age": 0,
 "natpts": 4.5,
 "main": "",
-"slug": "lucas-lima"
+"slug": "lucas-lima",
+"rank": 18
 },
 {
 "id": 1724411,
@@ -3264,7 +3334,8 @@
 "age": 0.5,
 "natpts": 0,
 "main": "Canadian Championship",
-"slug": "aleksandr-guboglo"
+"slug": "aleksandr-guboglo",
+"rank": 19
 },
 {
 "id": 1622510,
@@ -3304,7 +3375,8 @@
 "age": 0.0,
 "natpts": 3.9,
 "main": "Premiership",
-"slug": "francisco-valenzuela"
+"slug": "francisco-valenzuela",
+"rank": 22
 },
 {
 "id": 1610143,
@@ -3344,7 +3416,8 @@
 "age": 0.0,
 "natpts": 4.0,
 "main": "Premier League",
-"slug": "zayne-bruno"
+"slug": "zayne-bruno",
+"rank": 20
 },
 {
 "id": 1840309,
@@ -3384,7 +3457,8 @@
 "age": 0.4,
 "natpts": 0.6,
 "main": "MLS Next Pro",
-"slug": "anyole-peter"
+"slug": "anyole-peter",
+"rank": 21
 },
 {
 "id": 2089331,
@@ -3417,7 +3491,8 @@
 "age": 0,
 "natpts": 3.9,
 "main": "",
-"slug": "angel-reyes"
+"slug": "angel-reyes",
+"rank": 23
 },
 {
 "id": 1744427,
@@ -3457,7 +3532,8 @@
 "age": 0.0,
 "natpts": 3.0,
 "main": "Liga MX",
-"slug": "diego-ramirez"
+"slug": "diego-ramirez",
+"rank": 24
 },
 {
 "id": 2087702,
@@ -3497,7 +3573,8 @@
 "age": 0.0,
 "natpts": 2.1,
 "main": "Leagues Cup",
-"slug": "jesus-orduno"
+"slug": "jesus-orduno",
+"rank": 25
 },
 {
 "id": 1994282,
@@ -3537,7 +3614,8 @@
 "age": 0.0,
 "natpts": 2.2,
 "main": "MLS Next Pro",
-"slug": "marcelo-avalos"
+"slug": "marcelo-avalos",
+"rank": 26
 },
 {
 "id": 1417560,
@@ -3577,7 +3655,8 @@
 "age": 0.0,
 "natpts": 2.2,
 "main": "Premier League",
-"slug": "marsel-bibishkov"
+"slug": "marsel-bibishkov",
+"rank": 22
 },
 {
 "id": 2127614,
@@ -3610,7 +3689,8 @@
 "age": 0,
 "natpts": 2.2,
 "main": "",
-"slug": "jose-corona"
+"slug": "jose-corona",
+"rank": 27
 },
 {
 "id": 1656866,
@@ -3643,7 +3723,8 @@
 "age": 0,
 "natpts": 1.8,
 "main": "",
-"slug": "diego-reyes"
+"slug": "diego-reyes",
+"rank": 28
 },
 {
 "id": 2481200,
@@ -3676,7 +3757,8 @@
 "age": 0,
 "natpts": 1.5,
 "main": "",
-"slug": "miguel-rivera"
+"slug": "miguel-rivera",
+"rank": 29
 },
 {
 "id": 2471741,
@@ -3709,7 +3791,8 @@
 "age": 0,
 "natpts": 1.1,
 "main": "",
-"slug": "adan-sanchez"
+"slug": "adan-sanchez",
+"rank": 30
 },
 {
 "id": 2031443,
@@ -3742,7 +3825,8 @@
 "age": 0,
 "natpts": 1.1,
 "main": "",
-"slug": "izan-gervais"
+"slug": "izan-gervais",
+"rank": 23
 },
 {
 "id": 2488588,
@@ -3775,7 +3859,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "adonai-valdez"
+"slug": "adonai-valdez",
+"rank": 31
 },
 {
 "id": 2488651,
@@ -3808,7 +3893,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "alan-hernandez"
+"slug": "alan-hernandez",
+"rank": 32
 },
 {
 "id": 2488658,
@@ -3841,7 +3927,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "andre-godinez"
+"slug": "andre-godinez",
+"rank": 33
 },
 {
 "id": 2506664,
@@ -3874,7 +3961,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "artemio-olvera"
+"slug": "artemio-olvera",
+"rank": 34
 },
 {
 "id": 2506635,
@@ -3907,7 +3995,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "cristo-navarrete"
+"slug": "cristo-navarrete",
+"rank": 35
 },
 {
 "id": 2488652,
@@ -3940,7 +4029,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "dylan-martinez"
+"slug": "dylan-martinez",
+"rank": 36
 },
 {
 "id": 2488591,
@@ -3973,7 +4063,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "edy-lugo"
+"slug": "edy-lugo",
+"rank": 37
 },
 {
 "id": 2488653,
@@ -4006,7 +4097,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "fernando-ruiz"
+"slug": "fernando-ruiz",
+"rank": 38
 },
 {
 "id": 1667016,
@@ -4039,7 +4131,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "giorgio-de-marzi"
+"slug": "giorgio-de-marzi",
+"rank": 32
 },
 {
 "id": 2013262,
@@ -4072,7 +4165,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "jesse-saputo"
+"slug": "jesse-saputo",
+"rank": 24
 },
 {
 "id": 2488616,
@@ -4105,7 +4199,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "johan-cuenca"
+"slug": "johan-cuenca",
+"rank": 39
 },
 {
 "id": 2494409,
@@ -4138,7 +4233,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "santiago-cisneros"
+"slug": "santiago-cisneros",
+"rank": 40
 },
 {
 "id": 2286861,
@@ -4171,7 +4267,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "yohan-orozco"
+"slug": "yohan-orozco",
+"rank": 41
 },
 {
 "id": 2488590,
@@ -4204,7 +4301,8 @@
 "age": 0,
 "natpts": 0,
 "main": "",
-"slug": "alvaro-velazquez"
+"slug": "alvaro-velazquez",
+"rank": 42
 }
 ]
 }
