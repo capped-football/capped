@@ -26,7 +26,8 @@ def day(d):
 
 def parts(p):
     out = ['<div class="parts">']
-    for label, key, head, mx in PARTS:
+    plist = [('Standing', 'standing', '', 6) if x[1] == 'standing' else x for x in PARTS] + [('Awards', 'awards', '', 2)] if p.get('v2') else PARTS
+    for label, key, head, mx in plist:
         if not key:
             out.append('<div class="hd"><span>%s</span><span>%.1f of %d</span></div>' % (label, p[head], mx)); continue
         v = float(p[key])

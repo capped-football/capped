@@ -54,7 +54,8 @@ const pool=n=>P.filter(p=>(!n||p.nat===n)&&(!grp||p.grp===grp));
 
 function parts(p){
   let h='<div class="parts">';
-  for(const [label,key,head,max] of PARTS){
+  const list=p.v2?PARTS.map(x=>x[1]==='standing'?['Standing','standing','',6]:x).concat([['Awards','awards','',2]]):PARTS;
+  for(const [label,key,head,max] of list){
     if(!key){h+=`<div class="hd"><span>${label}</span><span>${p[head].toFixed(1)} of ${max}</span></div>`;continue}
     const v=+p[key];
     h+=`<span>${label}</span><span class="bar2"><i style="width:${Math.max(0,Math.min(100,v/max*100))}%"></i></span><span>${v.toFixed(1)} / ${max}</span>`;
