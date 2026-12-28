@@ -7,6 +7,7 @@ Usage: python3 pipeline/capped_index.py [--check]
 import json, os, sys, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 load = lambda f: json.load(open(os.path.join(HERE, f), encoding='utf-8'))
+VAL = load('values.json')['players'] if os.path.exists(os.path.join(HERE, 'values.json')) else {}   # market values, shown on pages, never scored
 
 # league code: (strength 0-1, league games played so far this season). Update the game counts each run.
 LG = {'PL': (1.0, 18), 'SA': (.92, 16), 'LL': (.92, 17), 'BL': (.92, 15), 'L1': (.85, 16), 'ER': (.68, 17), 'CH': (.55, 23),
@@ -80,7 +81,7 @@ def score(p, f, club):
         stand = stand * 6 / 8   # Standing is worth 6 once awards take 2
     r1 = lambda v: round(v, 1)
     return dict(id=p['id'], nat=p['nat'], name=p['name'], slug=slug(p['name']), league_mins=Lm, year_mins=Ym, form_avg=form, share=round(share, 2), pm=f.get('pm', [0, 0]), wc_squad=WC[1] + WC[2] > 0, squads_fall=NF[1] + NF[2] + FF[1] + FF[2], older_mins=round(older(f)[0]), older_rating=round(older(f)[1], 2), caps_fall=NF[1] + FF[1], nat_mins=WC[0] + NF[0] + FF[0] + NP[0], pos=POS[p['pos']], grp=p['pos'], ps=p.get('fmpos') or p['pos'], club=p['club'], league=LEAGUE_NAME[p['league']],
-                opta=opta, opta_est=bool(club.get('estimate')), born=p.get('born', 0), nat_vol=round(vol, 2), club_rank=club.get('rank', 0), value=f.get('tm', 0), score=r1(quality + role + fm + natperf + stand + cap + awards), awards=r1(awards), v2='pm' in f,
+                opta=opta, opta_est=bool(club.get('estimate')), born=p.get('born', 0), nat_vol=round(vol, 2), club_rank=club.get('rank', 0), value=(lambda x: x.get('v', 0) if x.get('c', 0) >= 3 or x.get('fixed') else 0)(VAL.get(p['name'], {})), score=r1(quality + role + fm + natperf + stand + cap + awards), awards=r1(awards), v2='pm' in f,
                 clubpts=r1(quality + role + fm), countrypts=r1(natperf + stand + cap + awards), quality=r1(quality), role=r1(role),
                 form=r1(fm), natperf=r1(natperf), standing=r1(stand), cap=cap, rating=round(r, 2), mins=Sm,
                 wc_min=WC[0], wc_rating=WC[3])

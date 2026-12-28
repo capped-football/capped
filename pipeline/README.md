@@ -21,6 +21,7 @@ How the scores on capped.football get refreshed. Written so a person or an agent
 2. **Opta.** Open https://dataviz.theanalyst.com/opta-power-rankings/ and run `pull_opta.js` in the page. `await cappedOptaScrape()`
    reads the top 2,000 clubs. `cappedOpta(CLUBS)`, with CLUBS the `clubs` object from `clubs.json`, returns one `Club|rating|rank` line per club (rank is the club's place in the world table, shown on player pages).
    Save that as `opta.txt` and run `python3 pipeline/opta_update.py opta.txt <date>`. Clubs marked `estimate` are outside the table and keep the default.
+2b. **Market values (monthly is enough).** Open any page on www.transfermarkt.com, run `pull_tm.js` in the page, `tmStart(LIST)` with LIST as `[name, birth year, club]` from `players.json`, poll `tmProgress()`, then save `tmOut()` as `tm.txt` and run `python3 pipeline/tm_update.py tm.txt <date>`. Values are shown on player pages and never scored. Matches under confidence 3 are not shown: check those by hand.
 3. **Pool changes.** If a player has moved club, update `club` and `league` in `players.json` and add the club to `clubs.json`.
 4. **League games.** In `capped_index.py`, update the games-played count for each league in `LG`.
 5. **Check.** `python3 pipeline/capped_index.py --check` prints the top tens and the biggest moves without saving.

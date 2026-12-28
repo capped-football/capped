@@ -31,6 +31,12 @@ def short(d):
     return '%d %s' % (t.day, t.strftime('%b'))
 
 
+def eur(v):
+    if not v: return ''
+    if v >= 1e6: return '€%sm' % ('%.1f' % (v / 1e6)).rstrip('0').rstrip('.')
+    return '€%dk' % round(v / 1e3)
+
+
 def parts(p):
     """Each part of the score with the fact behind it, in plain words."""
     v2 = p.get('v2')
@@ -71,9 +77,13 @@ def compare(p, P):
     """His position across all three countries: the top eight, plus him if he is outside it."""
     grp = [q for q in P if q['grp'] == p['grp']]
     show = grp[:8] if p in grp[:8] else grp[:7] + [p]
-    head = '<div class="ct hd2"><span>#</span><span></span><span>Player</span><span class="c1">Club</span><span class="c2">Rating</span><span class="c2">Club</span><span class="c2">Country</span><span>Score</span></div>'
-    body = ''.join('<a class="ct%s" href="/players/%s/"><span class="rk">%d</span><span class="ps">%s</span><span class="nm">%s</span><span class="c1 mt">%s</span><span class="c2">%s</span><span class="c2">%.0f</span><span class="c2">%.0f</span><span class="sc">%d</span></a>'
-                   % (' me' if q is p else '', q['slug'], grp.index(q) + 1, q['nat'], E(q['name']), E(q['club']), '%.2f' % q['rating'] if q['rating'] else '', q['clubpts'], q['countrypts'], round(q['score'])) for q in show)
+    hv = any(q.get('value') for q in P)   # the value column appears once market values have been pulled
+    head = '<div class="ct hd2"><span>#</span><span></span><span>Player</span><span class="c1">Club</span><span class="c2">Rating</span><span class="c2">Value</span><span class="c2">Club</span><span class="c2">Country</span><span>Score</span></div>'
+    body = ''.join('<a class="ct%s" href="/players/%s/"><span class="rk">%d</span><span class="ps">%s</span><span class="nm">%s</span><span class="c1 mt">%s</span><span class="c2">%s</span><span class="c2 vl">%s</span><span class="c2">%.0f</span><span class="c2">%.0f</span><span class="sc">%d</span></a>'
+                   % (' me' if q is p else '', q['slug'], grp.index(q) + 1, q['nat'], E(q['name']), E(q['club']), '%.2f' % q['rating'] if q['rating'] else '', eur(q.get('value')), q['clubpts'], q['countrypts'], round(q['score'])) for q in show)
+    if not hv:
+        import re
+        head = head.replace('<span class="c2">Value</span>', ''); body = body.replace('<span class="c2 vl">', '<span class="c2 vl" hidden>').replace('class="ct', 'class="ct nv'); head = head.replace('class="ct', 'class="ct nv')
     return head + body
 
 
@@ -121,6 +131,10 @@ def page(p, P, hist, updated, last):
     moved = ''
     if p.get('prev') is not None and abs(p['score'] - p['prev']) >= .05:
         moved = '<li>%s %.1f since last week</li>' % ('Up' if p['score'] > p['prev'] else 'Down', abs(p['score'] - p['prev']))
+    value_line = ''
+    if p.get('value'):
+        byval = sorted([q for q in nat if q.get('value')], key=lambda q: -q['value'])
+        value_line = '\n<li>Market value %s, %s in the %s pool</li>' % (eur(p['value']), ordinal(byval.index(p) + 1), p['nat'])
     ld = json.dumps({'@context': 'https://schema.org', '@type': 'Person', 'name': p['name'], 'nationality': NAT[p['nat']],
                      'memberOf': {'@type': 'SportsTeam', 'name': p['club']}}, ensure_ascii=False)
     return '''<!doctype html>
@@ -156,7 +170,7 @@ def page(p, P, hist, updated, last):
 <ul>
 <li>%s of %d in the %s pool</li>
 <li>%s of %d %s %s</li>
-<li>%s of %d across USA, Mexico and Canada</li>%s
+<li>%s of %d across USA, Mexico and Canada</li>%s%s
 </ul>
 </div>
 <section><h2>Where the score comes from</h2>%s</section>
@@ -173,7 +187,7 @@ def page(p, P, hist, updated, last):
 ''' % (E(title), E(desc), '\n<meta name="robots" content="noindex">' if thin else '', SITE, p['slug'], E(title), E(desc), SITE, ld,
        day(updated), E(p['name']), E(NAT[p['nat']]), E(p['club']), E(p['league']), ' Born %d.' % p['born'] if p.get('born') else '',
        round(p['score']), ordinal(p['rank']), len(nat), p['nat'], ordinal(grp_rank), len(grp), p['nat'], GROUP[p['grp']],
-       ordinal(reg_rank), len(P), moved, parts(p), GROUP[p['grp']].capitalize(), compare(p, P), last_html,
+       ordinal(reg_rank), len(P), moved, value_line, parts(p), GROUP[p['grp']].capitalize(), compare(p, P), last_html,
        hist_html), thin
 
 

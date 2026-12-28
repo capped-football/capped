@@ -93,7 +93,8 @@ a.row.me .nm{font-weight:500}
 .why .cols{grid-column:1/-1;display:grid;grid-template-columns:subgrid;color:var(--soft);font-size:13px;padding:4px 0 6px}.why .cols span:last-child{text-align:right}
 .why .py{color:var(--soft)}
 .why .pp{text-align:right;white-space:nowrap;font-weight:500}
-.ct{display:grid;grid-template-columns:2.2em 3em minmax(0,1.4fr) minmax(0,1fr) 4.5em 4em 4.5em 3em;column-gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.ct{display:grid;grid-template-columns:2.2em 3em minmax(0,1.4fr) minmax(0,1fr) 4.5em 4.5em 4em 4.5em 3em;column-gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.ct.nv{grid-template-columns:2.2em 3em minmax(0,1.4fr) minmax(0,1fr) 4.5em 4em 4.5em 3em}.ct [hidden]{display:none}
 .ct>:nth-child(n+5){text-align:right}
 .ct.hd2{color:var(--soft);font-size:13px}
 .ct.me .nm{font-weight:500}
