@@ -4,7 +4,8 @@
 Prospect score, 0 to 100:
   Senior football 60: 35 for how much he plays, weighted by the level of each competition; 25 for how well, from match ratings.
   Age 15: the younger he is while doing it, the more it counts. Born 2009 or later 15, 2008 10, 2007 5. Scaled by how much he plays.
-  National team 25: 15 for senior national team minutes, 10 for youth national team minutes.
+  National team 25: 20 for senior national team minutes, weighted by competition as in the senior index; 5 for youth national team minutes.
+  Senior internationals also count as senior football in the first part: World Cup minutes at full level, others at 0.7.
 """
 import html, json, os, re, unicodedata
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -31,8 +32,13 @@ def slug(name):
     return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', name).encode('ascii', 'ignore').decode().lower()).strip('-')
 
 
-def score(p):
-    lm = sum(e[1] * level(e[0]) for e in p['lg'])                       # level-weighted minutes
+def score(p, senior_rows):
+    # Senior national team minutes: split by competition when the player is in the senior pool, else counted as friendlies.
+    f = senior_rows.get(str(p['id']))
+    wc, other = (f['WC'][0], f['NF'][0] + f['FF'][0] + f['NP'][0]) if f else (0, p['SN'][0])
+    caps = 3 * wc + 1.5 * f['NF'][0] + f['FF'][0] + .75 * f['NP'][0] if f else other        # same weights as the senior index
+    # Level-weighted minutes: club competitions, plus senior internationals (World Cup at 1.0, the rest at 0.7).
+    lm = sum(e[1] * level(e[0]) for e in p['lg']) + wc * 1.0 + other * .7
     vol = cl(lm / 1200)
     mins, _, r = p['C']
     perf = cl((r - 6.3) / 1.5) if r else .4
@@ -40,14 +46,15 @@ def score(p):
     q = perf * conf + .4 * (1 - conf)
     senior = 35 * vol + 25 * q * vol ** .5
     age = {2007: 5, 2008: 10}.get(p['born'], 15) * cl(vol * 2)
-    nat = 15 * cl(p['SN'][0] / 300) + 10 * cl(p['YN'][0] / 400)
+    nat = 20 * cl(caps / 900) + 5 * cl(p['YN'][0] / 400)
     main = max(p['lg'], key=lambda e: e[1])[0].split(' / ', 1)[1] if p['lg'] else ''
     return dict(p, score=round(senior + age + nat, 1), senior=round(senior, 1), age=round(age, 1), natpts=round(nat, 1), main=main, slug=slug(p['name']))
 
 
 def main():
     y = json.load(open(os.path.join(ROOT, 'pipeline', 'youth.json'), encoding='utf-8'))
-    P = sorted((score(p) for p in y['players'] if p['born'] >= 2007), key=lambda x: (-x['score'], x['name']))
+    rows = json.load(open(os.path.join(ROOT, 'pipeline', 'fotmob.json'), encoding='utf-8'))['rows']
+    P = sorted((score(p, rows) for p in y['players'] if p['born'] >= 2007), key=lambda x: (-x['score'], x['name']))
     import datetime
     t = datetime.date.fromisoformat(y['pulled']); date = '%d %s %d' % (t.day, t.strftime('%B'), t.year)
     cols = []

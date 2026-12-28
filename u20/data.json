@@ -2,6 +2,50 @@
 "updated": "2026-12-28",
 "players": [
 {
+"id": 1670377,
+"nat": "MEX",
+"name": "Gilberto Mora",
+"born": 2008,
+"pos": "AM",
+"team": "Tijuana",
+"C": [
+1229,
+19,
+7.27
+],
+"lg": [
+[
+"Tijuana / Liga MX",
+1059,
+17,
+7.39
+],
+[
+"Tijuana / Leagues Cup",
+170,
+2,
+6.5
+]
+],
+"YN": [
+0,
+0
+],
+"SN": [
+557,
+10,
+7.13
+],
+"squads": [],
+"senior_pool": true,
+"score": 78.4,
+"senior": 48.4,
+"age": 10,
+"natpts": 20,
+"main": "Liga MX",
+"slug": "gilberto-mora"
+},
+{
 "id": 1630736,
 "nat": "USA",
 "name": "Cavan Sullivan",
@@ -44,10 +88,10 @@
 ],
 "squads": [],
 "senior_pool": true,
-"score": 84.2,
+"score": 77.8,
 "senior": 57.2,
 "age": 15,
-"natpts": 12.1,
+"natpts": 5.6,
 "main": "MLS",
 "slug": "cavan-sullivan"
 },
@@ -94,10 +138,10 @@
 ],
 "squads": [],
 "senior_pool": true,
-"score": 74.5,
+"score": 70.7,
 "senior": 49.5,
 "age": 10,
-"natpts": 15,
+"natpts": 11.2,
 "main": "MLS",
 "slug": "julian-hall"
 },
@@ -138,10 +182,10 @@
 ],
 "squads": [],
 "senior_pool": true,
-"score": 73.7,
+"score": 70.1,
 "senior": 52.0,
 "age": 15,
-"natpts": 6.7,
+"natpts": 3.1,
 "main": "MLS",
 "slug": "adri-mehmeti"
 },
@@ -188,10 +232,10 @@
 ],
 "squads": [],
 "senior_pool": true,
-"score": 71.4,
-"senior": 56.1,
+"score": 66.2,
+"senior": 56.2,
 "age": 5,
-"natpts": 10.2,
+"natpts": 5.1,
 "main": "MLS",
 "slug": "neil-pierre"
 },
@@ -234,10 +278,10 @@
 "U20"
 ],
 "senior_pool": true,
-"score": 71.0,
-"senior": 50.1,
+"score": 65.5,
+"senior": 52.3,
 "age": 5,
-"natpts": 15.9,
+"natpts": 8.2,
 "main": "Liga MX",
 "slug": "santiago-sandoval"
 },
@@ -290,10 +334,10 @@
 ],
 "squads": [],
 "senior_pool": true,
-"score": 64.4,
-"senior": 48.7,
+"score": 63.6,
+"senior": 53.8,
 "age": 5,
-"natpts": 10.6,
+"natpts": 4.8,
 "main": "MLS",
 "slug": "justin-ellis"
 },
@@ -334,56 +378,12 @@
 ],
 "squads": [],
 "senior_pool": true,
-"score": 60.7,
+"score": 58.7,
 "senior": 52.2,
 "age": 5,
-"natpts": 3.5,
+"natpts": 1.6,
 "main": "MLS",
 "slug": "peyton-miller"
-},
-{
-"id": 1670377,
-"nat": "MEX",
-"name": "Gilberto Mora",
-"born": 2008,
-"pos": "AM",
-"team": "Tijuana",
-"C": [
-1229,
-19,
-7.27
-],
-"lg": [
-[
-"Tijuana / Liga MX",
-1059,
-17,
-7.39
-],
-[
-"Tijuana / Leagues Cup",
-170,
-2,
-6.5
-]
-],
-"YN": [
-0,
-0
-],
-"SN": [
-557,
-10,
-7.13
-],
-"squads": [],
-"senior_pool": true,
-"score": 56.9,
-"senior": 31.9,
-"age": 10,
-"natpts": 15,
-"main": "Liga MX",
-"slug": "gilberto-mora"
 },
 {
 "id": 1732500,
@@ -424,10 +424,10 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 53.7,
+"score": 49.5,
 "senior": 35.3,
 "age": 10,
-"natpts": 8.3,
+"natpts": 4.2,
 "main": "MLS",
 "slug": "cooper-sanchez"
 },
@@ -476,10 +476,10 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 52.4,
+"score": 47.9,
 "senior": 33.4,
 "age": 10,
-"natpts": 9.0,
+"natpts": 4.5,
 "main": "MLS Next Pro",
 "slug": "christopher-cupps"
 },
@@ -585,9 +585,9 @@
 "squads": [],
 "senior_pool": true,
 "score": 47.1,
-"senior": 40.7,
+"senior": 41.4,
 "age": 5,
-"natpts": 1.4,
+"natpts": 0.6,
 "main": "MLS",
 "slug": "zavier-gozo"
 },
@@ -696,150 +696,6 @@
 "slug": "snyder-brunell"
 },
 {
-"id": 1603101,
-"nat": "MEX",
-"name": "Hugo Camberos",
-"born": 2007,
-"pos": "LWB",
-"team": "Chivas",
-"C": [
-811,
-22,
-7.01
-],
-"lg": [
-[
-"Chivas / Liga MX",
-747,
-21,
-6.97
-],
-[
-"Chivas / Leagues Cup",
-64,
-1,
-7.5
-]
-],
-"YN": [
-437,
-6
-],
-"SN": [
-29,
-2,
-6.19
-],
-"squads": [
-"U20"
-],
-"senior_pool": true,
-"score": 35.7,
-"senior": 20.4,
-"age": 3.9,
-"natpts": 11.4,
-"main": "Liga MX",
-"slug": "hugo-camberos"
-},
-{
-"id": 1780433,
-"nat": "CAN",
-"name": "Sergei Kozlovskiy",
-"born": 2008,
-"pos": "CB",
-"team": "Atlético Ottawa",
-"C": [
-1745,
-24,
-6.6
-],
-"lg": [
-[
-"Atlético Ottawa / Premier League",
-1409,
-19,
-6.59
-],
-[
-"Atlético Ottawa / Canadian Championship",
-214,
-3,
-7.06
-],
-[
-"Atlético Ottawa / CONCACAF Champions Cup",
-122,
-2,
-5.95
-]
-],
-"YN": [
-435,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 35.3,
-"senior": 17.3,
-"age": 8.1,
-"natpts": 10,
-"main": "Premier League",
-"slug": "sergei-kozlovskiy"
-},
-{
-"id": 1682230,
-"nat": "CAN",
-"name": "Liam MacKenzie",
-"born": 2007,
-"pos": "AM",
-"team": "HFX Wanderers FC",
-"C": [
-1022,
-16,
-7.22
-],
-"lg": [
-[
-"Vancouver Whitecaps 2 / MLS Next Pro",
-810,
-9,
-7.44
-],
-[
-"HFX Wanderers FC / Premier League",
-212,
-7,
-6.37
-]
-],
-"YN": [
-425,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 32.4,
-"senior": 19.2,
-"age": 3.3,
-"natpts": 10,
-"main": "MLS Next Pro",
-"slug": "liam-mackenzie"
-},
-{
 "id": 1513255,
 "nat": "USA",
 "name": "Jonathan Shore",
@@ -898,28 +754,86 @@
 "slug": "jonathan-shore"
 },
 {
-"id": 1801113,
+"id": 1603101,
 "nat": "MEX",
-"name": "Samir Inda",
+"name": "Hugo Camberos",
 "born": 2007,
-"pos": "DM",
-"team": "Tapatío",
+"pos": "LWB",
+"team": "Chivas",
 "C": [
-1320,
-17,
-7.13
+811,
+22,
+7.01
 ],
 "lg": [
 [
-"Tapatío / Liga de Expansión MX",
-1320,
-17,
-7.13
+"Chivas / Liga MX",
+747,
+21,
+6.97
+],
+[
+"Chivas / Leagues Cup",
+64,
+1,
+7.5
 ]
 ],
 "YN": [
-513,
+437,
 6
+],
+"SN": [
+29,
+2,
+6.19
+],
+"squads": [
+"U20"
+],
+"senior_pool": true,
+"score": 30.8,
+"senior": 21.2,
+"age": 4.0,
+"natpts": 5.6,
+"main": "Liga MX",
+"slug": "hugo-camberos"
+},
+{
+"id": 1780433,
+"nat": "CAN",
+"name": "Sergei Kozlovskiy",
+"born": 2008,
+"pos": "CB",
+"team": "Atlético Ottawa",
+"C": [
+1745,
+24,
+6.6
+],
+"lg": [
+[
+"Atlético Ottawa / Premier League",
+1409,
+19,
+6.59
+],
+[
+"Atlético Ottawa / Canadian Championship",
+214,
+3,
+7.06
+],
+[
+"Atlético Ottawa / CONCACAF Champions Cup",
+122,
+2,
+5.95
+]
+],
+"YN": [
+435,
+5
 ],
 "SN": [
 0,
@@ -930,58 +844,12 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 31.3,
-"senior": 18.2,
-"age": 3.1,
-"natpts": 10,
-"main": "Liga de Expansión MX",
-"slug": "samir-inda"
-},
-{
-"id": 1781979,
-"nat": "MEX",
-"name": "Matthew Arana",
-"born": 2010,
-"pos": "DM",
-"team": "Houston Dynamo 2",
-"C": [
-1352,
-24,
-7.2
-],
-"lg": [
-[
-"Houston Dynamo 2 / MLS Next Pro",
-1258,
-16,
-7.25
-],
-[
-"Houston Dynamo FC / MLS",
-94,
-8,
-6.32
-]
-],
-"YN": [
-212,
-4
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U17"
-],
-"senior_pool": false,
-"score": 30.5,
-"senior": 17.1,
+"score": 30.3,
+"senior": 17.3,
 "age": 8.1,
-"natpts": 5.3,
-"main": "MLS Next Pro",
-"slug": "matthew-arana"
+"natpts": 5,
+"main": "Premier League",
+"slug": "sergei-kozlovskiy"
 },
 {
 "id": 1781385,
@@ -1022,64 +890,6 @@
 "natpts": 0,
 "main": "MLS Next Pro",
 "slug": "enrique-martinez"
-},
-{
-"id": 1624002,
-"nat": "USA",
-"name": "Colin Guske",
-"born": 2007,
-"pos": "DM",
-"team": "Real Salt Lake",
-"C": [
-1103,
-21,
-6.58
-],
-"lg": [
-[
-"Real Salt Lake / MLS",
-365,
-9,
-6.44
-],
-[
-"Orlando City / MLS",
-284,
-6,
-5.69
-],
-[
-"Orlando City B / MLS Next Pro",
-229,
-3,
-8.03
-],
-[
-"Orlando City / Open Cup",
-135,
-2,
-6.4
-]
-],
-"YN": [
-406,
-6
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 30.0,
-"senior": 16.4,
-"age": 3.6,
-"natpts": 10,
-"main": "MLS",
-"slug": "colin-guske"
 },
 {
 "id": 1767542,
@@ -1138,46 +948,34 @@
 "slug": "malik-jakupovic"
 },
 {
-"id": 1478368,
-"nat": "USA",
-"name": "Rubén Ramos",
-"born": 2007,
-"pos": "AM",
-"team": "Sporting Kansas City",
+"id": 1781979,
+"nat": "MEX",
+"name": "Matthew Arana",
+"born": 2010,
+"pos": "DM",
+"team": "Houston Dynamo 2",
 "C": [
-686,
-19,
-7
+1352,
+24,
+7.2
 ],
 "lg": [
 [
-"Sporting Kansas City / MLS",
-317,
-9,
-6.65
+"Houston Dynamo 2 / MLS Next Pro",
+1258,
+16,
+7.25
 ],
 [
-"LA Galaxy / MLS",
-169,
-6,
-6.57
-],
-[
-"Ventura County FC / MLS Next Pro",
-159,
-2,
-8.31
-],
-[
-"LA Galaxy / CONCACAF Champions Cup",
-41,
-2,
-6.01
+"Houston Dynamo FC / MLS",
+94,
+8,
+6.32
 ]
 ],
 "YN": [
-498,
-6
+212,
+4
 ],
 "SN": [
 0,
@@ -1185,38 +983,44 @@
 0
 ],
 "squads": [
-"U20"
+"U17"
 ],
 "senior_pool": false,
-"score": 27.1,
-"senior": 14.5,
-"age": 2.6,
-"natpts": 10,
-"main": "MLS",
-"slug": "ruben-ramos"
+"score": 27.8,
+"senior": 17.1,
+"age": 8.1,
+"natpts": 2.7,
+"main": "MLS Next Pro",
+"slug": "matthew-arana"
 },
 {
-"id": 1884084,
+"id": 1682230,
 "nat": "CAN",
-"name": "Félix Samson",
+"name": "Liam MacKenzie",
 "born": 2007,
-"pos": "CB",
-"team": "FC Cincinnati 2",
+"pos": "AM",
+"team": "HFX Wanderers FC",
 "C": [
-1748,
-20,
-6.61
+1022,
+16,
+7.22
 ],
 "lg": [
 [
-"FC Cincinnati 2 / MLS Next Pro",
-1748,
-20,
-6.61
+"Vancouver Whitecaps 2 / MLS Next Pro",
+810,
+9,
+7.44
+],
+[
+"HFX Wanderers FC / Premier League",
+212,
+7,
+6.37
 ]
 ],
 "YN": [
-388,
+425,
 5
 ],
 "SN": [
@@ -1228,12 +1032,12 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 27.0,
-"senior": 14.1,
-"age": 3.2,
-"natpts": 9.7,
+"score": 27.4,
+"senior": 19.2,
+"age": 3.3,
+"natpts": 5,
 "main": "MLS Next Pro",
-"slug": "felix-samson"
+"slug": "liam-mackenzie"
 },
 {
 "id": 1666617,
@@ -1276,114 +1080,28 @@
 "slug": "darius-randell"
 },
 {
-"id": 1780483,
-"nat": "CAN",
-"name": "Dylan Judelson",
-"born": 2008,
-"pos": "CM",
-"team": "Orlando City",
-"C": [
-1120,
-14,
-7.16
-],
-"lg": [
-[
-"Orlando City B / MLS Next Pro",
-1120,
-14,
-7.16
-]
-],
-"YN": [
-381,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 26.8,
-"senior": 13.2,
-"age": 4.1,
-"natpts": 9.5,
-"main": "MLS Next Pro",
-"slug": "dylan-judelson"
-},
-{
-"id": 1740150,
-"nat": "CAN",
-"name": "Marius Aiyenero",
-"born": 2008,
-"pos": "ST",
-"team": "Los Angeles FC II",
-"C": [
-1156,
-24,
-6.9
-],
-"lg": [
-[
-"Los Angeles FC II / MLS Next Pro",
-1152,
-23,
-6.9
-],
-[
-"Los Angeles FC / MLS",
-4,
-1,
-0
-]
-],
-"YN": [
-398,
-5
-],
-"SN": [
-9,
-1,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": true,
-"score": 26.7,
-"senior": 12.1,
-"age": 4.3,
-"natpts": 10.4,
-"main": "MLS Next Pro",
-"slug": "marius-aiyenero"
-},
-{
-"id": 1577179,
+"id": 1801113,
 "nat": "MEX",
-"name": "Sebastián Liceaga",
+"name": "Samir Inda",
 "born": 2007,
-"pos": "GK",
+"pos": "DM",
 "team": "Tapatío",
 "C": [
-1710,
-19,
-6.49
+1320,
+17,
+7.13
 ],
 "lg": [
 [
 "Tapatío / Liga de Expansión MX",
-1710,
-19,
-6.49
+1320,
+17,
+7.13
 ]
 ],
 "YN": [
-270,
-3
+513,
+6
 ],
 "SN": [
 0,
@@ -1394,12 +1112,12 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 26.7,
-"senior": 16.0,
-"age": 4.0,
-"natpts": 6.8,
+"score": 26.3,
+"senior": 18.2,
+"age": 3.1,
+"natpts": 5,
 "main": "Liga de Expansión MX",
-"slug": "sebastian-liceaga"
+"slug": "samir-inda"
 },
 {
 "id": 1685596,
@@ -1450,58 +1168,12 @@
 ],
 "squads": [],
 "senior_pool": true,
-"score": 26.2,
-"senior": 18.8,
-"age": 4.2,
-"natpts": 3.2,
+"score": 25.9,
+"senior": 20.3,
+"age": 4.5,
+"natpts": 1.1,
 "main": "MLS",
 "slug": "rayan-elloumi"
-},
-{
-"id": 1887568,
-"nat": "MEX",
-"name": "Carlos Hernández",
-"born": 2007,
-"pos": "CB",
-"team": "Tapatío",
-"C": [
-1196,
-16,
-7.08
-],
-"lg": [
-[
-"Tapatío / Liga de Expansión MX",
-1151,
-15,
-7.12
-],
-[
-"Chivas / Liga MX",
-45,
-1,
-6.6
-]
-],
-"YN": [
-245,
-4
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 25.9,
-"senior": 16.8,
-"age": 2.9,
-"natpts": 6.1,
-"main": "Liga de Expansión MX",
-"slug": "carlos-hernandez"
 },
 {
 "id": 1746764,
@@ -1546,90 +1218,6 @@
 "natpts": 0,
 "main": "Eliteserien",
 "slug": "gabriel-wesseh"
-},
-{
-"id": 1780459,
-"nat": "CAN",
-"name": "Timothy Fortier",
-"born": 2008,
-"pos": "CM",
-"team": "Toronto FC Academy Under 15",
-"C": [
-1016,
-12,
-7.48
-],
-"lg": [
-[
-"Toronto FC II / MLS Next Pro",
-1016,
-12,
-7.48
-]
-],
-"YN": [
-323,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 25.5,
-"senior": 13.7,
-"age": 3.7,
-"natpts": 8.1,
-"main": "MLS Next Pro",
-"slug": "timothy-fortier"
-},
-{
-"id": 1439804,
-"nat": "USA",
-"name": "Nimfasha Berchimas",
-"born": 2008,
-"pos": "LW",
-"team": "Crown Legacy FC",
-"C": [
-1402,
-18,
-7.29
-],
-"lg": [
-[
-"Crown Legacy FC / MLS Next Pro",
-1361,
-16,
-7.31
-],
-[
-"Charlotte FC / Open Cup",
-41,
-2,
-6.81
-]
-],
-"YN": [
-109,
-2
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [],
-"senior_pool": true,
-"score": 25.3,
-"senior": 17.4,
-"age": 5.2,
-"natpts": 2.7,
-"main": "MLS Next Pro",
-"slug": "nimfasha-berchimas"
 },
 {
 "id": 1626272,
@@ -1684,224 +1272,6 @@
 "slug": "ramiz-hamouda"
 },
 {
-"id": 1845739,
-"nat": "CAN",
-"name": "Max Vogele",
-"born": 2007,
-"pos": "RB",
-"team": "IFK Stocksund",
-"C": [
-1838,
-22,
-0
-],
-"lg": [
-[
-"IFK Stocksund / Ettan",
-1838,
-22,
-0
-]
-],
-"YN": [
-290,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 24.9,
-"senior": 14.9,
-"age": 2.8,
-"natpts": 7.2,
-"main": "Ettan",
-"slug": "max-vogele"
-},
-{
-"id": 1580701,
-"nat": "CAN",
-"name": "Richard Chukwu",
-"born": 2008,
-"pos": "LB",
-"team": "Toronto FC II",
-"C": [
-777,
-13,
-6.46
-],
-"lg": [
-[
-"Toronto FC II / MLS Next Pro",
-591,
-9,
-6.57
-],
-[
-"Toronto FC / MLS",
-186,
-4,
-6.1
-]
-],
-"YN": [
-276,
-5
-],
-"SN": [
-84,
-3,
-6.91
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 24.2,
-"senior": 9.3,
-"age": 3.8,
-"natpts": 11.1,
-"main": "MLS Next Pro",
-"slug": "richard-chukwu"
-},
-{
-"id": 2035343,
-"nat": "MEX",
-"name": "Jonathan de la Fuente",
-"born": 2009,
-"pos": "RB",
-"team": "Colorado Rapids 2",
-"C": [
-1071,
-14,
-6.97
-],
-"lg": [
-[
-"Colorado Rapids 2 / MLS Next Pro",
-1071,
-14,
-6.97
-]
-],
-"YN": [
-250,
-4
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U17"
-],
-"senior_pool": false,
-"score": 23.8,
-"senior": 11.7,
-"age": 5.9,
-"natpts": 6.2,
-"main": "MLS Next Pro",
-"slug": "jonathan-de-la-fuente"
-},
-{
-"id": 1772460,
-"nat": "USA",
-"name": "Joshua Torquato",
-"born": 2007,
-"pos": "LB",
-"team": "North Texas SC",
-"C": [
-1118,
-13,
-6.76
-],
-"lg": [
-[
-"North Texas SC / MLS Next Pro",
-1028,
-12,
-6.88
-],
-[
-"FC Dallas / MLS",
-90,
-1,
-5.4
-]
-],
-"YN": [
-373,
-6
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 23.5,
-"senior": 11.9,
-"age": 2.3,
-"natpts": 9.3,
-"main": "MLS Next Pro",
-"slug": "joshua-torquato"
-},
-{
-"id": 1732519,
-"nat": "USA",
-"name": "Kayne Rizvanovich",
-"born": 2007,
-"pos": "GK",
-"team": "Minnesota United 2",
-"C": [
-900,
-10,
-7.09
-],
-"lg": [
-[
-"Minnesota United 2 / MLS Next Pro",
-630,
-7,
-7.41
-],
-[
-"Brooklyn / USL Championship",
-270,
-3,
-6.33
-]
-],
-"YN": [
-450,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 23.1,
-"senior": 11.3,
-"age": 1.8,
-"natpts": 10,
-"main": "MLS Next Pro",
-"slug": "kayne-rizvanovich"
-},
-{
 "id": 1692797,
 "nat": "USA",
 "name": "Mathis Albert",
@@ -1950,41 +1320,53 @@
 ],
 "squads": [],
 "senior_pool": true,
-"score": 23.1,
-"senior": 11.2,
-"age": 5.9,
-"natpts": 6.0,
+"score": 25.2,
+"senior": 14.4,
+"age": 8.0,
+"natpts": 2.8,
 "main": "Regionalliga",
 "slug": "mathis-albert"
 },
 {
-"id": 1781494,
+"id": 1624002,
 "nat": "USA",
-"name": "Jaidyn Contreras",
+"name": "Colin Guske",
 "born": 2007,
-"pos": "RW",
-"team": "CF Tigres de la Universidad Autónoma de Nuevo León U21",
+"pos": "DM",
+"team": "Real Salt Lake",
 "C": [
-880,
-15,
-7.11
+1103,
+21,
+6.58
 ],
 "lg": [
 [
-"North Texas SC / MLS Next Pro",
-876,
-14,
-7.11
+"Real Salt Lake / MLS",
+365,
+9,
+6.44
 ],
 [
-"Tigres / Liga MX",
-4,
-1,
-0
+"Orlando City / MLS",
+284,
+6,
+5.69
+],
+[
+"Orlando City B / MLS Next Pro",
+229,
+3,
+8.03
+],
+[
+"Orlando City / Open Cup",
+135,
+2,
+6.4
 ]
 ],
 "YN": [
-445,
+406,
 6
 ],
 "SN": [
@@ -1996,35 +1378,165 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 22.2,
-"senior": 10.5,
-"age": 1.6,
-"natpts": 10,
-"main": "MLS Next Pro",
-"slug": "jaidyn-contreras"
+"score": 25.0,
+"senior": 16.4,
+"age": 3.6,
+"natpts": 5,
+"main": "MLS",
+"slug": "colin-guske"
 },
 {
-"id": 1780479,
-"nat": "CAN",
-"name": "Clovis Archange",
+"id": 1439804,
+"nat": "USA",
+"name": "Nimfasha Berchimas",
 "born": 2008,
-"pos": "LB",
-"team": "Orlando City B",
+"pos": "LW",
+"team": "Crown Legacy FC",
 "C": [
-921,
-14,
-6.8
+1402,
+18,
+7.29
 ],
 "lg": [
 [
-"Orlando City B / MLS Next Pro",
-921,
-14,
-6.8
+"Crown Legacy FC / MLS Next Pro",
+1361,
+16,
+7.31
+],
+[
+"Charlotte FC / Open Cup",
+41,
+2,
+6.81
 ]
 ],
 "YN": [
-343,
+109,
+2
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [],
+"senior_pool": true,
+"score": 24.0,
+"senior": 17.4,
+"age": 5.2,
+"natpts": 1.4,
+"main": "MLS Next Pro",
+"slug": "nimfasha-berchimas"
+},
+{
+"id": 1577179,
+"nat": "MEX",
+"name": "Sebastián Liceaga",
+"born": 2007,
+"pos": "GK",
+"team": "Tapatío",
+"C": [
+1710,
+19,
+6.49
+],
+"lg": [
+[
+"Tapatío / Liga de Expansión MX",
+1710,
+19,
+6.49
+]
+],
+"YN": [
+270,
+3
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 23.3,
+"senior": 16.0,
+"age": 4.0,
+"natpts": 3.4,
+"main": "Liga de Expansión MX",
+"slug": "sebastian-liceaga"
+},
+{
+"id": 1887568,
+"nat": "MEX",
+"name": "Carlos Hernández",
+"born": 2007,
+"pos": "CB",
+"team": "Tapatío",
+"C": [
+1196,
+16,
+7.08
+],
+"lg": [
+[
+"Tapatío / Liga de Expansión MX",
+1151,
+15,
+7.12
+],
+[
+"Chivas / Liga MX",
+45,
+1,
+6.6
+]
+],
+"YN": [
+245,
+4
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 22.8,
+"senior": 16.8,
+"age": 2.9,
+"natpts": 3.1,
+"main": "Liga de Expansión MX",
+"slug": "carlos-hernandez"
+},
+{
+"id": 1884084,
+"nat": "CAN",
+"name": "Félix Samson",
+"born": 2007,
+"pos": "CB",
+"team": "FC Cincinnati 2",
+"C": [
+1748,
+20,
+6.61
+],
+"lg": [
+[
+"FC Cincinnati 2 / MLS Next Pro",
+1748,
+20,
+6.61
+]
+],
+"YN": [
+388,
 5
 ],
 "SN": [
@@ -2036,12 +1548,282 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 21.6,
-"senior": 9.6,
-"age": 3.4,
-"natpts": 8.6,
+"score": 22.2,
+"senior": 14.1,
+"age": 3.2,
+"natpts": 4.8,
 "main": "MLS Next Pro",
-"slug": "clovis-archange"
+"slug": "felix-samson"
+},
+{
+"id": 1780483,
+"nat": "CAN",
+"name": "Dylan Judelson",
+"born": 2008,
+"pos": "CM",
+"team": "Orlando City",
+"C": [
+1120,
+14,
+7.16
+],
+"lg": [
+[
+"Orlando City B / MLS Next Pro",
+1120,
+14,
+7.16
+]
+],
+"YN": [
+381,
+5
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 22.1,
+"senior": 13.2,
+"age": 4.1,
+"natpts": 4.8,
+"main": "MLS Next Pro",
+"slug": "dylan-judelson"
+},
+{
+"id": 1478368,
+"nat": "USA",
+"name": "Rubén Ramos",
+"born": 2007,
+"pos": "AM",
+"team": "Sporting Kansas City",
+"C": [
+686,
+19,
+7
+],
+"lg": [
+[
+"Sporting Kansas City / MLS",
+317,
+9,
+6.65
+],
+[
+"LA Galaxy / MLS",
+169,
+6,
+6.57
+],
+[
+"Ventura County FC / MLS Next Pro",
+159,
+2,
+8.31
+],
+[
+"LA Galaxy / CONCACAF Champions Cup",
+41,
+2,
+6.01
+]
+],
+"YN": [
+498,
+6
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 22.1,
+"senior": 14.5,
+"age": 2.6,
+"natpts": 5,
+"main": "MLS",
+"slug": "ruben-ramos"
+},
+{
+"id": 1740150,
+"nat": "CAN",
+"name": "Marius Aiyenero",
+"born": 2008,
+"pos": "ST",
+"team": "Los Angeles FC II",
+"C": [
+1156,
+24,
+6.9
+],
+"lg": [
+[
+"Los Angeles FC II / MLS Next Pro",
+1152,
+23,
+6.9
+],
+[
+"Los Angeles FC / MLS",
+4,
+1,
+0
+]
+],
+"YN": [
+398,
+5
+],
+"SN": [
+9,
+1,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": true,
+"score": 21.8,
+"senior": 12.3,
+"age": 4.4,
+"natpts": 5.1,
+"main": "MLS Next Pro",
+"slug": "marius-aiyenero"
+},
+{
+"id": 1580701,
+"nat": "CAN",
+"name": "Richard Chukwu",
+"born": 2008,
+"pos": "LB",
+"team": "Toronto FC II",
+"C": [
+777,
+13,
+6.46
+],
+"lg": [
+[
+"Toronto FC II / MLS Next Pro",
+591,
+9,
+6.57
+],
+[
+"Toronto FC / MLS",
+186,
+4,
+6.1
+]
+],
+"YN": [
+276,
+5
+],
+"SN": [
+84,
+3,
+6.91
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 21.4,
+"senior": 11.4,
+"age": 4.8,
+"natpts": 5.3,
+"main": "MLS Next Pro",
+"slug": "richard-chukwu"
+},
+{
+"id": 1780459,
+"nat": "CAN",
+"name": "Timothy Fortier",
+"born": 2008,
+"pos": "CM",
+"team": "Toronto FC Academy Under 15",
+"C": [
+1016,
+12,
+7.48
+],
+"lg": [
+[
+"Toronto FC II / MLS Next Pro",
+1016,
+12,
+7.48
+]
+],
+"YN": [
+323,
+5
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 21.4,
+"senior": 13.7,
+"age": 3.7,
+"natpts": 4.0,
+"main": "MLS Next Pro",
+"slug": "timothy-fortier"
+},
+{
+"id": 1845739,
+"nat": "CAN",
+"name": "Max Vogele",
+"born": 2007,
+"pos": "RB",
+"team": "IFK Stocksund",
+"C": [
+1838,
+22,
+0
+],
+"lg": [
+[
+"IFK Stocksund / Ettan",
+1838,
+22,
+0
+]
+],
+"YN": [
+290,
+5
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 21.3,
+"senior": 14.9,
+"age": 2.8,
+"natpts": 3.6,
+"main": "Ettan",
+"slug": "max-vogele"
 },
 {
 "id": 1781181,
@@ -2084,131 +1866,27 @@
 "slug": "jonathan-ransom"
 },
 {
-"id": 1621326,
+"id": 2035343,
 "nat": "MEX",
-"name": "Luis Gómez",
-"born": 2007,
-"pos": "LW",
-"team": "Santos Laguna",
+"name": "Jonathan de la Fuente",
+"born": 2009,
+"pos": "RB",
+"team": "Colorado Rapids 2",
 "C": [
-500,
-16,
-6.56
+1071,
+14,
+6.97
 ],
 "lg": [
 [
-"Santos Laguna / Liga MX",
-500,
-16,
-6.56
+"Colorado Rapids 2 / MLS Next Pro",
+1071,
+14,
+6.97
 ]
 ],
 "YN": [
-190,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 19.6,
-"senior": 12.4,
-"age": 2.4,
-"natpts": 4.8,
-"main": "Liga MX",
-"slug": "luis-gomez"
-},
-{
-"id": 1778340,
-"nat": "CAN",
-"name": "Antone Bossenberry",
-"born": 2008,
-"pos": "ST",
-"team": "Toronto FC II",
-"C": [
-944,
-13,
-7.3
-],
-"lg": [
-[
-"Toronto FC II / MLS Next Pro",
-821,
-10,
-7.36
-],
-[
-"Toronto FC / Canadian Championship",
-90,
-1,
-7.1
-],
-[
-"Toronto FC / MLS",
-33,
-2,
-6.27
-]
-],
-"YN": [
-109,
-3
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 19.2,
-"senior": 12.7,
-"age": 3.7,
-"natpts": 2.7,
-"main": "MLS Next Pro",
-"slug": "antone-bossenberry"
-},
-{
-"id": 1832995,
-"nat": "MEX",
-"name": "Cristóbal Alfaro",
-"born": 2007,
-"pos": "CB",
-"team": "Atlante",
-"C": [
-387,
-9,
-6.33
-],
-"lg": [
-[
-"Atlante / Liga MX",
-279,
-6,
-6.7
-],
-[
-"Pachuca / Liga MX",
-96,
-2,
-5.3
-],
-[
-"Atlante / Leagues Cup",
-12,
-1,
-5.9
-]
-],
-"YN": [
-294,
+250,
 4
 ],
 "SN": [
@@ -2217,55 +1895,15 @@
 0
 ],
 "squads": [
-"U20"
+"U17"
 ],
 "senior_pool": false,
-"score": 19.0,
-"senior": 9.8,
-"age": 1.9,
-"natpts": 7.3,
-"main": "Liga MX",
-"slug": "cristobal-alfaro"
-},
-{
-"id": 1926960,
-"nat": "MEX",
-"name": "Henrique Simeone",
-"born": 2007,
-"pos": "DM",
-"team": "Tigres",
-"C": [
-257,
-6,
-6.76
-],
-"lg": [
-[
-"Tigres / Liga MX",
-257,
-6,
-6.76
-]
-],
-"YN": [
-446,
-6
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": true,
-"score": 19.0,
-"senior": 7.7,
-"age": 1.2,
-"natpts": 10,
-"main": "Liga MX",
-"slug": "henrique-simeone"
+"score": 20.7,
+"senior": 11.7,
+"age": 5.9,
+"natpts": 3.1,
+"main": "MLS Next Pro",
+"slug": "jonathan-de-la-fuente"
 },
 {
 "id": 1793881,
@@ -2318,6 +1956,52 @@
 "natpts": 0,
 "main": "Regionalliga",
 "slug": "marvin-dills"
+},
+{
+"id": 1772460,
+"nat": "USA",
+"name": "Joshua Torquato",
+"born": 2007,
+"pos": "LB",
+"team": "North Texas SC",
+"C": [
+1118,
+13,
+6.76
+],
+"lg": [
+[
+"North Texas SC / MLS Next Pro",
+1028,
+12,
+6.88
+],
+[
+"FC Dallas / MLS",
+90,
+1,
+5.4
+]
+],
+"YN": [
+373,
+6
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 18.8,
+"senior": 11.9,
+"age": 2.3,
+"natpts": 4.7,
+"main": "MLS Next Pro",
+"slug": "joshua-torquato"
 },
 {
 "id": 1677143,
@@ -2376,34 +2060,34 @@
 "slug": "landon-emenalo"
 },
 {
-"id": 1766066,
-"nat": "CAN",
-"name": "Emrick Fotsing",
+"id": 1732519,
+"nat": "USA",
+"name": "Kayne Rizvanovich",
 "born": 2007,
-"pos": "AM",
-"team": "Vancouver FC",
+"pos": "GK",
+"team": "Minnesota United 2",
 "C": [
-967,
-17,
-6.85
+900,
+10,
+7.09
 ],
 "lg": [
 [
-"Vancouver FC / Premier League",
-769,
-14,
-6.87
+"Minnesota United 2 / MLS Next Pro",
+630,
+7,
+7.41
 ],
 [
-"Vancouver FC / Canadian Championship",
-198,
+"Brooklyn / USL Championship",
+270,
 3,
-6.79
+6.33
 ]
 ],
 "YN": [
-180,
-2
+450,
+5
 ],
 "SN": [
 0,
@@ -2414,12 +2098,104 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 18.3,
-"senior": 11.7,
-"age": 2.1,
-"natpts": 4.5,
-"main": "Premier League",
-"slug": "emrick-fotsing"
+"score": 18.1,
+"senior": 11.3,
+"age": 1.8,
+"natpts": 5,
+"main": "MLS Next Pro",
+"slug": "kayne-rizvanovich"
+},
+{
+"id": 1778340,
+"nat": "CAN",
+"name": "Antone Bossenberry",
+"born": 2008,
+"pos": "ST",
+"team": "Toronto FC II",
+"C": [
+944,
+13,
+7.3
+],
+"lg": [
+[
+"Toronto FC II / MLS Next Pro",
+821,
+10,
+7.36
+],
+[
+"Toronto FC / Canadian Championship",
+90,
+1,
+7.1
+],
+[
+"Toronto FC / MLS",
+33,
+2,
+6.27
+]
+],
+"YN": [
+109,
+3
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 17.8,
+"senior": 12.7,
+"age": 3.7,
+"natpts": 1.4,
+"main": "MLS Next Pro",
+"slug": "antone-bossenberry"
+},
+{
+"id": 1780479,
+"nat": "CAN",
+"name": "Clovis Archange",
+"born": 2008,
+"pos": "LB",
+"team": "Orlando City B",
+"C": [
+921,
+14,
+6.8
+],
+"lg": [
+[
+"Orlando City B / MLS Next Pro",
+921,
+14,
+6.8
+]
+],
+"YN": [
+343,
+5
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 17.3,
+"senior": 9.6,
+"age": 3.4,
+"natpts": 4.3,
+"main": "MLS Next Pro",
+"slug": "clovis-archange"
 },
 {
 "id": 1626969,
@@ -2474,6 +2250,230 @@
 "slug": "daniel-pinter"
 },
 {
+"id": 1781494,
+"nat": "USA",
+"name": "Jaidyn Contreras",
+"born": 2007,
+"pos": "RW",
+"team": "CF Tigres de la Universidad Autónoma de Nuevo León U21",
+"C": [
+880,
+15,
+7.11
+],
+"lg": [
+[
+"North Texas SC / MLS Next Pro",
+876,
+14,
+7.11
+],
+[
+"Tigres / Liga MX",
+4,
+1,
+0
+]
+],
+"YN": [
+445,
+6
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 17.2,
+"senior": 10.5,
+"age": 1.6,
+"natpts": 5,
+"main": "MLS Next Pro",
+"slug": "jaidyn-contreras"
+},
+{
+"id": 1621326,
+"nat": "MEX",
+"name": "Luis Gómez",
+"born": 2007,
+"pos": "LW",
+"team": "Santos Laguna",
+"C": [
+500,
+16,
+6.56
+],
+"lg": [
+[
+"Santos Laguna / Liga MX",
+500,
+16,
+6.56
+]
+],
+"YN": [
+190,
+5
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 17.2,
+"senior": 12.4,
+"age": 2.4,
+"natpts": 2.4,
+"main": "Liga MX",
+"slug": "luis-gomez"
+},
+{
+"id": 1766066,
+"nat": "CAN",
+"name": "Emrick Fotsing",
+"born": 2007,
+"pos": "AM",
+"team": "Vancouver FC",
+"C": [
+967,
+17,
+6.85
+],
+"lg": [
+[
+"Vancouver FC / Premier League",
+769,
+14,
+6.87
+],
+[
+"Vancouver FC / Canadian Championship",
+198,
+3,
+6.79
+]
+],
+"YN": [
+180,
+2
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 16.0,
+"senior": 11.7,
+"age": 2.1,
+"natpts": 2.2,
+"main": "Premier League",
+"slug": "emrick-fotsing"
+},
+{
+"id": 1832995,
+"nat": "MEX",
+"name": "Cristóbal Alfaro",
+"born": 2007,
+"pos": "CB",
+"team": "Atlante",
+"C": [
+387,
+9,
+6.33
+],
+"lg": [
+[
+"Atlante / Liga MX",
+279,
+6,
+6.7
+],
+[
+"Pachuca / Liga MX",
+96,
+2,
+5.3
+],
+[
+"Atlante / Leagues Cup",
+12,
+1,
+5.9
+]
+],
+"YN": [
+294,
+4
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 15.3,
+"senior": 9.8,
+"age": 1.9,
+"natpts": 3.7,
+"main": "Liga MX",
+"slug": "cristobal-alfaro"
+},
+{
+"id": 1926960,
+"nat": "MEX",
+"name": "Henrique Simeone",
+"born": 2007,
+"pos": "DM",
+"team": "Tigres",
+"C": [
+257,
+6,
+6.76
+],
+"lg": [
+[
+"Tigres / Liga MX",
+257,
+6,
+6.76
+]
+],
+"YN": [
+446,
+6
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": true,
+"score": 14.0,
+"senior": 7.7,
+"age": 1.2,
+"natpts": 5,
+"main": "Liga MX",
+"slug": "henrique-simeone"
+},
+{
 "id": 2369309,
 "nat": "USA",
 "name": "Din Klapija",
@@ -2506,10 +2506,10 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 16.1,
+"score": 11.3,
 "senior": 5.8,
 "age": 0.8,
-"natpts": 9.5,
+"natpts": 4.7,
 "main": "UEFA Youth League",
 "slug": "din-klapija"
 },
@@ -2546,12 +2546,58 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 14.5,
+"score": 11.1,
 "senior": 5.9,
 "age": 1.8,
-"natpts": 6.8,
+"natpts": 3.4,
 "main": "Liga MX",
 "slug": "luis-gamboa"
+},
+{
+"id": 1660444,
+"nat": "CAN",
+"name": "Shola Jimoh",
+"born": 2008,
+"pos": "RW",
+"team": "Inter Toronto FC",
+"C": [
+601,
+11,
+6.59
+],
+"lg": [
+[
+"Inter Toronto FC / Premier League",
+540,
+10,
+6.57
+],
+[
+"Inter Toronto FC / Canadian Championship",
+61,
+1,
+6.8
+]
+],
+"YN": [
+21,
+1
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": true,
+"score": 10.1,
+"senior": 7.3,
+"age": 2.6,
+"natpts": 0.3,
+"main": "Premier League",
+"slug": "shola-jimoh"
 },
 {
 "id": 1958654,
@@ -2586,12 +2632,52 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 13.6,
+"score": 9.3,
 "senior": 4.3,
 "age": 0.6,
-"natpts": 8.7,
+"natpts": 4.3,
 "main": "Liga MX",
 "slug": "luis-carmona"
+},
+{
+"id": 2355969,
+"nat": "MEX",
+"name": "Gerson Gutierrez",
+"born": 2009,
+"pos": "LWB",
+"team": "CD Guadalajara Under 21",
+"C": [
+220,
+4,
+6.8
+],
+"lg": [
+[
+"Tapatío / Liga de Expansión MX",
+220,
+4,
+6.8
+]
+],
+"YN": [
+288,
+4
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U17"
+],
+"senior_pool": false,
+"score": 9.1,
+"senior": 4.0,
+"age": 1.5,
+"natpts": 3.6,
+"main": "Liga de Expansión MX",
+"slug": "gerson-gutierrez"
 },
 {
 "id": 1729726,
@@ -2638,415 +2724,12 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 13.6,
+"score": 9.1,
 "senior": 3.6,
 "age": 0.9,
-"natpts": 9.1,
+"natpts": 4.5,
 "main": "Premier League",
 "slug": "owen-graham-roache"
-},
-{
-"id": 2355969,
-"nat": "MEX",
-"name": "Gerson Gutierrez",
-"born": 2009,
-"pos": "LWB",
-"team": "CD Guadalajara Under 21",
-"C": [
-220,
-4,
-6.8
-],
-"lg": [
-[
-"Tapatío / Liga de Expansión MX",
-220,
-4,
-6.8
-]
-],
-"YN": [
-288,
-4
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U17"
-],
-"senior_pool": false,
-"score": 12.7,
-"senior": 4.0,
-"age": 1.5,
-"natpts": 7.2,
-"main": "Liga de Expansión MX",
-"slug": "gerson-gutierrez"
-},
-{
-"id": 1910396,
-"nat": "MEX",
-"name": "Juan Echilvestre",
-"born": 2007,
-"pos": "RB",
-"team": "Santos Laguna Under 21",
-"C": [
-49,
-3,
-5.99
-],
-"lg": [
-[
-"Santos Laguna / Liga MX",
-49,
-3,
-5.99
-]
-],
-"YN": [
-451,
-6
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": true,
-"score": 12.6,
-"senior": 2.3,
-"age": 0.2,
-"natpts": 10,
-"main": "Liga MX",
-"slug": "juan-echilvestre"
-},
-{
-"id": 1729961,
-"nat": "MEX",
-"name": "Juan Sigala",
-"born": 2007,
-"pos": "AM",
-"team": "FC Juárez",
-"C": [
-96,
-4,
-6.01
-],
-"lg": [
-[
-"FC Juárez / Liga MX",
-51,
-3,
-6.13
-],
-[
-"Pachuca / Liga MX",
-45,
-1,
-5.9
-]
-],
-"YN": [
-301,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 11.6,
-"senior": 3.6,
-"age": 0.5,
-"natpts": 7.5,
-"main": "Liga MX",
-"slug": "juan-sigala"
-},
-{
-"id": 1553208,
-"nat": "MEX",
-"name": "Da'vian Kimbrough",
-"born": 2010,
-"pos": "ST",
-"team": "North Texas SC",
-"C": [
-240,
-8,
-6.43
-],
-"lg": [
-[
-"North Texas SC / MLS Next Pro",
-179,
-7,
-6.36
-],
-[
-"Sacramento Republic FC / Open Cup",
-61,
-1,
-6.6
-]
-],
-"YN": [
-237,
-3
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U17"
-],
-"senior_pool": false,
-"score": 11.2,
-"senior": 3.7,
-"age": 1.5,
-"natpts": 5.9,
-"main": "MLS Next Pro",
-"slug": "da-vian-kimbrough"
-},
-{
-"id": 1660444,
-"nat": "CAN",
-"name": "Shola Jimoh",
-"born": 2008,
-"pos": "RW",
-"team": "Inter Toronto FC",
-"C": [
-601,
-11,
-6.59
-],
-"lg": [
-[
-"Inter Toronto FC / Premier League",
-540,
-10,
-6.57
-],
-[
-"Inter Toronto FC / Canadian Championship",
-61,
-1,
-6.8
-]
-],
-"YN": [
-21,
-1
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": true,
-"score": 10.4,
-"senior": 7.3,
-"age": 2.6,
-"natpts": 0.5,
-"main": "Premier League",
-"slug": "shola-jimoh"
-},
-{
-"id": 2013263,
-"nat": "CAN",
-"name": "Valter Sedin",
-"born": 2007,
-"pos": "CM",
-"team": "Vancouver Whitecaps 2",
-"C": [
-405,
-5,
-6.92
-],
-"lg": [
-[
-"Vancouver Whitecaps 2 / MLS Next Pro",
-405,
-5,
-6.92
-]
-],
-"YN": [
-174,
-3
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 10.4,
-"senior": 5.3,
-"age": 0.7,
-"natpts": 4.3,
-"main": "MLS Next Pro",
-"slug": "valter-sedin"
-},
-{
-"id": 2090276,
-"nat": "MEX",
-"name": "Mono Martínez",
-"born": 2010,
-"pos": "AM",
-"team": "Querétaro FC",
-"C": [
-160,
-9,
-5.99
-],
-"lg": [
-[
-"Querétaro FC / Leagues Cup",
-108,
-3,
-6.08
-],
-[
-"Querétaro FC / Liga MX",
-52,
-6,
-5.79
-]
-],
-"YN": [
-114,
-4
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U17"
-],
-"senior_pool": false,
-"score": 9.8,
-"senior": 4.8,
-"age": 2.1,
-"natpts": 2.8,
-"main": "Leagues Cup",
-"slug": "mono-martinez"
-},
-{
-"id": 1780467,
-"nat": "CAN",
-"name": "Nathaniel Abraham",
-"born": 2007,
-"pos": "GK",
-"team": "Canada",
-"C": [
-0,
-0,
-0
-],
-"lg": [],
-"YN": [
-390,
-4
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 9.8,
-"senior": 0.0,
-"age": 0,
-"natpts": 9.8,
-"main": "",
-"slug": "nathaniel-abraham"
-},
-{
-"id": 1891028,
-"nat": "MEX",
-"name": "Edwin Soto",
-"born": 2007,
-"pos": "LB",
-"team": "CF Pachuca U21",
-"C": [
-0,
-0,
-0
-],
-"lg": [],
-"YN": [
-365,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 9.1,
-"senior": 0.0,
-"age": 0,
-"natpts": 9.1,
-"main": "",
-"slug": "edwin-soto"
-},
-{
-"id": 1938872,
-"nat": "CAN",
-"name": "Lucas Lima",
-"born": 2007,
-"pos": "LM",
-"team": "GD Chaves II",
-"C": [
-0,
-0,
-0
-],
-"lg": [],
-"YN": [
-359,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 9.0,
-"senior": 0.0,
-"age": 0,
-"natpts": 9.0,
-"main": "",
-"slug": "lucas-lima"
 },
 {
 "id": 1667774,
@@ -3101,140 +2784,33 @@
 "slug": "pedro-guimaraes"
 },
 {
-"id": 1820603,
-"nat": "USA",
-"name": "Xantiago Oyharçabal",
-"born": 2007,
+"id": 2090276,
+"nat": "MEX",
+"name": "Mono Martínez",
+"born": 2010,
 "pos": "AM",
-"team": "CD Basconia",
+"team": "Querétaro FC",
 "C": [
-85,
-1,
-0
+160,
+9,
+5.99
 ],
 "lg": [
 [
-"Athletic Bilbao U19 / UEFA Youth League",
-85,
-1,
-0
-]
+"Querétaro FC / Leagues Cup",
+108,
+3,
+6.08
 ],
-"YN": [
-263,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 8.4,
-"senior": 1.7,
-"age": 0.1,
-"natpts": 6.6,
-"main": "UEFA Youth League",
-"slug": "xantiago-oyharcabal"
-},
-{
-"id": 1622510,
-"nat": "MEX",
-"name": "Francisco Valenzuela",
-"born": 2007,
-"pos": "ST",
-"team": "Monterrey II",
-"C": [
-4,
-1,
-0
-],
-"lg": [
 [
-"Dundee FC / Premiership",
-4,
-1,
-0
+"Querétaro FC / Liga MX",
+52,
+6,
+5.79
 ]
 ],
 "YN": [
-315,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 8.3,
-"senior": 0.4,
-"age": 0.0,
-"natpts": 7.9,
-"main": "Premiership",
-"slug": "francisco-valenzuela"
-},
-{
-"id": 1610143,
-"nat": "CAN",
-"name": "Zayne Bruno",
-"born": 2007,
-"pos": "RB",
-"team": "Forge FC",
-"C": [
-3,
-3,
-0
-],
-"lg": [
-[
-"Forge FC / Premier League",
-3,
-3,
-0
-]
-],
-"YN": [
-317,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 8.2,
-"senior": 0.3,
-"age": 0.0,
-"natpts": 7.9,
-"main": "Premier League",
-"slug": "zayne-bruno"
-},
-{
-"id": 2089331,
-"nat": "MEX",
-"name": "Ángel Reyes",
-"born": 2009,
-"pos": "CM",
-"team": "Atlético San Luis Under 21",
-"C": [
-0,
-0,
-0
-],
-"lg": [],
-"YN": [
-315,
+114,
 4
 ],
 "SN": [
@@ -3246,12 +2822,184 @@
 "U17"
 ],
 "senior_pool": false,
+"score": 8.3,
+"senior": 4.8,
+"age": 2.1,
+"natpts": 1.4,
+"main": "Leagues Cup",
+"slug": "mono-martinez"
+},
+{
+"id": 2013263,
+"nat": "CAN",
+"name": "Valter Sedin",
+"born": 2007,
+"pos": "CM",
+"team": "Vancouver Whitecaps 2",
+"C": [
+405,
+5,
+6.92
+],
+"lg": [
+[
+"Vancouver Whitecaps 2 / MLS Next Pro",
+405,
+5,
+6.92
+]
+],
+"YN": [
+174,
+3
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 8.3,
+"senior": 5.3,
+"age": 0.7,
+"natpts": 2.2,
+"main": "MLS Next Pro",
+"slug": "valter-sedin"
+},
+{
+"id": 1553208,
+"nat": "MEX",
+"name": "Da'vian Kimbrough",
+"born": 2010,
+"pos": "ST",
+"team": "North Texas SC",
+"C": [
+240,
+8,
+6.43
+],
+"lg": [
+[
+"North Texas SC / MLS Next Pro",
+179,
+7,
+6.36
+],
+[
+"Sacramento Republic FC / Open Cup",
+61,
+1,
+6.6
+]
+],
+"YN": [
+237,
+3
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U17"
+],
+"senior_pool": false,
+"score": 8.2,
+"senior": 3.7,
+"age": 1.5,
+"natpts": 3.0,
+"main": "MLS Next Pro",
+"slug": "da-vian-kimbrough"
+},
+{
+"id": 1729961,
+"nat": "MEX",
+"name": "Juan Sigala",
+"born": 2007,
+"pos": "AM",
+"team": "FC Juárez",
+"C": [
+96,
+4,
+6.01
+],
+"lg": [
+[
+"FC Juárez / Liga MX",
+51,
+3,
+6.13
+],
+[
+"Pachuca / Liga MX",
+45,
+1,
+5.9
+]
+],
+"YN": [
+301,
+5
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
 "score": 7.9,
-"senior": 0.0,
-"age": 0,
-"natpts": 7.9,
-"main": "",
-"slug": "angel-reyes"
+"senior": 3.6,
+"age": 0.5,
+"natpts": 3.8,
+"main": "Liga MX",
+"slug": "juan-sigala"
+},
+{
+"id": 1910396,
+"nat": "MEX",
+"name": "Juan Echilvestre",
+"born": 2007,
+"pos": "RB",
+"team": "Santos Laguna Under 21",
+"C": [
+49,
+3,
+5.99
+],
+"lg": [
+[
+"Santos Laguna / Liga MX",
+49,
+3,
+5.99
+]
+],
+"YN": [
+451,
+6
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": true,
+"score": 7.6,
+"senior": 2.3,
+"age": 0.2,
+"natpts": 5,
+"main": "Liga MX",
+"slug": "juan-echilvestre"
 },
 {
 "id": 1817893,
@@ -3286,52 +3034,12 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 7.7,
+"score": 6.6,
 "senior": 5.0,
 "age": 0.7,
-"natpts": 2.0,
+"natpts": 1.0,
 "main": "Liga MX",
 "slug": "nelson-cedillo"
-},
-{
-"id": 1744427,
-"nat": "MEX",
-"name": "Diego Ramírez",
-"born": 2007,
-"pos": "ST",
-"team": "CF Tigres de la Universidad Autónoma de Nuevo León U21",
-"C": [
-2,
-1,
-0
-],
-"lg": [
-[
-"Tigres / Liga MX",
-2,
-1,
-0
-]
-],
-"YN": [
-240,
-5
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U20"
-],
-"senior_pool": false,
-"score": 6.4,
-"senior": 0.3,
-"age": 0.0,
-"natpts": 6.0,
-"main": "Liga MX",
-"slug": "diego-ramirez"
 },
 {
 "id": 2355968,
@@ -3366,116 +3074,36 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 5.9,
+"score": 5.4,
 "senior": 4.3,
 "age": 0.6,
-"natpts": 1.1,
+"natpts": 0.5,
 "main": "Liga de Expansión MX",
 "slug": "diego-covarrubias"
 },
 {
-"id": 1994282,
-"nat": "MEX",
-"name": "Marcelo Ávalos",
-"born": 2009,
-"pos": "GK",
-"team": "San Jose Earthquakes II",
-"C": [
-4,
-1,
-0
-],
-"lg": [
-[
-"San Jose Earthquakes II / MLS Next Pro",
-4,
-1,
-0
-]
-],
-"YN": [
-180,
-2
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U17"
-],
-"senior_pool": false,
-"score": 4.8,
-"senior": 0.3,
-"age": 0.0,
-"natpts": 4.5,
-"main": "MLS Next Pro",
-"slug": "marcelo-avalos"
-},
-{
-"id": 2087702,
-"nat": "MEX",
-"name": "Jesús Orduño",
-"born": 2009,
-"pos": "DM",
-"team": "Club Tijuana Xoloitzcuintles de Caliente Under 21",
-"C": [
-3,
-1,
-0
-],
-"lg": [
-[
-"Tijuana / Leagues Cup",
-3,
-1,
-0
-]
-],
-"YN": [
-170,
-4
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U17"
-],
-"senior_pool": false,
-"score": 4.7,
-"senior": 0.4,
-"age": 0.0,
-"natpts": 4.2,
-"main": "Leagues Cup",
-"slug": "jesus-orduno"
-},
-{
-"id": 1840309,
-"nat": "CAN",
-"name": "Anyole Peter",
+"id": 1820603,
+"nat": "USA",
+"name": "Xantiago Oyharçabal",
 "born": 2007,
-"pos": "DM",
-"team": "Vancouver Whitecaps 2",
+"pos": "AM",
+"team": "CD Basconia",
 "C": [
-200,
-6,
-5.6
+85,
+1,
+0
 ],
 "lg": [
 [
-"Vancouver Whitecaps 2 / MLS Next Pro",
-200,
-6,
-5.6
+"Athletic Bilbao U19 / UEFA Youth League",
+85,
+1,
+0
 ]
 ],
 "YN": [
-46,
-2
+263,
+5
 ],
 "SN": [
 0,
@@ -3486,20 +3114,20 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 4.5,
-"senior": 2.9,
-"age": 0.4,
-"natpts": 1.2,
-"main": "MLS Next Pro",
-"slug": "anyole-peter"
+"score": 5.1,
+"senior": 1.7,
+"age": 0.1,
+"natpts": 3.3,
+"main": "UEFA Youth League",
+"slug": "xantiago-oyharcabal"
 },
 {
-"id": 2127614,
-"nat": "MEX",
-"name": "José Corona",
-"born": 2010,
+"id": 1780467,
+"nat": "CAN",
+"name": "Nathaniel Abraham",
+"born": 2007,
 "pos": "GK",
-"team": "Club Tijuana Xoloitzcuintles de Caliente Under 19",
+"team": "Canada",
 "C": [
 0,
 0,
@@ -3507,47 +3135,7 @@
 ],
 "lg": [],
 "YN": [
-180,
-2
-],
-"SN": [
-0,
-0,
-0
-],
-"squads": [
-"U17"
-],
-"senior_pool": false,
-"score": 4.5,
-"senior": 0.0,
-"age": 0,
-"natpts": 4.5,
-"main": "",
-"slug": "jose-corona"
-},
-{
-"id": 1417560,
-"nat": "CAN",
-"name": "Marsel Bibishkov",
-"born": 2007,
-"pos": "ST",
-"team": "Vancouver FC",
-"C": [
-1,
-1,
-0
-],
-"lg": [
-[
-"Vancouver FC / Premier League",
-1,
-1,
-0
-]
-],
-"YN": [
-174,
+390,
 4
 ],
 "SN": [
@@ -3559,12 +3147,78 @@
 "U20"
 ],
 "senior_pool": false,
+"score": 4.9,
+"senior": 0.0,
+"age": 0,
+"natpts": 4.9,
+"main": "",
+"slug": "nathaniel-abraham"
+},
+{
+"id": 1891028,
+"nat": "MEX",
+"name": "Edwin Soto",
+"born": 2007,
+"pos": "LB",
+"team": "CF Pachuca U21",
+"C": [
+0,
+0,
+0
+],
+"lg": [],
+"YN": [
+365,
+5
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 4.6,
+"senior": 0.0,
+"age": 0,
+"natpts": 4.6,
+"main": "",
+"slug": "edwin-soto"
+},
+{
+"id": 1938872,
+"nat": "CAN",
+"name": "Lucas Lima",
+"born": 2007,
+"pos": "LM",
+"team": "GD Chaves II",
+"C": [
+0,
+0,
+0
+],
+"lg": [],
+"YN": [
+359,
+5
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
 "score": 4.5,
-"senior": 0.2,
-"age": 0.0,
-"natpts": 4.3,
-"main": "Premier League",
-"slug": "marsel-bibishkov"
+"senior": 0.0,
+"age": 0,
+"natpts": 4.5,
+"main": "",
+"slug": "lucas-lima"
 },
 {
 "id": 1724411,
@@ -3613,6 +3267,352 @@
 "slug": "aleksandr-guboglo"
 },
 {
+"id": 1622510,
+"nat": "MEX",
+"name": "Francisco Valenzuela",
+"born": 2007,
+"pos": "ST",
+"team": "Monterrey II",
+"C": [
+4,
+1,
+0
+],
+"lg": [
+[
+"Dundee FC / Premiership",
+4,
+1,
+0
+]
+],
+"YN": [
+315,
+5
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 4.4,
+"senior": 0.4,
+"age": 0.0,
+"natpts": 3.9,
+"main": "Premiership",
+"slug": "francisco-valenzuela"
+},
+{
+"id": 1610143,
+"nat": "CAN",
+"name": "Zayne Bruno",
+"born": 2007,
+"pos": "RB",
+"team": "Forge FC",
+"C": [
+3,
+3,
+0
+],
+"lg": [
+[
+"Forge FC / Premier League",
+3,
+3,
+0
+]
+],
+"YN": [
+317,
+5
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 4.2,
+"senior": 0.3,
+"age": 0.0,
+"natpts": 4.0,
+"main": "Premier League",
+"slug": "zayne-bruno"
+},
+{
+"id": 1840309,
+"nat": "CAN",
+"name": "Anyole Peter",
+"born": 2007,
+"pos": "DM",
+"team": "Vancouver Whitecaps 2",
+"C": [
+200,
+6,
+5.6
+],
+"lg": [
+[
+"Vancouver Whitecaps 2 / MLS Next Pro",
+200,
+6,
+5.6
+]
+],
+"YN": [
+46,
+2
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 3.9,
+"senior": 2.9,
+"age": 0.4,
+"natpts": 0.6,
+"main": "MLS Next Pro",
+"slug": "anyole-peter"
+},
+{
+"id": 2089331,
+"nat": "MEX",
+"name": "Ángel Reyes",
+"born": 2009,
+"pos": "CM",
+"team": "Atlético San Luis Under 21",
+"C": [
+0,
+0,
+0
+],
+"lg": [],
+"YN": [
+315,
+4
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U17"
+],
+"senior_pool": false,
+"score": 3.9,
+"senior": 0.0,
+"age": 0,
+"natpts": 3.9,
+"main": "",
+"slug": "angel-reyes"
+},
+{
+"id": 1744427,
+"nat": "MEX",
+"name": "Diego Ramírez",
+"born": 2007,
+"pos": "ST",
+"team": "CF Tigres de la Universidad Autónoma de Nuevo León U21",
+"C": [
+2,
+1,
+0
+],
+"lg": [
+[
+"Tigres / Liga MX",
+2,
+1,
+0
+]
+],
+"YN": [
+240,
+5
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 3.4,
+"senior": 0.3,
+"age": 0.0,
+"natpts": 3.0,
+"main": "Liga MX",
+"slug": "diego-ramirez"
+},
+{
+"id": 2087702,
+"nat": "MEX",
+"name": "Jesús Orduño",
+"born": 2009,
+"pos": "DM",
+"team": "Club Tijuana Xoloitzcuintles de Caliente Under 21",
+"C": [
+3,
+1,
+0
+],
+"lg": [
+[
+"Tijuana / Leagues Cup",
+3,
+1,
+0
+]
+],
+"YN": [
+170,
+4
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U17"
+],
+"senior_pool": false,
+"score": 2.6,
+"senior": 0.4,
+"age": 0.0,
+"natpts": 2.1,
+"main": "Leagues Cup",
+"slug": "jesus-orduno"
+},
+{
+"id": 1994282,
+"nat": "MEX",
+"name": "Marcelo Ávalos",
+"born": 2009,
+"pos": "GK",
+"team": "San Jose Earthquakes II",
+"C": [
+4,
+1,
+0
+],
+"lg": [
+[
+"San Jose Earthquakes II / MLS Next Pro",
+4,
+1,
+0
+]
+],
+"YN": [
+180,
+2
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U17"
+],
+"senior_pool": false,
+"score": 2.6,
+"senior": 0.3,
+"age": 0.0,
+"natpts": 2.2,
+"main": "MLS Next Pro",
+"slug": "marcelo-avalos"
+},
+{
+"id": 1417560,
+"nat": "CAN",
+"name": "Marsel Bibishkov",
+"born": 2007,
+"pos": "ST",
+"team": "Vancouver FC",
+"C": [
+1,
+1,
+0
+],
+"lg": [
+[
+"Vancouver FC / Premier League",
+1,
+1,
+0
+]
+],
+"YN": [
+174,
+4
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U20"
+],
+"senior_pool": false,
+"score": 2.3,
+"senior": 0.2,
+"age": 0.0,
+"natpts": 2.2,
+"main": "Premier League",
+"slug": "marsel-bibishkov"
+},
+{
+"id": 2127614,
+"nat": "MEX",
+"name": "José Corona",
+"born": 2010,
+"pos": "GK",
+"team": "Club Tijuana Xoloitzcuintles de Caliente Under 19",
+"C": [
+0,
+0,
+0
+],
+"lg": [],
+"YN": [
+180,
+2
+],
+"SN": [
+0,
+0,
+0
+],
+"squads": [
+"U17"
+],
+"senior_pool": false,
+"score": 2.2,
+"senior": 0.0,
+"age": 0,
+"natpts": 2.2,
+"main": "",
+"slug": "jose-corona"
+},
+{
 "id": 1656866,
 "nat": "MEX",
 "name": "Diego Reyes",
@@ -3638,10 +3638,10 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 3.5,
+"score": 1.8,
 "senior": 0.0,
 "age": 0,
-"natpts": 3.5,
+"natpts": 1.8,
 "main": "",
 "slug": "diego-reyes"
 },
@@ -3671,10 +3671,10 @@
 "U17"
 ],
 "senior_pool": false,
-"score": 2.9,
+"score": 1.5,
 "senior": 0.0,
 "age": 0,
-"natpts": 2.9,
+"natpts": 1.5,
 "main": "",
 "slug": "miguel-rivera"
 },
@@ -3704,10 +3704,10 @@
 "U17"
 ],
 "senior_pool": false,
-"score": 2.2,
+"score": 1.1,
 "senior": 0.0,
 "age": 0,
-"natpts": 2.2,
+"natpts": 1.1,
 "main": "",
 "slug": "adan-sanchez"
 },
@@ -3737,10 +3737,10 @@
 "U20"
 ],
 "senior_pool": false,
-"score": 2.2,
+"score": 1.1,
 "senior": 0.0,
 "age": 0,
-"natpts": 2.2,
+"natpts": 1.1,
 "main": "",
 "slug": "izan-gervais"
 },
