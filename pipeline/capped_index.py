@@ -47,11 +47,54 @@ def older(f):
     return (apps * mpa, sum(a * r for a, r in parts) / apps) if apps else (0, 0)
 
 
+LG_BY_NAME = {v: k for k, v in LEAGUE_NAME.items()}
+LG_BY_NAME.update({'LaLiga2': 'E2', 'Super League': 'GR', 'Superligaen': 'DK', 'Liga I': 'RO', 'Premiership': 'SC', 'Liga Portugal': 'PT', 'First Division A': 'BE'})
+TEAMS = load('teams.json'); CLUBS = load('clubs.json')['clubs']
+UNKNOWN = set()
+
+
+def team_level(team, lg_name):
+    """Level (0-1) of a team a player has minutes for: its club rating and league, from teams.json and clubs.json."""
+    t = TEAMS.get(team)
+    if not t:
+        UNKNOWN.add(team + ' / ' + lg_name); return None
+    opta = CLUBS.get(t['club'], {}).get('opta', 66.0)
+    return .5 * cl((opta - 70) / 25) + .5 * LG[t['league']][0]
+
+
+def earned_level(f, L, team_now):
+    """Ratings are valued at the clubs where they were earned. Returns the blended level and the share of the weight earned elsewhere.
+    Weights match the rating window: this season 3x, the rest of the last 12 months 1x, the year before 0.5x."""
+    by = f.get('by')
+    if not by: return L, 0, ''
+    w = {}
+    for t, v in by.items(): w[t] = (3 * v[0] + v[2], v[4])
+    ht = f.get('ht') or []
+    if ht:
+        mpa = min(90, f['S'][0] / f['sapps']) if f.get('sapps', 0) >= 5 else 75
+        split = '/' in ht[0][0]; names = []
+        for x in ht:
+            if x[0] not in names: names.append(x[0])
+        cur = [n for n in names if n == names[0] or ('/' in n) != split and n[:4] == names[0][:4]]
+        prev = [n for n in names if n not in cur][:2 if split else 1]
+        for sn, t, apps, rt in ht:
+            if sn in prev and apps and rt:
+                o = w.get(t, (0, '')); w[t] = (o[0] + .5 * apps * mpa * (.5 if split else 1), o[1])
+    tot = sum(x[0] for x in w.values())
+    if not tot: return L, 0, ''
+    lv = {t: team_level(t, lg) for t, (m, lg) in w.items() if m}
+    away = sum(m for t, (m, lg) in w.items() if t != team_now) / tot
+    Le = sum(m * (lv[t] if lv.get(t) is not None else L) for t, (m, lg) in w.items() if m) / tot
+    top = max(w, key=lambda t: w[t][0])
+    return Le, away, (top if top != team_now else '')
+
+
 def score(p, f, club):
     Sm, Sr = f['S']; Lm = f['L']; Ym, Yr = f['Y']; form = f['form']
     WC, NF, FF, NP = f['WC'], f['NF'], f['FF'], f['NP']
     opta = club['opta']; lgL, G = LG[p['league']]
     L = .5 * cl((opta - 70) / 25) + .5 * lgL; adj = ADJ[p['pos']]
+    Le, away, earned_at = earned_level(f, L, f.get('team', ''))   # level of the clubs where the ratings were earned
     # Club rating over about 24 months, weighted for recency: this season 3x, the rest of the last 12 months 1x,
     # the year before that 0.5x. The older year comes from season totals (appearances and average rating).
     old = max(Ym - Sm, 0); old_r = (Yr * Ym - Sr * Sm) / old if old else 0
@@ -60,7 +103,7 @@ def score(p, f, club):
     r = (3 * Sm * Sr + old * old_r + .5 * Mo * Ro) / den if den else 0
     E = Ym + .5 * Mo                                    # effective minutes: older minutes count half
     perf = cl((r + adj - 6.3) / 1.5) if r else .4; conf = min(E / 1500, 1)
-    q = (perf * conf + .4 * (1 - conf)) * min(E / 600, 1); quality = 40 * q * L ** 1.5   # no club minutes, no club points
+    q = (perf * conf + .4 * (1 - conf)) * min(E / 600, 1); quality = 40 * q * Le ** 1.5   # no club minutes, no club points
     share = min(Lm / (90 * G), 1); role = 15 * min(share / .8, 1) * L
     fm = 5 * cl(.5 + (form - r) / 2.0) if r and form and Ym else (2.5 if E >= 600 else 0)
     parts = [(3, WC[0], WC[3]), (1.5, NF[0], NF[3]), (1, FF[0], FF[3]), (.75, NP[0], NP[1])]
@@ -68,7 +111,7 @@ def score(p, f, club):
     # For country, an adjusted 6.6 is a poor game and earns nothing; 7.8 earns full marks.
     Rn = sum(w * m * rt for w, m, rt in parts if rt) / Wr if Wr else 0
     nq = cl((Rn + adj - 6.6) / 1.2) if Rn else .4; real = WC[0] + NF[0] + FF[0] + NP[0]; sh = real / (real + 600)   # confidence follows real minutes, not weighted ones
-    prior = cl(q * L ** 1.5 / .75); vol = min(Wm / 1000, 1)
+    prior = cl(q * Le ** 1.5 / .75); vol = min(Wm / 1000, 1)
     # With little or no time for his country, a player still keeps 30% of what his club level projects.
     natperf = 30 * ((nq * sh + prior * (1 - sh)) * vol + .3 * prior * (1 - vol))
     stand = 8 * (.5 * min((NF[1] + NF[2] + FF[1] + FF[2]) / 3, 1) + .5 * (1 if WC[1] + WC[2] > 0 else 0))
@@ -81,7 +124,7 @@ def score(p, f, club):
         stand = stand * 6 / 8   # Standing is worth 6 once awards take 2
     r1 = lambda v: round(v, 1)
     return dict(id=p['id'], nat=p['nat'], name=p['name'], slug=slug(p['name']), league_mins=Lm, year_mins=Ym, form_avg=form, share=round(share, 2), pm=f.get('pm', [0, 0]), wc_squad=WC[1] + WC[2] > 0, squads_fall=NF[1] + NF[2] + FF[1] + FF[2], older_mins=round(older(f)[0]), older_rating=round(older(f)[1], 2), caps_fall=NF[1] + FF[1], nat_mins=WC[0] + NF[0] + FF[0] + NP[0], pos=POS[p['pos']], grp=p['pos'], ps=p.get('fmpos') or p['pos'], club=p['club'], league=LEAGUE_NAME[p['league']],
-                opta=opta, opta_est=bool(club.get('estimate')), born=p.get('born', 0), nat_vol=round(vol, 2), club_rank=club.get('rank', 0), value=(lambda x: x.get('v', 0) if x.get('c', 0) >= 3 or x.get('fixed') else 0)(VAL.get(p['name'], {})), score=r1(quality + role + fm + natperf + stand + cap + awards), awards=r1(awards), v2='pm' in f,
+                opta=opta, opta_est=bool(club.get('estimate')), born=p.get('born', 0), earned_at=earned_at, away=round(away, 2), nat_vol=round(vol, 2), club_rank=club.get('rank', 0), value=(lambda x: x.get('v', 0) if x.get('c', 0) >= 3 or x.get('fixed') else 0)(VAL.get(p['name'], {})), score=r1(quality + role + fm + natperf + stand + cap + awards), awards=r1(awards), v2='pm' in f,
                 clubpts=r1(quality + role + fm), countrypts=r1(natperf + stand + cap + awards), quality=r1(quality), role=r1(role),
                 form=r1(fm), natperf=r1(natperf), standing=r1(stand), cap=cap, rating=round(r, 2), mins=Sm,
                 wc_min=WC[0], wc_rating=WC[3])
@@ -92,6 +135,7 @@ def main():
     missing = [p['name'] for p in players if str(p['id']) not in fot['rows'] or p['club'] not in clubs['clubs']]
     if missing: sys.exit('Missing FotMob row or club rating for: ' + ', '.join(missing))
     out = sorted((score(p, fot['rows'][str(p['id'])], clubs['clubs'][p['club']]) for p in players), key=lambda x: (-x['score'], x['name']))
+    if UNKNOWN: print('Teams with minutes but no entry in teams.json (valued at the current club for now):\n  ' + '\n  '.join(sorted(UNKNOWN)))
     path = os.path.join(HERE, '..', 'data.json')
     hist = os.path.join(HERE, '..', 'history')
     # Movement is measured against the latest snapshot from an earlier date.

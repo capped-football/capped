@@ -12,12 +12,13 @@ players = json.load(open(path('players.json'), encoding='utf-8'))
 teams = json.load(open(path('teams.json'), encoding='utf-8'))
 clubs = json.load(open(path('clubs.json'), encoding='utf-8'))
 pull = json.load(open(sys.argv[1], encoding='utf-8'))
-KEEP = ('S', 'L', 'Y', 'form', 'WC', 'NF', 'FF', 'NP', 'cap', 'pm', 'hist', 'sapps')
+KEEP = ('S', 'L', 'Y', 'form', 'WC', 'NF', 'FF', 'NP', 'cap', 'pm', 'hist', 'sapps', 'by', 'ht')
 rows, last, notes = {}, {}, []
 for p in players:
     r = pull['senior'].get(str(p['id']))
     if not r: notes.append('no row for ' + p['name']); continue
     rows[str(p['id'])] = {k: r[k] for k in KEEP if k in r}
+    rows[str(p['id'])]['team'] = r.get('team', '')
     last[str(p['id'])] = r.get('last', [])
     if r.get('pos'): p['fmpos'] = r['pos']
     if r.get('born'): p['born'] = r['born']

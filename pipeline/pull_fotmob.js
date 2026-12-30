@@ -34,6 +34,19 @@
     });
     return [...by.entries()].slice(0, 3).map(([n, o]) => [n, o.a, o.ra ? +(o.rs / o.ra).toFixed(2) : 0]);
   };
+  // Club matches of the last 12 months grouped by team: team -> [season minutes, season rating, earlier minutes, earlier rating, main league, awards].
+  const byTeam = club => {
+    const g = {}, out = {}; club.forEach(m => { (g[m.teamName] = g[m.teamName] || []).push(m); });
+    Object.entries(g).forEach(([t, ms]) => {
+      const lg = {}; ms.filter(m => m.minutesPlayed > 0 && !NOT_LEAGUE.test(m.leagueName)).forEach(m => { lg[m.leagueName] = (lg[m.leagueName] || 0) + m.minutesPlayed; });
+      const top = Object.entries(lg).sort((a, b) => b[1] - a[1])[0], s = agg(ms.filter(m => T(m) > SEASON_START)), o = agg(ms.filter(m => T(m) <= SEASON_START));
+      out[t] = [s[0], s[3], o[0], o[3], top ? top[0] : '', ms.filter(m => m.playerOfTheMatch).length];
+    });
+    return out;
+  };
+  // Career table rows with the team kept: [season, team, appearances, rating], newest first.
+  const seasonTeams = d => (((((d.careerHistory || {}).careerItems || {}).senior || {}).seasonEntries) || []).slice(0, 8)
+    .map(e => [e.seasonName, e.team, +e.appearances || 0, e.rating && +e.rating.rating || 0]);
   const summarise = (p, d) => {
     const rm = d.recentMatches || [];
     const nat = rm.filter(m => m.teamName === TEAM[p.nat]), club = rm.filter(m => !Object.values(TEAM).includes(m.teamName));
@@ -58,6 +71,7 @@
       pm: [club.filter(m => m.playerOfTheMatch).length, nat.filter(m => m.playerOfTheMatch).length],   // player of the match awards: club, country
       last: rm.filter(m => m.minutesPlayed > 0).slice(0, 5).map(m => [T(m).slice(0, 10), m.teamName, m.opponentTeamName, m.leagueName, m.minutesPlayed, m.ratingProps ? m.ratingProps.rating : '']),
       hist: seasons(d), sapps: S[1],
+      by: byTeam(club), ht: seasonTeams(d),          // where the minutes were played, so ratings are valued at the club that earned them
     };
   };
   const load = () => JSON.parse(localStorage.capped_pull || '{}');
