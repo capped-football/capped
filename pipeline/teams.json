@@ -510,5 +510,269 @@
  "Wolverhampton Wanderers": {
   "club": "Wolves",
   "league": "CH"
+ },
+ "Hajduk Split": {
+  "club": "Hajduk Split",
+  "league": "HR"
+ },
+ "Hull City": {
+  "club": "Hull",
+  "league": "CH"
+ },
+ "San Diego FC": {
+  "club": "San Diego FC",
+  "league": "ML"
+ },
+ "Anderlecht": {
+  "club": "Anderlecht",
+  "league": "BE"
+ },
+ "AEK Athens": {
+  "club": "AEK Athens",
+  "league": "GR"
+ },
+ "Austin FC": {
+  "club": "Austin FC",
+  "league": "ML"
+ },
+ "Westerlo": {
+  "club": "Westerlo",
+  "league": "BE"
+ },
+ "Union St.Gilloise": {
+  "club": "Union SG",
+  "league": "BE"
+ },
+ "Albacete": {
+  "club": "Albacete",
+  "league": "E2"
+ },
+ "Barnsley": {
+  "club": "Barnsley",
+  "league": "E3"
+ },
+ "1. FC Köln": {
+  "club": "Köln",
+  "league": "BL"
+ },
+ "St. Pauli": {
+  "club": "St. Pauli",
+  "league": "BL"
+ },
+ "Swindon Town": {
+  "club": "Swindon",
+  "league": "E4"
+ },
+ "FCV Dender EH": {
+  "club": "Dender",
+  "league": "BE"
+ },
+ "PAOK Thessaloniki": {
+  "club": "PAOK",
+  "league": "GR"
+ },
+ "Sporting Gijón": {
+  "club": "Sporting Gijón",
+  "league": "E2"
+ },
+ "União de Leiria": {
+  "club": "União de Leiria",
+  "league": "P2"
+ },
+ "Eupen": {
+  "club": "Eupen",
+  "league": "B2"
+ },
+ "Puebla": {
+  "club": "Puebla",
+  "league": "MX"
+ },
+ "Watford": {
+  "club": "Watford",
+  "league": "CH"
+ },
+ "Borussia Dortmund": {
+  "club": "Dortmund",
+  "league": "BL"
+ },
+ "Sheffield Wednesday": {
+  "club": "Sheffield Wednesday",
+  "league": "CH"
+ },
+ "Bayern München II": {
+  "club": "Bayern II",
+  "league": "RG"
+ },
+ "Leyton Orient": {
+  "club": "Leyton Orient",
+  "league": "E3"
+ },
+ "Red Bull New York  II": {
+  "club": "New York Red Bulls II",
+  "league": "NP"
+ },
+ "Chelsea U21": {
+  "club": "Chelsea U21",
+  "league": "YT"
+ },
+ "Houston Dynamo FC": {
+  "club": "Houston Dynamo",
+  "league": "ML"
+ },
+ "AFC Wimbledon": {
+  "club": "AFC Wimbledon",
+  "league": "E3"
+ },
+ "Oberhausen": {
+  "club": "Oberhausen",
+  "league": "RG"
+ },
+ "Hamburger SV": {
+  "club": "Hamburg",
+  "league": "BL"
+ },
+ "Lausanne": {
+  "club": "Lausanne",
+  "league": "SW"
+ },
+ "Atalanta": {
+  "club": "Atalanta",
+  "league": "SA"
+ },
+ "Arka Gdynia": {
+  "club": "Arka Gdynia",
+  "league": "PO"
+ },
+ "Lille": {
+  "club": "Lille",
+  "league": "L1"
+ },
+ "Atlanta United": {
+  "club": "Atlanta United",
+  "league": "ML"
+ },
+ "Tacoma Defiance": {
+  "club": "Tacoma Defiance",
+  "league": "NP"
+ },
+ "Vancouver Whitecaps 2": {
+  "club": "Whitecaps 2",
+  "league": "NP"
+ },
+ "RWDM Brussels": {
+  "club": "RWDM Brussels",
+  "league": "B2"
+ },
+ "Feyenoord": {
+  "club": "Feyenoord",
+  "league": "ER"
+ },
+ "Crewe Alexandra": {
+  "club": "Crewe",
+  "league": "E4"
+ },
+ "Palermo": {
+  "club": "Palermo",
+  "league": "I2"
+ },
+ "Crystal Palace U21": {
+  "club": "Crystal Palace U21",
+  "league": "YT"
+ },
+ "Mallorca": {
+  "club": "Mallorca",
+  "league": "LL"
+ },
+ "Auxerre": {
+  "club": "Auxerre",
+  "league": "L1"
+ },
+ "Las Palmas": {
+  "club": "Las Palmas",
+  "league": "LL"
+ },
+ "St. Louis City 2": {
+  "club": "St. Louis City 2",
+  "league": "NP"
+ },
+ "Fenerbahçe": {
+  "club": "Fenerbahçe",
+  "league": "TR"
+ },
+ "HFX Wanderers FC": {
+  "club": "HFX Wanderers",
+  "league": "CP"
+ },
+ "Wolfsburg": {
+  "club": "Wolfsburg",
+  "league": "BL"
+ },
+ "FC Heidenheim": {
+  "club": "Heidenheim",
+  "league": "BL"
+ },
+ "Real Monarchs SLC": {
+  "club": "Real Monarchs",
+  "league": "NP"
+ },
+ "Rangers": {
+  "club": "Rangers",
+  "league": "SC"
+ },
+ "Huddersfield Town": {
+  "club": "Huddersfield",
+  "league": "E3"
+ },
+ "Vitória de Guimarães": {
+  "club": "Vitória SC",
+  "league": "PT"
+ },
+ "Korona Kielce": {
+  "club": "Korona Kielce",
+  "league": "PO"
+ },
+ "Rhode Island FC": {
+  "club": "Rhode Island FC",
+  "league": "US"
+ },
+ "Chelsea U19": {
+  "club": "Chelsea U19",
+  "league": "YT"
+ },
+ "Huntsville City FC": {
+  "club": "Huntsville City",
+  "league": "NP"
+ },
+ "Hoffenheim": {
+  "club": "Hoffenheim",
+  "league": "BL"
+ },
+ "Espanyol": {
+  "club": "Espanyol",
+  "league": "LL"
+ },
+ "Hoffenheim II": {
+  "club": "Hoffenheim II",
+  "league": "G3"
+ },
+ "Ulm": {
+  "club": "Ulm",
+  "league": "G3"
+ },
+ "Crawley Town": {
+  "club": "Crawley",
+  "league": "E4"
+ },
+ "Ventura County FC": {
+  "club": "Ventura County",
+  "league": "NP"
+ },
+ "Borussia Dortmund U19": {
+  "club": "Dortmund U19",
+  "league": "YT"
+ },
+ "Colorado Rapids 2": {
+  "club": "Colorado Rapids 2",
+  "league": "NP"
  }
 }

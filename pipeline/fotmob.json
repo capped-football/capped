@@ -56,7 +56,18 @@
 0
 ]
 ],
-"sapps": 17
+"sapps": 17,
+"team": "Red Bull New York",
+"lw": {
+"Red Bull New York": [
+5453.0,
+0.5
+],
+"Red Bull New York  II": [
+0.0,
+14.5
+]
+}
 },
 "1136097": {
 "S": [
@@ -227,7 +238,18 @@
 7.39
 ]
 ],
-"sapps": 26
+"sapps": 26,
+"team": "Villarreal",
+"lw": {
+"Villarreal": [
+5002.0,
+2.3
+],
+"Orlando City": [
+0.0,
+9.5
+]
+}
 },
 "1339585": {
 "S": [
@@ -455,7 +477,18 @@
 6.65
 ]
 ],
-"sapps": 5
+"sapps": 5,
+"team": "Parma",
+"lw": {
+"Parma": [
+627.0,
+2.3
+],
+"Inter Miami CF": [
+0.0,
+9.8
+]
+}
 },
 "952322": {
 "S": [
@@ -683,7 +716,18 @@
 6.54
 ]
 ],
-"sapps": 24
+"sapps": 24,
+"team": "New England Revolution",
+"lw": {
+"New England Revolution": [
+7293.0,
+0.0
+],
+"Houston Dynamo FC": [
+0.0,
+13.5
+]
+}
 },
 "924446": {
 "S": [
@@ -740,7 +784,18 @@
 7.08
 ]
 ],
-"sapps": 18
+"sapps": 18,
+"team": "Rennes",
+"lw": {
+"Rennes": [
+2841.0,
+0.0
+],
+"Westerlo": [
+1710.0,
+19.5
+]
+}
 },
 "1025942": {
 "S": [
@@ -797,7 +852,18 @@
 6.76
 ]
 ],
-"sapps": 19
+"sapps": 19,
+"team": "Red Bull New York",
+"lw": {
+"Red Bull New York": [
+4709.0,
+0.0
+],
+"Chivas": [
+0.0,
+7.0
+]
+}
 },
 "1170744": {
 "S": [
@@ -854,7 +920,22 @@
 6.78
 ]
 ],
-"sapps": 6
+"sapps": 6,
+"team": "Preston North End",
+"lw": {
+"Preston North End": [
+609.0,
+0.0
+],
+"Watford": [
+0.0,
+3.8
+],
+"Strasbourg": [
+0.0,
+1.5
+]
+}
 },
 "643589": {
 "S": [
@@ -1025,7 +1106,18 @@
 6.81
 ]
 ],
-"sapps": 14
+"sapps": 14,
+"team": "Charlton Athletic",
+"lw": {
+"Charlton Athletic": [
+2600.0,
+9.0
+],
+"Leyton Orient": [
+0.0,
+15.3
+]
+}
 },
 "1245998": {
 "S": [
@@ -1253,7 +1345,30 @@
 6.87
 ]
 ],
-"sapps": 12
+"sapps": 12,
+"team": "Elversberg",
+"lw": {
+"Elversberg": [
+1788.0,
+0.0
+],
+"Hoffenheim": [
+74.0,
+1.3
+],
+"Hoffenheim II": [
+109.0,
+0.5
+],
+"Borussia Dortmund II": [
+0.0,
+2.8
+],
+"Borussia Dortmund": [
+0.0,
+1.8
+]
+}
 },
 "621946": {
 "S": [
@@ -1367,7 +1482,22 @@
 6.88
 ]
 ],
-"sapps": 16
+"sapps": 16,
+"team": "St. Louis City",
+"lw": {
+"St. Louis City": [
+750.0,
+0.0
+],
+"Hamburger SV": [
+537.0,
+6.0
+],
+"Southampton": [
+0.0,
+7.0
+]
+}
 },
 "1439992": {
 "S": [
@@ -1595,7 +1725,18 @@
 7.55
 ]
 ],
-"sapps": 13
+"sapps": 13,
+"team": "Toronto FC",
+"lw": {
+"Toronto FC": [
+3204.0,
+5.0
+],
+"Colorado Rapids": [
+0.0,
+13.5
+]
+}
 },
 "1448108": {
 "S": [
@@ -1652,7 +1793,18 @@
 0
 ]
 ],
-"sapps": 12
+"sapps": 12,
+"team": "WSG Tirol",
+"lw": {
+"WSG Tirol": [
+2856.0,
+0.0
+],
+"Oberhausen": [
+990.0,
+0.0
+]
+}
 },
 "848008": {
 "S": [
@@ -1994,7 +2146,26 @@
 6.43
 ]
 ],
-"sapps": 1
+"sapps": 1,
+"team": "Chelsea",
+"lw": {
+"Chelsea": [
+135.0,
+0.0
+],
+"Chelsea U21": [
+90.0,
+0.0
+],
+"Eupen": [
+0.0,
+8.5
+],
+"Chicago Fire FC": [
+0.0,
+8.0
+]
+}
 },
 "1746764": {
 "S": [
@@ -2046,7 +2217,18 @@
 7.06
 ]
 ],
-"sapps": 17
+"sapps": 17,
+"team": "Fredrikstad",
+"lw": {
+"Fredrikstad": [
+2688.0,
+0.0
+],
+"Atlanta United 2": [
+0.0,
+11.5
+]
+}
 },
 "953995": {
 "S": [
@@ -2274,7 +2456,22 @@
 6.05
 ]
 ],
-"sapps": 14
+"sapps": 14,
+"team": "Strasbourg",
+"lw": {
+"Strasbourg": [
+2448.0,
+0.0
+],
+"Borussia Mönchengladbach": [
+137.0,
+5.0
+],
+"Borussia Dortmund": [
+0.0,
+0.3
+]
+}
 },
 "848268": {
 "S": [
@@ -2388,7 +2585,18 @@
 6.82
 ]
 ],
-"sapps": 22
+"sapps": 22,
+"team": "New York City FC",
+"lw": {
+"New York City FC": [
+5796.0,
+0.0
+],
+"St. Pauli": [
+867.0,
+14.0
+]
+}
 },
 "825608": {
 "S": [
@@ -2616,7 +2824,18 @@
 7.04
 ]
 ],
-"sapps": 20
+"sapps": 20,
+"team": "Atlético Madrid",
+"lw": {
+"Atlético Madrid": [
+4592.0,
+7.5
+],
+"Real Betis": [
+0.0,
+11.5
+]
+}
 },
 "1171023": {
 "S": [
@@ -2673,7 +2892,22 @@
 6.4
 ]
 ],
-"sapps": 15
+"sapps": 15,
+"team": "VfL Osnabrück",
+"lw": {
+"VfL Osnabrück": [
+2913.0,
+0.0
+],
+"PAOK Thessaloniki": [
+729.0,
+1.0
+],
+"Albacete": [
+1706.0,
+10.5
+]
+}
 },
 "848011": {
 "S": [
@@ -2730,7 +2964,18 @@
 7.09
 ]
 ],
-"sapps": 18
+"sapps": 18,
+"team": "Toronto FC",
+"lw": {
+"Toronto FC": [
+5129.0,
+0.0
+],
+"Norwich City": [
+161.0,
+12.0
+]
+}
 },
 "1252908": {
 "S": [
@@ -2958,7 +3203,18 @@
 6.3
 ]
 ],
-"sapps": 21
+"sapps": 21,
+"team": "Orlando City B",
+"lw": {
+"Orlando City": [
+4418.0,
+0.0
+],
+"Orlando City B": [
+356.0,
+11.0
+]
+}
 },
 "1136099": {
 "S": [
@@ -3015,7 +3271,18 @@
 6.8
 ]
 ],
-"sapps": 6
+"sapps": 6,
+"team": "FC Utrecht",
+"lw": {
+"FC Utrecht": [
+321.0,
+0.0
+],
+"Wolfsburg": [
+205.0,
+2.5
+]
+}
 },
 "1235086": {
 "S": [
@@ -3072,7 +3339,22 @@
 6.77
 ]
 ],
-"sapps": 5
+"sapps": 5,
+"team": "Birmingham City",
+"lw": {
+"Birmingham City": [
+588.0,
+0.0
+],
+"1. FC Köln": [
+1405.0,
+8.8
+],
+"Palermo": [
+0.0,
+8.8
+]
+}
 },
 "1677143": {
 "S": [
@@ -3119,7 +3401,26 @@
 6.31
 ]
 ],
-"sapps": 3
+"sapps": 3,
+"team": "Celtic",
+"lw": {
+"Celtic": [
+117.0,
+0.0
+],
+"Chelsea": [
+192.0,
+0.0
+],
+"Chelsea U21": [
+973.0,
+0.0
+],
+"Chelsea U19": [
+180.0,
+0.0
+]
+}
 },
 "921197": {
 "S": [
@@ -3176,7 +3477,18 @@
 6.57
 ]
 ],
-"sapps": 6
+"sapps": 6,
+"team": "Mainz 05",
+"lw": {
+"Mainz 05": [
+206.0,
+9.3
+],
+"FC Heidenheim": [
+0.0,
+5.0
+]
+}
 },
 "1515619": {
 "S": [
@@ -3290,7 +3602,22 @@
 7.08
 ]
 ],
-"sapps": 25
+"sapps": 25,
+"team": "Stoke City",
+"lw": {
+"Stoke City": [
+3273.0,
+0.0
+],
+"San Diego FC": [
+2436.0,
+8.3
+],
+"Los Angeles FC II": [
+0.0,
+3.8
+]
+}
 },
 "1767542": {
 "S": [
@@ -3342,7 +3669,18 @@
 6.56
 ]
 ],
-"sapps": 16
+"sapps": 16,
+"team": "Philadelphia Union II",
+"lw": {
+"Philadelphia Union": [
+661.0,
+0.0
+],
+"Philadelphia Union II": [
+2041.0,
+9.5
+]
+}
 },
 "1126058": {
 "S": [
@@ -3399,7 +3737,18 @@
 7.79
 ]
 ],
-"sapps": 24
+"sapps": 24,
+"team": "Bayer Leverkusen",
+"lw": {
+"Bayer Leverkusen": [
+4533.0,
+10.5
+],
+"PSV Eindhoven": [
+0.0,
+8.5
+]
+}
 },
 "924485": {
 "S": [
@@ -3617,7 +3966,22 @@
 0
 ]
 ],
-"sapps": 13
+"sapps": 13,
+"team": "Borussia Dortmund II",
+"lw": {
+"Borussia Dortmund": [
+1051.0,
+0.0
+],
+"Borussia Dortmund II": [
+1124.0,
+0.0
+],
+"Borussia Dortmund U19": [
+90.0,
+0.0
+]
+}
 },
 "1026065": {
 "S": [
@@ -3788,7 +4152,22 @@
 6.43
 ]
 ],
-"sapps": 21
+"sapps": 21,
+"team": "Charlotte FC",
+"lw": {
+"Nashville SC": [
+6276.0,
+7.0
+],
+"Rhode Island FC": [
+0.0,
+2.5
+],
+"Huntsville City FC": [
+0.0,
+0.5
+]
+}
 },
 "1079040": {
 "S": [
@@ -3845,7 +4224,22 @@
 6.78
 ]
 ],
-"sapps": 19
+"sapps": 19,
+"team": "Santos Laguna",
+"lw": {
+"Santos Laguna": [
+4947.0,
+0.0
+],
+"LA Galaxy": [
+1089.0,
+13.3
+],
+"Ventura County FC": [
+0.0,
+1.3
+]
+}
 },
 "1348329": {
 "S": [
@@ -3902,7 +4296,22 @@
 7.54
 ]
 ],
-"sapps": 27
+"sapps": 27,
+"team": "Middlesbrough",
+"lw": {
+"Middlesbrough": [
+3423.0,
+0.0
+],
+"MLS All-Stars": [
+132.0,
+0.0
+],
+"Columbus Crew": [
+1917.0,
+19.8
+]
+}
 },
 "825623": {
 "S": [
@@ -4073,7 +4482,18 @@
 7.14
 ]
 ],
-"sapps": 23
+"sapps": 23,
+"team": "Philadelphia Union",
+"lw": {
+"Philadelphia Union": [
+5796.0,
+0.0
+],
+"Lyngby": [
+653.0,
+5.0
+]
+}
 },
 "1339609": {
 "S": [
@@ -4187,7 +4607,22 @@
 6.65
 ]
 ],
-"sapps": 2
+"sapps": 2,
+"team": "Crown Legacy FC",
+"lw": {
+"USA U20": [
+327.0,
+0.0
+],
+"Crown Legacy FC": [
+1361.0,
+6.5
+],
+"Charlotte FC": [
+41.0,
+0.0
+]
+}
 },
 "1440042": {
 "S": [
@@ -4301,7 +4736,18 @@
 6.75
 ]
 ],
-"sapps": 11
+"sapps": 11,
+"team": "Sporting Kansas City",
+"lw": {
+"Sporting Kansas City": [
+711.0,
+0.0
+],
+"Austin FC": [
+957.0,
+20.5
+]
+}
 },
 "1439800": {
 "S": [
@@ -4358,7 +4804,18 @@
 7.11
 ]
 ],
-"sapps": 3
+"sapps": 3,
+"team": "Derby County",
+"lw": {
+"Derby County": [
+1654.0,
+9.5
+],
+"Charlotte FC": [
+0.0,
+4.5
+]
+}
 },
 "1083292": {
 "S": [
@@ -4643,7 +5100,26 @@
 6.53
 ]
 ],
-"sapps": 23
+"sapps": 23,
+"team": "Nashville SC",
+"lw": {
+"Nashville SC": [
+5735.0,
+0.0
+],
+"Huntsville City FC": [
+135.0,
+0.0
+],
+"Tacoma Defiance": [
+0.0,
+3.0
+],
+"Seattle Sounders FC": [
+0.0,
+9.5
+]
+}
 },
 "1036401": {
 "S": [
@@ -4757,7 +5233,18 @@
 0
 ]
 ],
-"sapps": 17
+"sapps": 17,
+"team": "Legia Warszawa",
+"lw": {
+"Legia Warszawa": [
+4263.0,
+0.0
+],
+"Bayern München II": [
+1154.0,
+0.0
+]
+}
 },
 "1377897": {
 "S": [
@@ -4814,7 +5301,18 @@
 6.64
 ]
 ],
-"sapps": 10
+"sapps": 10,
+"team": "Middlesbrough",
+"lw": {
+"Middlesbrough": [
+36.0,
+0.0
+],
+"Hajduk Split": [
+3952.0,
+18.3
+]
+}
 },
 "1337962": {
 "S": [
@@ -5099,7 +5597,18 @@
 7.58
 ]
 ],
-"sapps": 25
+"sapps": 25,
+"team": "Middlesbrough",
+"lw": {
+"Middlesbrough": [
+5631.0,
+0.0
+],
+"Vancouver Whitecaps": [
+1478.0,
+23.0
+]
+}
 },
 "892816": {
 "S": [
@@ -5213,7 +5722,18 @@
 0
 ]
 ],
-"sapps": 21
+"sapps": 21,
+"team": "Seattle Sounders FC",
+"lw": {
+"Seattle Sounders FC": [
+4246.0,
+4.0
+],
+"Tacoma Defiance": [
+0.0,
+8.5
+]
+}
 },
 "1482266": {
 "S": [
@@ -5726,7 +6246,18 @@
 6.63
 ]
 ],
-"sapps": 25
+"sapps": 25,
+"team": "Milan",
+"lw": {
+"Milan": [
+5133.0,
+10.8
+],
+"Atalanta": [
+460.0,
+6.8
+]
+}
 },
 "533127": {
 "S": [
@@ -5840,7 +6371,30 @@
 7.13
 ]
 ],
-"sapps": 11
+"sapps": 11,
+"team": "Crystal Palace",
+"lw": {
+"Crystal Palace": [
+168.0,
+0.0
+],
+"Crystal Palace U21": [
+648.0,
+0.0
+],
+"MLS All-Stars": [
+81.0,
+0.0
+],
+"Real Salt Lake": [
+1777.0,
+8.3
+],
+"Real Monarchs SLC": [
+0.0,
+4.3
+]
+}
 },
 "848049": {
 "S": [
@@ -6239,7 +6793,18 @@
 7.22
 ]
 ],
-"sapps": 25
+"sapps": 25,
+"team": "Olympiacos",
+"lw": {
+"Olympiacos": [
+2577.0,
+0.0
+],
+"Chivas": [
+2277.0,
+9.8
+]
+}
 },
 "1170238": {
 "S": [
@@ -6296,7 +6861,18 @@
 7.03
 ]
 ],
-"sapps": 21
+"sapps": 21,
+"team": "Chivas",
+"lw": {
+"Chivas": [
+3873.0,
+4.3
+],
+"Chicago Fire FC": [
+0.0,
+8.8
+]
+}
 },
 "1112940": {
 "S": [
@@ -6581,7 +7157,18 @@
 7.17
 ]
 ],
-"sapps": 8
+"sapps": 8,
+"team": "Pumas",
+"lw": {
+"Pumas": [
+1740.0,
+4.3
+],
+"Anderlecht": [
+194.0,
+9.5
+]
+}
 },
 "664644": {
 "S": [
@@ -6923,7 +7510,18 @@
 6.54
 ]
 ],
-"sapps": 5
+"sapps": 5,
+"team": "West Ham United",
+"lw": {
+"West Ham United": [
+1095.0,
+7.8
+],
+"Fenerbahçe": [
+126.0,
+4.5
+]
+}
 },
 "1428481": {
 "S": [
@@ -7094,7 +7692,22 @@
 7.13
 ]
 ],
-"sapps": 21
+"sapps": 21,
+"team": "Atlas",
+"lw": {
+"Atlas": [
+2400.0,
+0.0
+],
+"Pachuca": [
+2675.0,
+6.8
+],
+"Liga MX All-Stars": [
+138.0,
+0.0
+]
+}
 },
 "1353113": {
 "S": [
@@ -7265,7 +7878,18 @@
 7.58
 ]
 ],
-"sapps": 18
+"sapps": 18,
+"team": "Inter Miami CF",
+"lw": {
+"Inter Miami CF": [
+5963.0,
+0.0
+],
+"Monterrey": [
+235.0,
+12.0
+]
+}
 },
 "1670377": {
 "S": [
@@ -7379,7 +8003,18 @@
 6.78
 ]
 ],
-"sapps": 14
+"sapps": 14,
+"team": "Tigres",
+"lw": {
+"Tigres": [
+1323.0,
+0.0
+],
+"Pumas": [
+956.0,
+8.5
+]
+}
 },
 "1926960": {
 "S": [
@@ -7431,7 +8066,18 @@
 6.48
 ]
 ],
-"sapps": 10
+"sapps": 10,
+"team": "Tigres",
+"lw": {
+"Tigres": [
+625.0,
+0.5
+],
+"Mexico U20": [
+1338.0,
+0.0
+]
+}
 },
 "521210": {
 "S": [
@@ -7488,7 +8134,18 @@
 7.38
 ]
 ],
-"sapps": 10
+"sapps": 10,
+"team": "LA Galaxy",
+"lw": {
+"LA Galaxy": [
+2013.0,
+0.0
+],
+"San Diego FC": [
+0.0,
+17.0
+]
+}
 },
 "1603101": {
 "S": [
@@ -7545,7 +8202,18 @@
 6.57
 ]
 ],
-"sapps": 19
+"sapps": 19,
+"team": "Chivas",
+"lw": {
+"Chivas": [
+2053.0,
+5.0
+],
+"Mexico U20": [
+1311.0,
+0.0
+]
+}
 },
 "1513010": {
 "S": [
@@ -8172,7 +8840,22 @@
 6.98
 ]
 ],
-"sapps": 13
+"sapps": 13,
+"team": "Chivas",
+"lw": {
+"Chivas": [
+1360.0,
+0.0
+],
+"Pumas": [
+1656.0,
+5.5
+],
+"Santos Laguna": [
+0.0,
+4.0
+]
+}
 },
 "1306870": {
 "S": [
@@ -8229,7 +8912,18 @@
 6.7
 ]
 ],
-"sapps": 18
+"sapps": 18,
+"team": "Red Bull New York",
+"lw": {
+"Red Bull New York": [
+4543.0,
+0.0
+],
+"Pumas": [
+175.0,
+9.5
+]
+}
 },
 "727586": {
 "S": [
@@ -8286,7 +8980,22 @@
 7.01
 ]
 ],
-"sapps": 14
+"sapps": 14,
+"team": "Atlas",
+"lw": {
+"Atlas": [
+2946.0,
+0.0
+],
+"PAOK Thessaloniki": [
+723.0,
+2.8
+],
+"Cruz Azul": [
+219.0,
+7.0
+]
+}
 },
 "324432": {
 "S": [
@@ -8390,7 +9099,18 @@
 6
 ]
 ],
-"sapps": 6
+"sapps": 6,
+"team": "Santos Laguna Under 21",
+"lw": {
+"Mexico U20": [
+1353.0,
+0.0
+],
+"Santos Laguna": [
+49.0,
+0.0
+]
+}
 },
 "1027447": {
 "S": [
@@ -8447,7 +9167,22 @@
 6.89
 ]
 ],
-"sapps": 1
+"sapps": 1,
+"team": "Monterrey",
+"lw": {
+"AFC Bournemouth": [
+132.0,
+3.3
+],
+"Celtic": [
+1102.0,
+0.0
+],
+"Las Palmas": [
+0.0,
+7.0
+]
+}
 },
 "720560": {
 "S": [
@@ -8561,7 +9296,18 @@
 7.5
 ]
 ],
-"sapps": 16
+"sapps": 16,
+"team": "Chivas",
+"lw": {
+"Chivas": [
+1065.0,
+0.0
+],
+"Tijuana": [
+1395.0,
+10.0
+]
+}
 },
 "924737": {
 "S": [
@@ -8789,7 +9535,22 @@
 6.72
 ]
 ],
-"sapps": 20
+"sapps": 20,
+"team": "Chivas",
+"lw": {
+"Chivas": [
+2472.0,
+0.5
+],
+"Liga MX All-Stars": [
+105.0,
+0.0
+],
+"Puebla": [
+949.0,
+7.3
+]
+}
 },
 "921174": {
 "S": [
@@ -9017,7 +9778,18 @@
 7.19
 ]
 ],
-"sapps": 5
+"sapps": 5,
+"team": "Atlético Madrid",
+"lw": {
+"Atlético Madrid": [
+1251.0,
+3.3
+],
+"Seattle Sounders FC": [
+0.0,
+10.3
+]
+}
 },
 "559986": {
 "S": [
@@ -9074,7 +9846,18 @@
 7.3
 ]
 ],
-"sapps": 22
+"sapps": 22,
+"team": "Monterrey",
+"lw": {
+"Monterrey": [
+4815.0,
+0.0
+],
+"AEK Athens": [
+1746.0,
+22.0
+]
+}
 },
 "1085776": {
 "S": [
@@ -9188,7 +9971,18 @@
 6.96
 ]
 ],
-"sapps": 9
+"sapps": 9,
+"team": "Wolverhampton Wanderers",
+"lw": {
+"Wolverhampton Wanderers": [
+1305.0,
+0.0
+],
+"Fulham": [
+1197.0,
+21.5
+]
+}
 },
 "1227878": {
 "S": [
@@ -9473,7 +10267,22 @@
 7.08
 ]
 ],
-"sapps": 10
+"sapps": 10,
+"team": "FC Porto",
+"lw": {
+"FC Porto": [
+894.0,
+0.0
+],
+"Milan": [
+269.0,
+9.3
+],
+"Feyenoord": [
+0.0,
+4.8
+]
+}
 },
 "1786010": {
 "S": [
@@ -9530,7 +10339,18 @@
 6.88
 ]
 ],
-"sapps": 25
+"sapps": 25,
+"team": "Chivas",
+"lw": {
+"Chivas": [
+4697.0,
+8.5
+],
+"Mexico U20": [
+984.0,
+0.0
+]
+}
 },
 "1128493": {
 "S": [
@@ -9685,7 +10505,18 @@
 7.42
 ]
 ],
-"sapps": 12
+"sapps": 12,
+"team": "Real Betis",
+"lw": {
+"Real Betis": [
+1895.0,
+3.3
+],
+"CF América": [
+270.0,
+7.0
+]
+}
 },
 "215428": {
 "S": [
@@ -9742,7 +10573,18 @@
 6.83
 ]
 ],
-"sapps": 18
+"sapps": 18,
+"team": "Chivas",
+"lw": {
+"Chivas": [
+3520.0,
+4.3
+],
+"Cruz Azul": [
+0.0,
+8.0
+]
+}
 },
 "772320": {
 "S": [
@@ -9970,7 +10812,18 @@
 6.72
 ]
 ],
-"sapps": 7
+"sapps": 7,
+"team": "Middlesbrough",
+"lw": {
+"Middlesbrough": [
+981.0,
+5.8
+],
+"Hull City": [
+0.0,
+10.8
+]
+}
 },
 "1359536": {
 "S": [
@@ -10027,7 +10880,18 @@
 7.02
 ]
 ],
-"sapps": 0
+"sapps": 0,
+"team": "Norwich City",
+"lw": {
+"Norwich City": [
+1463.0,
+0.0
+],
+"Vancouver Whitecaps": [
+0.0,
+15.3
+]
+}
 },
 "1055426": {
 "S": [
@@ -10312,7 +11176,22 @@
 6.33
 ]
 ],
-"sapps": 21
+"sapps": 21,
+"team": "Southampton",
+"lw": {
+"Southampton": [
+5407.0,
+5.5
+],
+"Feyenoord": [
+112.0,
+3.8
+],
+"Mallorca": [
+0.0,
+8.5
+]
+}
 },
 "1253827": {
 "S": [
@@ -10369,7 +11248,22 @@
 6.16
 ]
 ],
-"sapps": 6
+"sapps": 6,
+"team": "AFC Bournemouth",
+"lw": {
+"AFC Bournemouth": [
+348.0,
+5.3
+],
+"Preston North End": [
+1126.0,
+10.0
+],
+"Watford": [
+0.0,
+3.3
+]
+}
 },
 "1026105": {
 "S": [
@@ -10426,7 +11320,18 @@
 7.17
 ]
 ],
-"sapps": 17
+"sapps": 17,
+"team": "Inter Miami CF",
+"lw": {
+"Inter Miami CF": [
+6289.0,
+0.0
+],
+"Minnesota United": [
+0.0,
+19.5
+]
+}
 },
 "1338703": {
 "S": [
@@ -10483,7 +11388,14 @@
 6.52
 ]
 ],
-"sapps": 3
+"sapps": 3,
+"team": "AVS Futebol SAD",
+"lw": {
+"Toronto FC": [
+750.0,
+10.0
+]
+}
 },
 "847629": {
 "S": [
@@ -10540,7 +11452,18 @@
 6.83
 ]
 ],
-"sapps": 5
+"sapps": 5,
+"team": "Marseille",
+"lw": {
+"Marseille": [
+549.0,
+6.3
+],
+"Rangers": [
+0.0,
+3.0
+]
+}
 },
 "1458013": {
 "S": [
@@ -10597,7 +11520,22 @@
 6.45
 ]
 ],
-"sapps": 11
+"sapps": 11,
+"team": "United FC",
+"lw": {
+"United FC": [
+1677.0,
+0.0
+],
+"União de Leiria": [
+1016.0,
+8.0
+],
+"Vitória de Guimarães": [
+0.0,
+2.8
+]
+}
 },
 "857383": {
 "S": [
@@ -10654,7 +11592,22 @@
 6.86
 ]
 ],
-"sapps": 11
+"sapps": 11,
+"team": "Oțelul Galați",
+"lw": {
+"Oțelul Galați": [
+2544.0,
+0.0
+],
+"Arka Gdynia": [
+565.0,
+5.3
+],
+"Korona Kielce": [
+0.0,
+2.5
+]
+}
 },
 "759823": {
 "S": [
@@ -10711,7 +11664,18 @@
 6.04
 ]
 ],
-"sapps": 11
+"sapps": 11,
+"team": "Apollon Limassol",
+"lw": {
+"Apollon Limassol": [
+1206.0,
+0.0
+],
+"Sheffield Wednesday": [
+31.0,
+15.5
+]
+}
 },
 "1288119": {
 "S": [
@@ -10768,7 +11732,26 @@
 6.81
 ]
 ],
-"sapps": 0
+"sapps": 0,
+"team": "Sassuolo",
+"lw": {
+"Sassuolo": [
+1525.0,
+0.0
+],
+"Rennes": [
+0.0,
+3.3
+],
+"Marseille": [
+0.0,
+2.3
+],
+"Watford": [
+0.0,
+11.5
+]
+}
 },
 "1106866": {
 "S": [
@@ -10825,7 +11808,18 @@
 6.77
 ]
 ],
-"sapps": 15
+"sapps": 15,
+"team": "Toulouse",
+"lw": {
+"Toulouse": [
+3211.0,
+3.8
+],
+"Columbus Crew": [
+0.0,
+9.8
+]
+}
 },
 "1023943": {
 "S": [
@@ -10882,7 +11876,18 @@
 6.76
 ]
 ],
-"sapps": 17
+"sapps": 17,
+"team": "Los Angeles FC",
+"lw": {
+"Los Angeles FC": [
+2666.0,
+0.0
+],
+"Nashville SC": [
+0.0,
+14.5
+]
+}
 },
 "1082103": {
 "S": [
@@ -10939,7 +11944,22 @@
 6.86
 ]
 ],
-"sapps": 16
+"sapps": 16,
+"team": "Red Bull New York",
+"lw": {
+"Red Bull New York": [
+3202.0,
+0.0
+],
+"Charlotte FC": [
+0.0,
+14.5
+],
+"CF Montréal": [
+0.0,
+3.0
+]
+}
 },
 "878311": {
 "S": [
@@ -11053,7 +12073,22 @@
 6.83
 ]
 ],
-"sapps": 11
+"sapps": 11,
+"team": "Motherwell",
+"lw": {
+"Motherwell": [
+1890.0,
+0.0
+],
+"Swindon Town": [
+1193.0,
+8.8
+],
+"Crewe Alexandra": [
+0.0,
+9.5
+]
+}
 },
 "1649302": {
 "S": [
@@ -11110,7 +12145,18 @@
 6.38
 ]
 ],
-"sapps": 3
+"sapps": 3,
+"team": "Atlanta United 2",
+"lw": {
+"Atlanta United": [
+540.0,
+4.5
+],
+"Atlanta United 2": [
+720.0,
+5.0
+]
+}
 },
 "1082106": {
 "S": [
@@ -11167,7 +12213,26 @@
 6.8
 ]
 ],
-"sapps": 11
+"sapps": 11,
+"team": "Bolton Wanderers",
+"lw": {
+"Bolton Wanderers": [
+393.0,
+0.0
+],
+"Austin FC": [
+888.0,
+0.0
+],
+"Vancouver Whitecaps": [
+0.0,
+10.0
+],
+"Ulm": [
+0.0,
+1.5
+]
+}
 },
 "1610145": {
 "S": [
@@ -11281,7 +12346,22 @@
 6.78
 ]
 ],
-"sapps": 20
+"sapps": 20,
+"team": "Portland Timbers",
+"lw": {
+"Portland Timbers": [
+2994.0,
+0.0
+],
+"Chicago Fire FC": [
+2983.0,
+4.5
+],
+"CF Montréal": [
+0.0,
+12.0
+]
+}
 },
 "939569": {
 "S": [
@@ -11338,7 +12418,22 @@
 7.37
 ]
 ],
-"sapps": 22
+"sapps": 22,
+"team": "Atlético Madrid",
+"lw": {
+"Atlético Madrid": [
+2460.0,
+0.0
+],
+"Juventus": [
+1750.0,
+11.5
+],
+"Lille": [
+0.0,
+12.3
+]
+}
 },
 "432605": {
 "S": [
@@ -11452,7 +12547,18 @@
 6.75
 ]
 ],
-"sapps": 13
+"sapps": 13,
+"team": "FC Dallas",
+"lw": {
+"FC Dallas": [
+3633.0,
+0.0
+],
+"CF Montréal": [
+0.0,
+14.0
+]
+}
 },
 "1283073": {
 "S": [
@@ -11509,7 +12615,22 @@
 6.38
 ]
 ],
-"sapps": 18
+"sapps": 18,
+"team": "Eldense",
+"lw": {
+"Eldense": [
+4557.0,
+0.0
+],
+"Sporting Gijón": [
+974.0,
+9.0
+],
+"Espanyol": [
+0.0,
+2.0
+]
+}
 },
 "1027412": {
 "S": [
@@ -11623,7 +12744,18 @@
 6.58
 ]
 ],
-"sapps": 11
+"sapps": 11,
+"team": "Colorado Rapids",
+"lw": {
+"Colorado Rapids": [
+2469.0,
+0.0
+],
+"Toronto FC": [
+135.0,
+14.5
+]
+}
 },
 "1338278": {
 "S": [
@@ -11680,7 +12812,18 @@
 0
 ]
 ],
-"sapps": 1
+"sapps": 1,
+"team": "Vancouver Whitecaps",
+"lw": {
+"Vancouver Whitecaps": [
+81.0,
+0.0
+],
+"RWDM Brussels": [
+262.0,
+7.5
+]
+}
 },
 "1346870": {
 "S": [
@@ -11737,7 +12880,18 @@
 6.92
 ]
 ],
-"sapps": 0
+"sapps": 0,
+"team": "St. Louis City",
+"lw": {
+"St. Louis City": [
+0.0,
+12.0
+],
+"St. Louis City 2": [
+450.0,
+0.5
+]
+}
 },
 "1504606": {
 "S": [
@@ -11794,7 +12948,18 @@
 6.81
 ]
 ],
-"sapps": 4
+"sapps": 4,
+"team": "Toronto FC II",
+"lw": {
+"Toronto FC": [
+193.0,
+7.5
+],
+"Toronto FC II": [
+720.0,
+1.5
+]
+}
 },
 "759507": {
 "S": [
@@ -11908,7 +13073,18 @@
 6.71
 ]
 ],
-"sapps": 27
+"sapps": 27,
+"team": "Birmingham City",
+"lw": {
+"Birmingham City": [
+4233.0,
+0.0
+],
+"Hull City": [
+3049.0,
+12.5
+]
+}
 },
 "1399943": {
 "S": [
@@ -11965,7 +13141,22 @@
 6.63
 ]
 ],
-"sapps": 11
+"sapps": 11,
+"team": "Real Salt Lake",
+"lw": {
+"Real Salt Lake": [
+2313.0,
+0.0
+],
+"Fulham": [
+201.0,
+0.0
+],
+"FCV Dender EH": [
+667.0,
+15.0
+]
+}
 },
 "1037553": {
 "S": [
@@ -12131,7 +13322,18 @@
 6.62
 ]
 ],
-"sapps": 6
+"sapps": 6,
+"team": "Toronto FC",
+"lw": {
+"Toronto FC": [
+696.0,
+4.5
+],
+"Toronto FC II": [
+360.0,
+9.5
+]
+}
 },
 "1186513": {
 "S": [
@@ -12245,7 +13447,22 @@
 0
 ]
 ],
-"sapps": 17
+"sapps": 17,
+"team": "Los Angeles FC II",
+"lw": {
+"Los Angeles FC II": [
+2568.0,
+8.5
+],
+"Los Angeles FC": [
+12.0,
+0.0
+],
+"Canada U20": [
+1194.0,
+0.0
+]
+}
 },
 "632748": {
 "S": [
@@ -12302,7 +13519,18 @@
 6.75
 ]
 ],
-"sapps": 9
+"sapps": 9,
+"team": "Sacramento Republic FC",
+"lw": {
+"Sacramento Republic FC": [
+2980.0,
+0.0
+],
+"San Jose Earthquakes": [
+0.0,
+15.0
+]
+}
 },
 "943428": {
 "S": [
@@ -12587,7 +13815,22 @@
 6.68
 ]
 ],
-"sapps": 0
+"sapps": 0,
+"team": "Nice",
+"lw": {
+"Nice": [
+0.0,
+8.8
+],
+"Colorado Rapids 2": [
+0.0,
+1.0
+],
+"Colorado Rapids": [
+0.0,
+3.5
+]
+}
 },
 "1216798": {
 "S": [
@@ -12644,7 +13887,22 @@
 6.72
 ]
 ],
-"sapps": 15
+"sapps": 15,
+"team": "Villarreal",
+"lw": {
+"Villarreal": [
+1662.0,
+0.0
+],
+"Anderlecht": [
+2397.0,
+11.3
+],
+"CF Montréal": [
+0.0,
+4.5
+]
+}
 },
 "1494508": {
 "S": [
@@ -12701,7 +13959,18 @@
 6.8
 ]
 ],
-"sapps": 18
+"sapps": 18,
+"team": "Toulouse",
+"lw": {
+"Toulouse": [
+2619.0,
+0.0
+],
+"Hajduk Split": [
+2567.0,
+16.8
+]
+}
 },
 "1541405": {
 "S": [
@@ -12815,7 +14084,26 @@
 7.07
 ]
 ],
-"sapps": 21
+"sapps": 21,
+"team": "Dundee FC",
+"lw": {
+"Dundee FC": [
+5703.0,
+0.0
+],
+"Barnsley": [
+1980.0,
+5.5
+],
+"Huddersfield Town": [
+0.0,
+3.0
+],
+"AFC Wimbledon": [
+0.0,
+13.5
+]
+}
 },
 "1252132": {
 "S": [
@@ -12872,7 +14160,18 @@
 7.16
 ]
 ],
-"sapps": 9
+"sapps": 9,
+"team": "Brighton & Hove Albion",
+"lw": {
+"Brighton & Hove Albion": [
+288.0,
+0.0
+],
+"Union St.Gilloise": [
+1256.0,
+19.5
+]
+}
 },
 "664764": {
 "S": [
@@ -12929,7 +14228,18 @@
 6.94
 ]
 ],
-"sapps": 1
+"sapps": 1,
+"team": "Toronto FC",
+"lw": {
+"Toronto FC": [
+798.0,
+0.0
+],
+"Red Bull New York": [
+0.0,
+14.5
+]
+}
 },
 "1082109": {
 "S": [
@@ -13043,7 +14353,22 @@
 6.12
 ]
 ],
-"sapps": 24
+"sapps": 24,
+"team": "Vancouver Whitecaps",
+"lw": {
+"Vancouver Whitecaps": [
+2675.0,
+6.0
+],
+"Tunisia": [
+272.0,
+0.0
+],
+"Vancouver Whitecaps 2": [
+154.0,
+9.0
+]
+}
 },
 "729506": {
 "S": [
@@ -13271,7 +14596,18 @@
 6.21
 ]
 ],
-"sapps": 4
+"sapps": 4,
+"team": "Pumas",
+"lw": {
+"Pumas": [
+39.0,
+3.0
+],
+"Atlético Ottawa": [
+294.0,
+0.0
+]
+}
 },
 "951247": {
 "S": [
@@ -13328,7 +14664,18 @@
 0
 ]
 ],
-"sapps": 12
+"sapps": 12,
+"team": "SGV Heilbronn-Freiberg",
+"lw": {
+"SGV Heilbronn-Freiberg": [
+3240.0,
+0.0
+],
+"Eupen": [
+424.0,
+7.3
+]
+}
 },
 "1660444": {
 "S": [
@@ -13499,7 +14846,22 @@
 6.43
 ]
 ],
-"sapps": 19
+"sapps": 19,
+"team": "Swansea City",
+"lw": {
+"Swansea City": [
+3480.0,
+0.0
+],
+"FC Porto": [
+37.0,
+15.3
+],
+"Los Angeles FC": [
+750.0,
+0.0
+]
+}
 },
 "1026135": {
 "S": [
@@ -13613,7 +14975,18 @@
 7.22
 ]
 ],
-"sapps": 19
+"sapps": 19,
+"team": "Villarreal",
+"lw": {
+"Villarreal": [
+3330.0,
+9.3
+],
+"Minnesota United": [
+0.0,
+7.3
+]
+}
 },
 "942893": {
 "S": [
@@ -13670,7 +15043,22 @@
 6.4
 ]
 ],
-"sapps": 15
+"sapps": 15,
+"team": "Bolton Wanderers",
+"lw": {
+"Bolton Wanderers": [
+1737.0,
+0.0
+],
+"Auxerre": [
+57.0,
+7.5
+],
+"Lausanne": [
+389.0,
+7.8
+]
+}
 },
 "1031221": {
 "S": [
@@ -13727,7 +15115,18 @@
 6.75
 ]
 ],
-"sapps": 1
+"sapps": 1,
+"team": "Los Angeles FC",
+"lw": {
+"Los Angeles FC": [
+570.0,
+2.0
+],
+"Los Angeles FC II": [
+90.0,
+3.0
+]
+}
 },
 "1499811": {
 "S": [
@@ -13784,7 +15183,18 @@
 0
 ]
 ],
-"sapps": 7
+"sapps": 7,
+"team": "IFK Göteborg",
+"lw": {
+"IFK Göteborg": [
+702.0,
+0.0
+],
+"HFX Wanderers FC": [
+0.0,
+5.8
+]
+}
 },
 "815080": {
 "S": [
@@ -13836,7 +15246,14 @@
 6.07
 ]
 ],
-"sapps": 0
+"sapps": 0,
+"team": "Brighton & Hove Albion U21",
+"lw": {
+"Crawley Town": [
+0.0,
+1.3
+]
+}
 },
 "1268808": {
 "S": [
@@ -14009,5 +15426,6 @@
 ],
 "sapps": 13
 }
-}
+},
+"lw_pulled": "2026-12-30"
 }

@@ -624,6 +624,336 @@
    "opta": 84.4,
    "opta_name": "Wolves",
    "rank": 156
+  },
+  "Hajduk Split": {
+   "opta": 81.5,
+   "former": true,
+   "opta_name": "Hajduk"
+  },
+  "Hull": {
+   "opta": 90.4,
+   "former": true,
+   "opta_name": "Hull"
+  },
+  "San Diego FC": {
+   "opta": 79.9,
+   "former": true,
+   "opta_name": "San Diego"
+  },
+  "Anderlecht": {
+   "opta": 87.3,
+   "former": true,
+   "opta_name": "Anderlecht"
+  },
+  "AEK Athens": {
+   "opta": 87.4,
+   "former": true,
+   "opta_name": "AEK Athens"
+  },
+  "Austin FC": {
+   "opta": 77.3,
+   "former": true,
+   "opta_name": "Austin"
+  },
+  "Westerlo": {
+   "opta": 81.7,
+   "former": true,
+   "opta_name": "Westerlo"
+  },
+  "Union SG": {
+   "opta": 93.0,
+   "former": true,
+   "opta_name": "R. Union SG"
+  },
+  "Albacete": {
+   "opta": 80.1,
+   "former": true,
+   "opta_name": "Albacete"
+  },
+  "Barnsley": {
+   "opta": 70.6,
+   "former": true,
+   "opta_name": "Barnsley"
+  },
+  "Köln": {
+   "opta": 85.5,
+   "former": true,
+   "opta_name": "Köln"
+  },
+  "St. Pauli": {
+   "opta": 78.9,
+   "former": true,
+   "opta_name": "St. Pauli"
+  },
+  "Swindon": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Dender": {
+   "opta": 76.8,
+   "former": true,
+   "opta_name": "Dender"
+  },
+  "PAOK": {
+   "opta": 84.6,
+   "former": true,
+   "opta_name": "PAOK"
+  },
+  "Sporting Gijón": {
+   "opta": 81.2,
+   "former": true,
+   "opta_name": "Gijón"
+  },
+  "União de Leiria": {
+   "opta": 75.1,
+   "former": true,
+   "opta_name": "União Leiria"
+  },
+  "Eupen": {
+   "opta": 72.9,
+   "former": true,
+   "opta_name": "Eupen"
+  },
+  "Puebla": {
+   "opta": 76.2,
+   "former": true,
+   "opta_name": "Puebla"
+  },
+  "Watford": {
+   "opta": 76.8,
+   "former": true,
+   "opta_name": "Watford"
+  },
+  "Dortmund": {
+   "opta": 92.9,
+   "former": true,
+   "opta_name": "Dortmund"
+  },
+  "Sheffield Wednesday": {
+   "opta": 72.0,
+   "former": true,
+   "estimate": true
+  },
+  "Bayern II": {
+   "opta": 70.0,
+   "former": true,
+   "estimate": true
+  },
+  "Leyton Orient": {
+   "opta": 72.4,
+   "former": true,
+   "opta_name": "L Orient"
+  },
+  "New York Red Bulls II": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Chelsea U21": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Houston Dynamo": {
+   "opta": 79.7,
+   "former": true,
+   "opta_name": "Houston"
+  },
+  "AFC Wimbledon": {
+   "opta": 69.3,
+   "former": true,
+   "opta_name": "Wimbledon"
+  },
+  "Oberhausen": {
+   "opta": 71.4,
+   "former": true,
+   "opta_name": "RW Oberhausen"
+  },
+  "Hamburg": {
+   "opta": 84.1,
+   "former": true,
+   "opta_name": "Hamburg"
+  },
+  "Lausanne": {
+   "opta": 75.7,
+   "former": true,
+   "opta_name": "Lausanne"
+  },
+  "Atalanta": {
+   "opta": 89.0,
+   "former": true,
+   "opta_name": "Atalanta"
+  },
+  "Arka Gdynia": {
+   "opta": 70.3,
+   "former": true,
+   "opta_name": "Arka"
+  },
+  "Lille": {
+   "opta": 88.5,
+   "former": true,
+   "opta_name": "Lille"
+  },
+  "Atlanta United": {
+   "opta": 77.9,
+   "former": true,
+   "opta_name": "Atlanta United"
+  },
+  "Tacoma Defiance": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Whitecaps 2": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "RWDM Brussels": {
+   "opta": 72.0,
+   "former": true,
+   "estimate": true
+  },
+  "Feyenoord": {
+   "opta": 84.5,
+   "former": true,
+   "opta_name": "Feyenoord"
+  },
+  "Crewe": {
+   "opta": 68.1,
+   "former": true,
+   "opta_name": "Crewe"
+  },
+  "Palermo": {
+   "opta": 82.5,
+   "former": true,
+   "opta_name": "Palermo"
+  },
+  "Crystal Palace U21": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Mallorca": {
+   "opta": 82.6,
+   "former": true,
+   "opta_name": "Mallorca"
+  },
+  "Auxerre": {
+   "opta": 82.7,
+   "former": true,
+   "opta_name": "Auxerre"
+  },
+  "Las Palmas": {
+   "opta": 80.6,
+   "former": true,
+   "opta_name": "Las Palmas"
+  },
+  "St. Louis City 2": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Fenerbahçe": {
+   "opta": 89.5,
+   "former": true,
+   "opta_name": "Fenerbahçe"
+  },
+  "HFX Wanderers": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Wolfsburg": {
+   "opta": 81.4,
+   "former": true,
+   "opta_name": "Wolfsburg"
+  },
+  "Heidenheim": {
+   "opta": 79.3,
+   "former": true,
+   "opta_name": "Heidenheim"
+  },
+  "Real Monarchs": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Rangers": {
+   "opta": 85.0,
+   "former": true,
+   "estimate": true
+  },
+  "Huddersfield": {
+   "opta": 78.0,
+   "former": true,
+   "opta_name": "Huddersfield"
+  },
+  "Vitória SC": {
+   "opta": 81.2,
+   "former": true,
+   "opta_name": "Vitória SC"
+  },
+  "Korona Kielce": {
+   "opta": 72.0,
+   "former": true,
+   "estimate": true
+  },
+  "Rhode Island FC": {
+   "opta": 69.2,
+   "former": true,
+   "opta_name": "Rhode Island"
+  },
+  "Chelsea U19": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Huntsville City": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Hoffenheim": {
+   "opta": 89.4,
+   "former": true,
+   "opta_name": "Hoffenheim"
+  },
+  "Espanyol": {
+   "opta": 86.3,
+   "former": true,
+   "opta_name": "Espanyol"
+  },
+  "Hoffenheim II": {
+   "opta": 72.3,
+   "former": true,
+   "opta_name": "Hoffenheim II"
+  },
+  "Ulm": {
+   "opta": 72.0,
+   "former": true,
+   "estimate": true
+  },
+  "Crawley": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Ventura County": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Dortmund U19": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
+  },
+  "Colorado Rapids 2": {
+   "opta": 66.0,
+   "former": true,
+   "estimate": true
   }
  }
 }

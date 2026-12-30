@@ -13,14 +13,17 @@ VAL = load('values.json')['players'] if os.path.exists(os.path.join(HERE, 'value
 LG = {'PL': (1.0, 18), 'SA': (.92, 16), 'LL': (.92, 17), 'BL': (.92, 15), 'L1': (.85, 16), 'ER': (.68, 17), 'CH': (.55, 23),
       'MX': (.58, 17), 'SP': (.55, 15), 'ML': (.52, 20), 'RU': (.52, 18), 'SC': (.45, 18), 'DK': (.50, 18), 'GR': (.55, 15), 'PT': (.68, 15),
       'BE': (.62, 19), 'G2': (.55, 17), 'E2': (.55, 19), 'AT': (.48, 17), 'PO': (.48, 18), 'SE': (.42, 15), 'NO': (.42, 15), 'N2': (.40, 19),
-      'E3': (.40, 22), 'RO': (.40, 20), 'CY': (.38, 15), 'AE': (.30, 10), 'US': (.28, 14), 'CP': (.25, 14), 'NP': (.22, 12), 'RG': (.22, 18), 'YT': (.15, 15)}
+      'E3': (.40, 22), 'RO': (.40, 20), 'CY': (.38, 15), 'AE': (.30, 10), 'US': (.28, 14), 'CP': (.25, 14), 'NP': (.22, 12), 'RG': (.22, 18), 'YT': (.15, 15),
+      # leagues that only appear as a player's former club
+      'TR': (.62, 17), 'I2': (.55, 18), 'SW': (.45, 18), 'HR': (.40, 18), 'P2': (.38, 15), 'G3': (.38, 19), 'B2': (.35, 17), 'E4': (.30, 22)}
 LEAGUE_NAME = {'PL': 'Premier League', 'SA': 'Serie A', 'LL': 'LaLiga', 'BL': 'Bundesliga', 'L1': 'Ligue 1', 'ER': 'Eredivisie',
                'CH': 'Championship', 'MX': 'Liga MX', 'SP': 'Saudi Pro League', 'ML': 'MLS', 'RU': 'Russian Premier League',
                'SC': 'Scottish Premiership', 'DK': 'Danish Superliga', 'GR': 'Greek Super League', 'PT': 'Primeira Liga',
                'BE': 'Belgian Pro League', 'G2': '2. Bundesliga', 'E2': 'LaLiga 2', 'AT': 'Austrian Bundesliga', 'PO': 'Ekstraklasa',
                'SE': 'Allsvenskan', 'NO': 'Eliteserien', 'N2': 'Eerste Divisie', 'E3': 'League One', 'RO': 'Romanian Liga I',
                'CY': 'Cypriot First Division', 'AE': 'UAE Pro League', 'US': 'USL Championship', 'CP': 'Canadian Premier League',
-               'NP': 'MLS Next Pro', 'RG': 'Regionalliga', 'YT': 'Youth league'}
+               'NP': 'MLS Next Pro', 'RG': 'Regionalliga', 'YT': 'Youth league', 'TR': 'Süper Lig', 'I2': 'Serie B', 'SW': 'Swiss Super League',
+               'HR': 'Croatian HNL', 'P2': 'Liga Portugal 2', 'G3': '3. Liga', 'B2': 'Belgian second division', 'E4': 'League Two'}
 ADJ = {'C': .06, 'B': .01, 'M': -.04, 'A': -.01, 'G': .14}   # from the pool: 7.09 (outfield average, 12-month rating, 900+ minutes) minus each group's average. Recompute when the pool changes a lot.
 POS = {'C': 'Centre back', 'B': 'Fullback', 'M': 'Midfielder', 'A': 'Attacker', 'G': 'Goalkeeper'}
 CAPT = {'Tyler Adams', 'Edson Álvarez', 'Alphonso Davies'}
@@ -51,6 +54,8 @@ LG_BY_NAME = {v: k for k, v in LEAGUE_NAME.items()}
 LG_BY_NAME.update({'LaLiga2': 'E2', 'Super League': 'GR', 'Superligaen': 'DK', 'Liga I': 'RO', 'Premiership': 'SC', 'Liga Portugal': 'PT', 'First Division A': 'BE'})
 TEAMS = load('teams.json'); CLUBS = load('clubs.json')['clubs']
 UNKNOWN = set()
+import re
+NOT_A_CLUB = re.compile(r'All-Stars|^(USA|Mexico|Canada|United States)( U\d+)?$|^Tunisia$')
 
 
 def team_level(team, lg_name):
@@ -65,11 +70,15 @@ def team_level(team, lg_name):
 def earned_level(f, L, team_now):
     """Ratings are valued at the clubs where they were earned. Returns the blended level and the share of the weight earned elsewhere.
     Weights match the rating window: this season 3x, the rest of the last 12 months 1x, the year before 0.5x."""
-    by = f.get('by')
-    if not by: return L, 0, ''
-    w = {}
-    for t, v in by.items(): w[t] = (3 * v[0] + v[2], v[4])
-    ht = f.get('ht') or []
+    by = f.get('by'); w = {}
+    if 'lw' in f:      # weights worked out in the browser: [match-minute weight, older-season appearance weight]
+        mpa = min(90, f['S'][0] / f['sapps']) if f.get('sapps', 0) >= 5 else 75
+        for t, v in f['lw'].items(): w[t] = (v[0] + v[1] * mpa, '')
+    elif not by: return L, 0, ''
+    else:
+        for t, v in by.items(): w[t] = (3 * v[0] + v[2], v[4])
+    w = {t: v for t, v in w.items() if not NOT_A_CLUB.search(t)}     # youth national teams and all-star games are not a club level
+    ht = (f.get('ht') or []) if 'lw' not in f else []
     if ht:
         mpa = min(90, f['S'][0] / f['sapps']) if f.get('sapps', 0) >= 5 else 75
         split = '/' in ht[0][0]; names = []

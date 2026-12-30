@@ -45,6 +45,9 @@ def parts(p):
     plural = lambda n, w: '%d %s%s' % (n, w, '' if n == 1 else 's')
     if p['year_mins'] or p.get('older_mins'):
         q = '%.2f average rating, weighted to recent matches. %s, %s.' % (p['rating'], E(p['club']), E(p['league']))
+        if p.get('earned_at') and p.get('away', 0) >= .5:
+            q = '%.2f average rating, weighted to recent matches. Mostly earned at %s, so it is valued at that level.' % (p['rating'], E(p['earned_at']))
+        elif p.get('away', 0) >= .25: q += ' Part of it was earned at a previous club and is valued at that level.'
         if p.get('club_rank'): q += ' Club ranked %s in the world.' % ordinal(p['club_rank'])
     else:
         q = 'No club matches in the last two years.'
