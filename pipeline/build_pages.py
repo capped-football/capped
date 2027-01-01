@@ -78,12 +78,13 @@ def parts(p):
 
 def compare(p, P):
     """His position across all three countries: the top eight, plus him if he is outside it."""
-    grp = [q for q in P if q['grp'] == p['grp']]
+    # Ranked on the region score: country points weighed by national team strength, so the three countries compare fairly.
+    grp = sorted([q for q in P if q['grp'] == p['grp']], key=lambda q: -q.get('reg', q['score']))
     show = grp[:8] if p in grp[:8] else grp[:7] + [p]
     hv = any(q.get('value') for q in P)   # the value column appears once market values have been pulled
-    head = '<div class="ct hd2"><span>#</span><span></span><span>Player</span><span class="c1">Club</span><span class="c2">Rating</span><span class="c2">Value</span><span class="c2">Club</span><span class="c2">Country</span><span>Score</span></div>'
+    head = '<div class="ct hd2"><span>#</span><span></span><span>Player</span><span class="c1">Club</span><span class="c2">Rating</span><span class="c2">Value</span><span class="c2">Club</span><span class="c2">Country</span><span>Region</span></div>'
     body = ''.join('<a class="ct%s" href="/players/%s/"><span class="rk">%d</span><span class="ps">%s</span><span class="nm">%s</span><span class="c1 mt">%s</span><span class="c2">%s</span><span class="c2 vl">%s</span><span class="c2">%.0f</span><span class="c2">%.0f</span><span class="sc">%d</span></a>'
-                   % (' me' if q is p else '', q['slug'], grp.index(q) + 1, q['nat'], E(q['name']), E(q['club']), '%.2f' % q['rating'] if q['rating'] else '', eur(q.get('value')), q['clubpts'], q['countrypts'], round(q['score'])) for q in show)
+                   % (' me' if q is p else '', q['slug'], grp.index(q) + 1, q['nat'], E(q['name']), E(q['club']), '%.2f' % q['rating'] if q['rating'] else '', eur(q.get('value')), q['clubpts'], q.get('reg', q['score']) - q['clubpts'], round(q.get('reg', q['score']))) for q in show)
     if not hv:
         import re
         head = head.replace('<span class="c2">Value</span>', ''); body = body.replace('<span class="c2 vl">', '<span class="c2 vl" hidden>').replace('class="ct', 'class="ct nv'); head = head.replace('class="ct', 'class="ct nv')

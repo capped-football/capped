@@ -48,7 +48,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const NATS=['USA','MEX','CAN'],NAT={USA:'United States',MEX:'Mexico',CAN:'Canada'};
 const GROUPS=[['','All'],['G','GK'],['C','CB'],['B','FB'],['M','MID'],['A','ATT']];
 const PARTS=[['Club',null,'clubpts',60],['Performance','quality','',40],['Playing time','role','',15],['Recent form','form','',5],['Country',null,'countrypts',40],['Performance','natperf','',30],['Call-ups','standing','',8],['Captain','cap','',2]];
-let P=[],slot=0,grp='',nat='USA',moved=false;const depth={USA:10,MEX:10,CAN:10,REG:25};
+let P=[],NT={},slot=0,grp='',nat='USA',moved=false;const depth={USA:10,MEX:10,CAN:10,REG:25};
 const fmt=n=>Math.round(n);
 const pool=n=>P.filter(p=>(!n||p.nat===n)&&(!grp||p.grp===grp));
 
@@ -73,12 +73,13 @@ function row(p,rank,region,hi){
   const b=el('button','row'+(hi?' top':''));
   const up=p.prank?p.prank-p.rank:0,mv=!grp&&!region&&up?`<span class="mv">${up>0?'\u2191':'\u2193'}${Math.abs(up)}</span> `:'';
   b.setAttribute('aria-expanded','false');
-  b.innerHTML=`<span class="rk">${rank}</span>${region?`<span>${p.nat}</span>`:''}<span class="ps">${esc(p.ps)}</span><span class="nm">${esc(p.name)}</span><span class="mt">${mv}${esc(p.club)}</span><span class="sc">${fmt(p.score)}</span>`;
+  b.innerHTML=`<span class="rk">${rank}</span>${region?`<span>${p.nat}</span>`:''}<span class="ps">${esc(p.ps)}</span><span class="nm">${esc(p.name)}</span><span class="mt">${mv}${esc(p.club)}</span><span class="sc">${fmt(region?p.reg:p.score)}</span>`;
   b.onclick=()=>{
     const open=b.getAttribute('aria-expanded')==='true';
     b.setAttribute('aria-expanded',String(!open));
     if(open){li.querySelector('.note').remove();return}
-    const n=el('div','note',facts(p)+parts(p));
+    const f=NT[p.nat]?NT[p.nat].factor:1;
+    const n=el('div','note',facts(p)+(region&&f<1?`<p>Country points count at ${Math.round(f*100)}% on this list, for the strength of the national team. Index score ${fmt(p.score)}.</p>`:'')+parts(p));
     const pg=el('a','cmp','Player page');pg.href='/players/'+p.slug+'/';pg.style.marginRight='18px';n.append(pg);
     const c=el('button','cmp','Compare');
     c.onclick=()=>{setCompare(slot,p.name);slot=1-slot;$('#compare').scrollIntoView({behavior:'smooth'})};
@@ -105,7 +106,7 @@ function draw(){
     d.append(h,el('ol'),el('button','more'));box.append(d);
   }
   for(const d of box.children){const n=d.dataset.nat;d.classList.toggle('on',n===nat);list($('ol',d),$('.more',d),pool(n),n,10,50)}
-  list($('#reglist'),$('#regmore'),pool(''),'REG',25,100);
+  list($('#reglist'),$('#regmore'),pool('').slice().sort((a,b)=>b.reg-a.reg),'REG',25,100);
 }
 function bars(){
   const mk=(host,items,get,set)=>{host.replaceChildren(...items.map(([v,label])=>{const b=el('button',null,label);b.setAttribute('aria-pressed',String(get()===v));b.onclick=()=>{set(v);bars();draw()};return b}))};
@@ -116,7 +117,11 @@ function setCompare(i,name){document.querySelectorAll('#vs select')[i].value=nam
 function drawCompare(i){
   const side=document.querySelectorAll('#vs .side')[i];
   const p=P.find(x=>x.name===$('select',side).value);
-  $('.out',side).innerHTML=`<div class="tot"><b>${fmt(p.score)}</b><span>${p.nat} ${esc(p.ps)} ${esc(p.club)}</span></div>${parts(p)}`;
+  // Two players from different countries are compared on the region score, which weighs country points by national team strength.
+  const sel=[...document.querySelectorAll('#vs select')].map(s=>P.find(x=>x.name===s.value)),cross=sel[0]&&sel[1]&&sel[0].nat!==sel[1].nat;
+  const adj=cross&&p.reg!==p.score?`<p>Index score ${fmt(p.score)}. Country points count at ${Math.round(NT[p.nat].factor*100)}% against another country.</p>`:'';
+  $('.out',side).innerHTML=`<div class="tot"><b>${fmt(cross?p.reg:p.score)}</b><span>${p.nat} ${esc(p.ps)} ${esc(p.club)}</span></div>${adj}${parts(p)}`;
+  if(!drawCompare.busy){drawCompare.busy=1;drawCompare(1-i);drawCompare.busy=0}
 }
 function compare(){
   const opts=NATS.map(n=>`<optgroup label="${NAT[n]}">`+P.filter(p=>p.nat===n).map(p=>`<option>${esc(p.name)}</option>`).join('')+'</optgroup>').join('');
@@ -127,7 +132,7 @@ function compare(){
   drawCompare(0);drawCompare(1);
 }
 fetch('data.json').then(r=>r.json()).then(d=>{
-  P=d.players.sort((a,b)=>b.score-a.score);moved=!!d.prev_date;
+  P=d.players.sort((a,b)=>b.score-a.score);moved=!!d.prev_date;NT=d.nt||{};
   const dt=new Date(d.updated+'T12:00:00'),wide=matchMedia('(min-width:760px)').matches;
   $('#date').textContent=dt.toLocaleDateString('en-GB',wide?{weekday:'long',day:'numeric',month:'long',year:'numeric'}:{weekday:'short',day:'numeric',month:'short',year:'numeric'}).replace(/,/g,'');
   bars();draw();compare();

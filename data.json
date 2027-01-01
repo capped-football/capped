@@ -1,6 +1,20 @@
 {
 "updated": "2026-12-28",
 "opta_updated": "2026-12-28",
+"nt": {
+"MEX": {
+"elo": 1842,
+"factor": 1.0
+},
+"USA": {
+"elo": 1816,
+"factor": 0.94
+},
+"CAN": {
+"elo": 1762,
+"factor": 0.82
+}
+},
 "prev_date": null,
 "players": [
 {
@@ -50,6 +64,7 @@
 "mins": 1554,
 "wc_min": 373,
 "wc_rating": 7.65,
+"reg": 68.1,
 "rank": 1
 },
 {
@@ -99,6 +114,7 @@
 "mins": 1128,
 "wc_min": 356,
 "wc_rating": 7.9,
+"reg": 62.8,
 "rank": 2
 },
 {
@@ -148,6 +164,7 @@
 "mins": 1170,
 "wc_min": 224,
 "wc_rating": 6.82,
+"reg": 63.3,
 "rank": 3
 },
 {
@@ -197,6 +214,7 @@
 "mins": 1714,
 "wc_min": 342,
 "wc_rating": 7.16,
+"reg": 57.3,
 "rank": 4
 },
 {
@@ -246,6 +264,7 @@
 "mins": 1601,
 "wc_min": 444,
 "wc_rating": 7.2,
+"reg": 57.2,
 "rank": 5
 },
 {
@@ -295,6 +314,7 @@
 "mins": 1093,
 "wc_min": 15,
 "wc_rating": 6.4,
+"reg": 55.2,
 "rank": 1
 },
 {
@@ -344,6 +364,7 @@
 "mins": 1986,
 "wc_min": 414,
 "wc_rating": 7.82,
+"reg": 57.4,
 "rank": 1
 },
 {
@@ -393,6 +414,7 @@
 "mins": 2082,
 "wc_min": 430,
 "wc_rating": 7.83,
+"reg": 55.4,
 "rank": 2
 },
 {
@@ -442,6 +464,7 @@
 "mins": 1456,
 "wc_min": 349,
 "wc_rating": 7.34,
+"reg": 53.7,
 "rank": 6
 },
 {
@@ -491,6 +514,7 @@
 "mins": 952,
 "wc_min": 421,
 "wc_rating": 6.92,
+"reg": 49.3,
 "rank": 2
 },
 {
@@ -540,6 +564,7 @@
 "mins": 1787,
 "wc_min": 185,
 "wc_rating": 7.7,
+"reg": 51.6,
 "rank": 7
 },
 {
@@ -589,6 +614,7 @@
 "mins": 1900,
 "wc_min": 298,
 "wc_rating": 6.89,
+"reg": 49.4,
 "rank": 8
 },
 {
@@ -638,6 +664,7 @@
 "mins": 847,
 "wc_min": 314,
 "wc_rating": 6.97,
+"reg": 46.0,
 "rank": 9
 },
 {
@@ -687,6 +714,7 @@
 "mins": 1470,
 "wc_min": 78,
 "wc_rating": 8.3,
+"reg": 46.5,
 "rank": 3
 },
 {
@@ -736,6 +764,7 @@
 "mins": 1589,
 "wc_min": 268,
 "wc_rating": 7.23,
+"reg": 45.2,
 "rank": 4
 },
 {
@@ -785,6 +814,7 @@
 "mins": 1521,
 "wc_min": 360,
 "wc_rating": 7.17,
+"reg": 44.2,
 "rank": 5
 },
 {
@@ -834,6 +864,7 @@
 "mins": 1807,
 "wc_min": 163,
 "wc_rating": 6.57,
+"reg": 38.9,
 "rank": 3
 },
 {
@@ -883,6 +914,7 @@
 "mins": 2100,
 "wc_min": 438,
 "wc_rating": 7.28,
+"reg": 42.4,
 "rank": 6
 },
 {
@@ -932,6 +964,7 @@
 "mins": 1100,
 "wc_min": 202,
 "wc_rating": 6.23,
+"reg": 41.6,
 "rank": 10
 },
 {
@@ -981,6 +1014,7 @@
 "mins": 2205,
 "wc_min": 360,
 "wc_rating": 6.75,
+"reg": 40.8,
 "rank": 11
 },
 {
@@ -1030,6 +1064,7 @@
 "mins": 1271,
 "wc_min": 380,
 "wc_rating": 6.51,
+"reg": 38.8,
 "rank": 4
 },
 {
@@ -1079,6 +1114,7 @@
 "mins": 1305,
 "wc_min": 90,
 "wc_rating": 5.7,
+"reg": 39.6,
 "rank": 12
 },
 {
@@ -1128,6 +1164,7 @@
 "mins": 1704,
 "wc_min": 76,
 "wc_rating": 5.67,
+"reg": 39.6,
 "rank": 13
 },
 {
@@ -1177,6 +1214,7 @@
 "mins": 1993,
 "wc_min": 346,
 "wc_rating": 7.12,
+"reg": 39.1,
 "rank": 7
 },
 {
@@ -1226,6 +1264,7 @@
 "mins": 2179,
 "wc_min": 372,
 "wc_rating": 6.9,
+"reg": 38.7,
 "rank": 8
 },
 {
@@ -1275,6 +1314,7 @@
 "mins": 1474,
 "wc_min": 200,
 "wc_rating": 7.19,
+"reg": 38.6,
 "rank": 9
 },
 {
@@ -1324,6 +1364,7 @@
 "mins": 1577,
 "wc_min": 11,
 "wc_rating": 6,
+"reg": 38.3,
 "rank": 10
 },
 {
@@ -1373,6 +1414,7 @@
 "mins": 1098,
 "wc_min": 391,
 "wc_rating": 7.72,
+"reg": 33.3,
 "rank": 5
 },
 {
@@ -1422,6 +1464,7 @@
 "mins": 907,
 "wc_min": 260,
 "wc_rating": 6.57,
+"reg": 34.1,
 "rank": 6
 },
 {
@@ -1471,6 +1514,7 @@
 "mins": 1701,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 35.8,
 "rank": 14
 },
 {
@@ -1520,6 +1564,7 @@
 "mins": 1344,
 "wc_min": 125,
 "wc_rating": 6.47,
+"reg": 33.6,
 "rank": 7
 },
 {
@@ -1569,6 +1614,7 @@
 "mins": 808,
 "wc_min": 182,
 "wc_rating": 7.88,
+"reg": 32.8,
 "rank": 8
 },
 {
@@ -1618,6 +1664,7 @@
 "mins": 1696,
 "wc_min": 58,
 "wc_rating": 6.7,
+"reg": 32.2,
 "rank": 9
 },
 {
@@ -1667,6 +1714,7 @@
 "mins": 1917,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 34.2,
 "rank": 15
 },
 {
@@ -1716,6 +1764,7 @@
 "mins": 435,
 "wc_min": 320,
 "wc_rating": 7.36,
+"reg": 34.3,
 "rank": 11
 },
 {
@@ -1765,6 +1814,7 @@
 "mins": 970,
 "wc_min": 198,
 "wc_rating": 6.74,
+"reg": 33.7,
 "rank": 12
 },
 {
@@ -1814,6 +1864,7 @@
 "mins": 1932,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 32.8,
 "rank": 16
 },
 {
@@ -1863,6 +1914,7 @@
 "mins": 1605,
 "wc_min": 29,
 "wc_rating": 6.07,
+"reg": 33.5,
 "rank": 13
 },
 {
@@ -1912,6 +1964,7 @@
 "mins": 382,
 "wc_min": 95,
 "wc_rating": 7.18,
+"reg": 33.2,
 "rank": 14
 },
 {
@@ -1961,6 +2014,7 @@
 "mins": 2340,
 "wc_min": 90,
 "wc_rating": 5.8,
+"reg": 32.3,
 "rank": 17
 },
 {
@@ -2010,6 +2064,7 @@
 "mins": 1007,
 "wc_min": 100,
 "wc_rating": 7.28,
+"reg": 31.6,
 "rank": 18
 },
 {
@@ -2059,6 +2114,7 @@
 "mins": 816,
 "wc_min": 131,
 "wc_rating": 6.33,
+"reg": 31.4,
 "rank": 19
 },
 {
@@ -2108,6 +2164,7 @@
 "mins": 982,
 "wc_min": 349,
 "wc_rating": 7.25,
+"reg": 32.1,
 "rank": 15
 },
 {
@@ -2157,6 +2214,7 @@
 "mins": 1959,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 31.6,
 "rank": 16
 },
 {
@@ -2206,6 +2264,7 @@
 "mins": 1675,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 31.6,
 "rank": 17
 },
 {
@@ -2255,6 +2314,7 @@
 "mins": 2122,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 31.4,
 "rank": 18
 },
 {
@@ -2304,6 +2364,7 @@
 "mins": 898,
 "wc_min": 215,
 "wc_rating": 6.5,
+"reg": 31.4,
 "rank": 19
 },
 {
@@ -2353,6 +2414,7 @@
 "mins": 1694,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 31.4,
 "rank": 20
 },
 {
@@ -2402,6 +2464,7 @@
 "mins": 1711,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 30.9,
 "rank": 20
 },
 {
@@ -2451,6 +2514,7 @@
 "mins": 1360,
 "wc_min": 189,
 "wc_rating": 6.91,
+"reg": 28.9,
 "rank": 10
 },
 {
@@ -2500,6 +2564,7 @@
 "mins": 2007,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 30.6,
 "rank": 21
 },
 {
@@ -2549,6 +2614,7 @@
 "mins": 1338,
 "wc_min": 87,
 "wc_rating": 6.21,
+"reg": 30.1,
 "rank": 22
 },
 {
@@ -2598,6 +2664,7 @@
 "mins": 1155,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 28.8,
 "rank": 11
 },
 {
@@ -2647,6 +2714,7 @@
 "mins": 1067,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 30.0,
 "rank": 23
 },
 {
@@ -2696,6 +2764,7 @@
 "mins": 1440,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 29.7,
 "rank": 24
 },
 {
@@ -2745,6 +2814,7 @@
 "mins": 1843,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 29.3,
 "rank": 25
 },
 {
@@ -2794,6 +2864,7 @@
 "mins": 1562,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 29.3,
 "rank": 26
 },
 {
@@ -2843,6 +2914,7 @@
 "mins": 1774,
 "wc_min": 360,
 "wc_rating": 6.67,
+"reg": 28.8,
 "rank": 27
 },
 {
@@ -2892,6 +2964,7 @@
 "mins": 1796,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 29.1,
 "rank": 21
 },
 {
@@ -2941,6 +3014,7 @@
 "mins": 709,
 "wc_min": 13,
 "wc_rating": 5.9,
+"reg": 28.0,
 "rank": 28
 },
 {
@@ -2990,6 +3064,7 @@
 "mins": 2097,
 "wc_min": 450,
 "wc_rating": 6.48,
+"reg": 26.0,
 "rank": 12
 },
 {
@@ -3039,6 +3114,7 @@
 "mins": 1548,
 "wc_min": 431,
 "wc_rating": 7.32,
+"reg": 25.1,
 "rank": 13
 },
 {
@@ -3088,6 +3164,7 @@
 "mins": 1280,
 "wc_min": 1,
 "wc_rating": 0,
+"reg": 27.3,
 "rank": 29
 },
 {
@@ -3137,6 +3214,7 @@
 "mins": 1966,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 27.8,
 "rank": 22
 },
 {
@@ -3186,6 +3264,7 @@
 "mins": 1573,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 27.1,
 "rank": 30
 },
 {
@@ -3235,6 +3314,7 @@
 "mins": 1837,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 27.2,
 "rank": 31
 },
 {
@@ -3284,6 +3364,7 @@
 "mins": 878,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 27.4,
 "rank": 32
 },
 {
@@ -3333,6 +3414,7 @@
 "mins": 1184,
 "wc_min": 14,
 "wc_rating": 5.9,
+"reg": 27.6,
 "rank": 23
 },
 {
@@ -3382,6 +3464,7 @@
 "mins": 1800,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 27.3,
 "rank": 33
 },
 {
@@ -3431,6 +3514,7 @@
 "mins": 248,
 "wc_min": 77,
 "wc_rating": 6.68,
+"reg": 25.2,
 "rank": 14
 },
 {
@@ -3480,6 +3564,7 @@
 "mins": 1648,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 27.2,
 "rank": 34
 },
 {
@@ -3529,6 +3614,7 @@
 "mins": 1507,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 27.4,
 "rank": 24
 },
 {
@@ -3578,6 +3664,7 @@
 "mins": 644,
 "wc_min": 77,
 "wc_rating": 6,
+"reg": 26.6,
 "rank": 35
 },
 {
@@ -3627,6 +3714,7 @@
 "mins": 1266,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 26.6,
 "rank": 36
 },
 {
@@ -3676,6 +3764,7 @@
 "mins": 1038,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 26.9,
 "rank": 25
 },
 {
@@ -3725,6 +3814,7 @@
 "mins": 365,
 "wc_min": 239,
 "wc_rating": 7.39,
+"reg": 26.7,
 "rank": 26
 },
 {
@@ -3774,6 +3864,7 @@
 "mins": 156,
 "wc_min": 450,
 "wc_rating": 6.94,
+"reg": 24.2,
 "rank": 15
 },
 {
@@ -3823,6 +3914,7 @@
 "mins": 2151,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 26.2,
 "rank": 37
 },
 {
@@ -3872,6 +3964,7 @@
 "mins": 298,
 "wc_min": 82,
 "wc_rating": 5.95,
+"reg": 26.3,
 "rank": 27
 },
 {
@@ -3921,6 +4014,7 @@
 "mins": 838,
 "wc_min": 372,
 "wc_rating": 6.63,
+"reg": 23.9,
 "rank": 16
 },
 {
@@ -3970,6 +4064,7 @@
 "mins": 1992,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 25.7,
 "rank": 38
 },
 {
@@ -4019,6 +4114,7 @@
 "mins": 947,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 25.6,
 "rank": 39
 },
 {
@@ -4068,6 +4164,7 @@
 "mins": 1432,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 26.0,
 "rank": 28
 },
 {
@@ -4117,6 +4214,7 @@
 "mins": 1980,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 25.8,
 "rank": 29
 },
 {
@@ -4166,6 +4264,7 @@
 "mins": 1805,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 25.1,
 "rank": 40
 },
 {
@@ -4215,6 +4314,7 @@
 "mins": 2303,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 25.1,
 "rank": 41
 },
 {
@@ -4264,6 +4364,7 @@
 "mins": 1128,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 25.2,
 "rank": 30
 },
 {
@@ -4313,6 +4414,7 @@
 "mins": 1536,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 25.2,
 "rank": 31
 },
 {
@@ -4362,6 +4464,7 @@
 "mins": 1934,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 24.9,
 "rank": 32
 },
 {
@@ -4411,6 +4514,7 @@
 "mins": 660,
 "wc_min": 315,
 "wc_rating": 6.87,
+"reg": 25.0,
 "rank": 33
 },
 {
@@ -4460,6 +4564,7 @@
 "mins": 1530,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 23.2,
 "rank": 17
 },
 {
@@ -4509,6 +4614,7 @@
 "mins": 2282,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 24.6,
 "rank": 42
 },
 {
@@ -4558,6 +4664,7 @@
 "mins": 1718,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 23.0,
 "rank": 18
 },
 {
@@ -4607,6 +4714,7 @@
 "mins": 2085,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 24.3,
 "rank": 43
 },
 {
@@ -4656,6 +4764,7 @@
 "mins": 1869,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 23.9,
 "rank": 19
 },
 {
@@ -4705,6 +4814,7 @@
 "mins": 903,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 23.3,
 "rank": 20
 },
 {
@@ -4754,6 +4864,7 @@
 "mins": 360,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 23.6,
 "rank": 34
 },
 {
@@ -4803,6 +4914,7 @@
 "mins": 2160,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 23.4,
 "rank": 44
 },
 {
@@ -4852,6 +4964,7 @@
 "mins": 1620,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 23.5,
 "rank": 35
 },
 {
@@ -4901,6 +5014,7 @@
 "mins": 1494,
 "wc_min": 90,
 "wc_rating": 6.2,
+"reg": 23.0,
 "rank": 45
 },
 {
@@ -4950,6 +5064,7 @@
 "mins": 2461,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 23.2,
 "rank": 46
 },
 {
@@ -4999,6 +5114,7 @@
 "mins": 1397,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 23.1,
 "rank": 36
 },
 {
@@ -5048,6 +5164,7 @@
 "mins": 1359,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 23.1,
 "rank": 37
 },
 {
@@ -5097,6 +5214,7 @@
 "mins": 495,
 "wc_min": 24,
 "wc_rating": 6.5,
+"reg": 23.0,
 "rank": 38
 },
 {
@@ -5146,6 +5264,7 @@
 "mins": 1055,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 22.8,
 "rank": 39
 },
 {
@@ -5195,6 +5314,7 @@
 "mins": 1912,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 22.5,
 "rank": 47
 },
 {
@@ -5244,6 +5364,7 @@
 "mins": 1890,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 21.6,
 "rank": 21
 },
 {
@@ -5293,6 +5414,7 @@
 "mins": 1666,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 22.5,
 "rank": 40
 },
 {
@@ -5342,6 +5464,7 @@
 "mins": 2051,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 22.0,
 "rank": 48
 },
 {
@@ -5391,6 +5514,7 @@
 "mins": 2159,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 21.6,
 "rank": 49
 },
 {
@@ -5440,6 +5564,7 @@
 "mins": 1440,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 21.3,
 "rank": 50
 },
 {
@@ -5489,6 +5614,7 @@
 "mins": 1128,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 21.3,
 "rank": 51
 },
 {
@@ -5538,6 +5664,7 @@
 "mins": 0,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 21.4,
 "rank": 41
 },
 {
@@ -5587,6 +5714,7 @@
 "mins": 1156,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 21.3,
 "rank": 42
 },
 {
@@ -5636,6 +5764,7 @@
 "mins": 1494,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.9,
 "rank": 52
 },
 {
@@ -5685,6 +5814,7 @@
 "mins": 1932,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.7,
 "rank": 53
 },
 {
@@ -5734,6 +5864,7 @@
 "mins": 1499,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.9,
 "rank": 43
 },
 {
@@ -5783,6 +5914,7 @@
 "mins": 1890,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.6,
 "rank": 54
 },
 {
@@ -5832,6 +5964,7 @@
 "mins": 1069,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.6,
 "rank": 44
 },
 {
@@ -5881,6 +6014,7 @@
 "mins": 1348,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.3,
 "rank": 55
 },
 {
@@ -5930,6 +6064,7 @@
 "mins": 1442,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.6,
 "rank": 45
 },
 {
@@ -5979,6 +6114,7 @@
 "mins": 0,
 "wc_min": 2,
 "wc_rating": 0,
+"reg": 20.2,
 "rank": 56
 },
 {
@@ -6028,6 +6164,7 @@
 "mins": 1058,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.6,
 "rank": 46
 },
 {
@@ -6077,6 +6214,7 @@
 "mins": 0,
 "wc_min": 236,
 "wc_rating": 6.69,
+"reg": 18.8,
 "rank": 22
 },
 {
@@ -6126,6 +6264,7 @@
 "mins": 1682,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.2,
 "rank": 57
 },
 {
@@ -6175,6 +6314,7 @@
 "mins": 780,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.2,
 "rank": 58
 },
 {
@@ -6224,6 +6364,7 @@
 "mins": 1323,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.4,
 "rank": 47
 },
 {
@@ -6273,6 +6414,7 @@
 "mins": 1636,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.2,
 "rank": 59
 },
 {
@@ -6322,6 +6464,7 @@
 "mins": 1342,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.3,
 "rank": 48
 },
 {
@@ -6371,6 +6514,7 @@
 "mins": 596,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 20.0,
 "rank": 60
 },
 {
@@ -6420,6 +6564,7 @@
 "mins": 1306,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 19.5,
 "rank": 61
 },
 {
@@ -6469,6 +6614,7 @@
 "mins": 671,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 19.7,
 "rank": 49
 },
 {
@@ -6518,6 +6664,7 @@
 "mins": 947,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 19.6,
 "rank": 62
 },
 {
@@ -6567,6 +6714,7 @@
 "mins": 1619,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 19.6,
 "rank": 63
 },
 {
@@ -6616,6 +6764,7 @@
 "mins": 1108,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 19.4,
 "rank": 64
 },
 {
@@ -6665,6 +6814,7 @@
 "mins": 1421,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 19.5,
 "rank": 65
 },
 {
@@ -6714,6 +6864,7 @@
 "mins": 1633,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 19.5,
 "rank": 50
 },
 {
@@ -6763,6 +6914,7 @@
 "mins": 167,
 "wc_min": 63,
 "wc_rating": 6.35,
+"reg": 19.4,
 "rank": 51
 },
 {
@@ -6812,6 +6964,7 @@
 "mins": 1519,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 18.4,
 "rank": 23
 },
 {
@@ -6861,6 +7014,7 @@
 "mins": 1351,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 18.5,
 "rank": 24
 },
 {
@@ -6910,6 +7064,7 @@
 "mins": 2290,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 18.8,
 "rank": 66
 },
 {
@@ -6959,6 +7114,7 @@
 "mins": 733,
 "wc_min": 87,
 "wc_rating": 6.26,
+"reg": 17.2,
 "rank": 25
 },
 {
@@ -7008,6 +7164,7 @@
 "mins": 1188,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 18.7,
 "rank": 67
 },
 {
@@ -7057,6 +7214,7 @@
 "mins": 1151,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 18.0,
 "rank": 26
 },
 {
@@ -7106,6 +7264,7 @@
 "mins": 817,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 18.7,
 "rank": 52
 },
 {
@@ -7155,6 +7314,7 @@
 "mins": 580,
 "wc_min": 6,
 "wc_rating": 0,
+"reg": 18.6,
 "rank": 53
 },
 {
@@ -7204,6 +7364,7 @@
 "mins": 1517,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 18.4,
 "rank": 68
 },
 {
@@ -7253,6 +7414,7 @@
 "mins": 859,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 18.4,
 "rank": 54
 },
 {
@@ -7302,6 +7464,7 @@
 "mins": 780,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 18.1,
 "rank": 55
 },
 {
@@ -7351,6 +7514,7 @@
 "mins": 1012,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 17.4,
 "rank": 27
 },
 {
@@ -7400,6 +7564,7 @@
 "mins": 1235,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 17.6,
 "rank": 69
 },
 {
@@ -7449,6 +7614,7 @@
 "mins": 1248,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 17.3,
 "rank": 70
 },
 {
@@ -7498,6 +7664,7 @@
 "mins": 1320,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 17.4,
 "rank": 56
 },
 {
@@ -7547,6 +7714,7 @@
 "mins": 866,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 17.0,
 "rank": 71
 },
 {
@@ -7596,6 +7764,7 @@
 "mins": 1203,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 16.8,
 "rank": 72
 },
 {
@@ -7645,6 +7814,7 @@
 "mins": 700,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 17.0,
 "rank": 73
 },
 {
@@ -7694,6 +7864,7 @@
 "mins": 340,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 17.1,
 "rank": 57
 },
 {
@@ -7743,6 +7914,7 @@
 "mins": 1553,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 16.2,
 "rank": 28
 },
 {
@@ -7792,6 +7964,7 @@
 "mins": 881,
 "wc_min": 4,
 "wc_rating": 0,
+"reg": 15.8,
 "rank": 29
 },
 {
@@ -7841,6 +8014,7 @@
 "mins": 183,
 "wc_min": 315,
 "wc_rating": 6.67,
+"reg": 15.1,
 "rank": 30
 },
 {
@@ -7890,6 +8064,7 @@
 "mins": 1063,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 16.3,
 "rank": 74
 },
 {
@@ -7939,6 +8114,7 @@
 "mins": 574,
 "wc_min": 72,
 "wc_rating": 6.4,
+"reg": 16.5,
 "rank": 58
 },
 {
@@ -7988,6 +8164,7 @@
 "mins": 0,
 "wc_min": 147,
 "wc_rating": 6.54,
+"reg": 15.2,
 "rank": 31
 },
 {
@@ -8037,6 +8214,7 @@
 "mins": 1890,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 15.1,
 "rank": 32
 },
 {
@@ -8086,6 +8264,7 @@
 "mins": 1413,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 15.9,
 "rank": 75
 },
 {
@@ -8135,6 +8314,7 @@
 "mins": 997,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 15.6,
 "rank": 76
 },
 {
@@ -8184,6 +8364,7 @@
 "mins": 0,
 "wc_min": 194,
 "wc_rating": 5.85,
+"reg": 14.6,
 "rank": 33
 },
 {
@@ -8233,6 +8414,7 @@
 "mins": 814,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 15.2,
 "rank": 77
 },
 {
@@ -8282,6 +8464,7 @@
 "mins": 630,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 15.4,
 "rank": 59
 },
 {
@@ -8331,6 +8514,7 @@
 "mins": 446,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 15.3,
 "rank": 60
 },
 {
@@ -8380,6 +8564,7 @@
 "mins": 1528,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 14.8,
 "rank": 34
 },
 {
@@ -8429,6 +8614,7 @@
 "mins": 929,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 14.8,
 "rank": 78
 },
 {
@@ -8478,6 +8664,7 @@
 "mins": 1279,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 14.1,
 "rank": 35
 },
 {
@@ -8527,6 +8714,7 @@
 "mins": 1889,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 14.8,
 "rank": 79
 },
 {
@@ -8576,6 +8764,7 @@
 "mins": 322,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 13.9,
 "rank": 36
 },
 {
@@ -8625,6 +8814,7 @@
 "mins": 1214,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 14.8,
 "rank": 80
 },
 {
@@ -8674,6 +8864,7 @@
 "mins": 903,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 14.7,
 "rank": 61
 },
 {
@@ -8723,6 +8914,7 @@
 "mins": 845,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 14.4,
 "rank": 62
 },
 {
@@ -8772,6 +8964,7 @@
 "mins": 479,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 14.2,
 "rank": 81
 },
 {
@@ -8821,6 +9014,7 @@
 "mins": 697,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 14.3,
 "rank": 82
 },
 {
@@ -8870,6 +9064,7 @@
 "mins": 881,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 13.9,
 "rank": 83
 },
 {
@@ -8919,6 +9114,7 @@
 "mins": 482,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 13.8,
 "rank": 84
 },
 {
@@ -8968,6 +9164,7 @@
 "mins": 790,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 13.6,
 "rank": 85
 },
 {
@@ -9017,6 +9214,7 @@
 "mins": 1101,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 13.6,
 "rank": 63
 },
 {
@@ -9066,6 +9264,7 @@
 "mins": 515,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 12.3,
 "rank": 86
 },
 {
@@ -9115,6 +9314,7 @@
 "mins": 630,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 12.4,
 "rank": 64
 },
 {
@@ -9164,6 +9364,7 @@
 "mins": 1685,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 11.8,
 "rank": 37
 },
 {
@@ -9213,6 +9414,7 @@
 "mins": 280,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 12.1,
 "rank": 65
 },
 {
@@ -9262,6 +9464,7 @@
 "mins": 0,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 11.9,
 "rank": 66
 },
 {
@@ -9311,6 +9514,7 @@
 "mins": 171,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 11.6,
 "rank": 87
 },
 {
@@ -9360,6 +9564,7 @@
 "mins": 1031,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 11.3,
 "rank": 88
 },
 {
@@ -9409,6 +9614,7 @@
 "mins": 839,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 11.2,
 "rank": 67
 },
 {
@@ -9458,6 +9664,7 @@
 "mins": 0,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 10.3,
 "rank": 38
 },
 {
@@ -9507,6 +9714,7 @@
 "mins": 307,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 10.8,
 "rank": 68
 },
 {
@@ -9556,6 +9764,7 @@
 "mins": 645,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 10.4,
 "rank": 39
 },
 {
@@ -9605,6 +9814,7 @@
 "mins": 943,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 10.3,
 "rank": 40
 },
 {
@@ -9654,6 +9864,7 @@
 "mins": 1807,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 9.9,
 "rank": 41
 },
 {
@@ -9703,6 +9914,7 @@
 "mins": 196,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 10.1,
 "rank": 89
 },
 {
@@ -9752,6 +9964,7 @@
 "mins": 848,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 10.0,
 "rank": 42
 },
 {
@@ -9801,6 +10014,7 @@
 "mins": 250,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 9.9,
 "rank": 90
 },
 {
@@ -9850,6 +10064,7 @@
 "mins": 90,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 9.6,
 "rank": 43
 },
 {
@@ -9899,6 +10114,7 @@
 "mins": 254,
 "wc_min": 3,
 "wc_rating": 0,
+"reg": 9.0,
 "rank": 44
 },
 {
@@ -9948,6 +10164,7 @@
 "mins": 491,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 9.5,
 "rank": 91
 },
 {
@@ -9997,6 +10214,7 @@
 "mins": 273,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 9.2,
 "rank": 45
 },
 {
@@ -10046,6 +10264,7 @@
 "mins": 44,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 9.4,
 "rank": 69
 },
 {
@@ -10095,6 +10314,7 @@
 "mins": 451,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 9.0,
 "rank": 70
 },
 {
@@ -10144,6 +10364,7 @@
 "mins": 778,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 8.6,
 "rank": 46
 },
 {
@@ -10193,6 +10414,7 @@
 "mins": 623,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 8.7,
 "rank": 47
 },
 {
@@ -10242,6 +10464,7 @@
 "mins": 402,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 8.5,
 "rank": 48
 },
 {
@@ -10291,6 +10514,7 @@
 "mins": 623,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 8.5,
 "rank": 49
 },
 {
@@ -10340,6 +10564,7 @@
 "mins": 1452,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 8.5,
 "rank": 50
 },
 {
@@ -10389,6 +10614,7 @@
 "mins": 952,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 8.5,
 "rank": 92
 },
 {
@@ -10438,6 +10664,7 @@
 "mins": 10,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 8.1,
 "rank": 51
 },
 {
@@ -10487,6 +10714,7 @@
 "mins": 965,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 8.0,
 "rank": 52
 },
 {
@@ -10536,6 +10764,7 @@
 "mins": 594,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 7.9,
 "rank": 53
 },
 {
@@ -10585,6 +10814,7 @@
 "mins": 586,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 7.9,
 "rank": 54
 },
 {
@@ -10634,6 +10864,7 @@
 "mins": 630,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 7.0,
 "rank": 55
 },
 {
@@ -10683,6 +10914,7 @@
 "mins": 107,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 7.5,
 "rank": 93
 },
 {
@@ -10732,6 +10964,7 @@
 "mins": 124,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 7.6,
 "rank": 71
 },
 {
@@ -10781,6 +11014,7 @@
 "mins": 41,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 7.2,
 "rank": 94
 },
 {
@@ -10830,6 +11064,7 @@
 "mins": 203,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 6.7,
 "rank": 95
 },
 {
@@ -10879,6 +11114,7 @@
 "mins": 0,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 6.5,
 "rank": 56
 },
 {
@@ -10928,6 +11164,7 @@
 "mins": 0,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 6.4,
 "rank": 57
 },
 {
@@ -10977,6 +11214,7 @@
 "mins": 0,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 6.5,
 "rank": 96
 },
 {
@@ -11026,6 +11264,7 @@
 "mins": 848,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 6.3,
 "rank": 58
 },
 {
@@ -11075,6 +11314,7 @@
 "mins": 103,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 6.2,
 "rank": 97
 },
 {
@@ -11124,6 +11364,7 @@
 "mins": 1080,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 6.4,
 "rank": 59
 },
 {
@@ -11173,6 +11414,7 @@
 "mins": 121,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 6.1,
 "rank": 98
 },
 {
@@ -11222,6 +11464,7 @@
 "mins": 116,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 5.5,
 "rank": 60
 },
 {
@@ -11271,6 +11514,7 @@
 "mins": 609,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 5.9,
 "rank": 99
 },
 {
@@ -11320,6 +11564,7 @@
 "mins": 175,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 5.2,
 "rank": 61
 },
 {
@@ -11369,6 +11614,7 @@
 "mins": 10,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 5.0,
 "rank": 62
 },
 {
@@ -11418,6 +11664,7 @@
 "mins": 45,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 5.0,
 "rank": 100
 },
 {
@@ -11467,6 +11714,7 @@
 "mins": 1110,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 5.0,
 "rank": 63
 },
 {
@@ -11516,6 +11764,7 @@
 "mins": 1440,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 4.9,
 "rank": 101
 },
 {
@@ -11565,6 +11814,7 @@
 "mins": 119,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 4.6,
 "rank": 64
 },
 {
@@ -11614,6 +11864,7 @@
 "mins": 27,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 4.8,
 "rank": 65
 },
 {
@@ -11663,6 +11914,7 @@
 "mins": 240,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 4.4,
 "rank": 66
 },
 {
@@ -11712,6 +11964,7 @@
 "mins": 185,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 4.2,
 "rank": 67
 },
 {
@@ -11761,6 +12014,7 @@
 "mins": 109,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 3.9,
 "rank": 102
 },
 {
@@ -11810,6 +12064,7 @@
 "mins": 469,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 3.9,
 "rank": 68
 },
 {
@@ -11859,6 +12114,7 @@
 "mins": 7,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 3.7,
 "rank": 69
 },
 {
@@ -11908,6 +12164,7 @@
 "mins": 240,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 3.4,
 "rank": 70
 },
 {
@@ -11957,6 +12214,7 @@
 "mins": 512,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 3.2,
 "rank": 103
 },
 {
@@ -12006,6 +12264,7 @@
 "mins": 79,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 2.9,
 "rank": 71
 },
 {
@@ -12055,6 +12314,7 @@
 "mins": 0,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 0.1,
 "rank": 72
 },
 {
@@ -12104,6 +12364,7 @@
 "mins": 0,
 "wc_min": 0,
 "wc_rating": 0,
+"reg": 0.0,
 "rank": 72
 }
 ]

@@ -41,7 +41,7 @@ ol{list-style:none;margin:0;padding:0}
 .parts span:nth-child(3n+1){white-space:nowrap}
 .bar2{height:2px;background:var(--line);position:relative;min-width:40px}
 .bar2 i{position:absolute;left:0;top:-2px;height:6px;background:var(--ink)}
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px}.vs .side{min-width:0}.vs select{width:100%;max-width:100%}.vs .out>p{color:var(--soft);margin:2px 0 8px}
 select{width:100%;padding:8px 6px;border:0;border-bottom:2px solid var(--ink);border-radius:0;background:none;font:inherit;color:inherit}
 .vs .tot{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0 2px}
 .vs .tot b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;line-height:1}
@@ -59,7 +59,7 @@ footer{margin-top:56px;padding-top:12px;border-top:1px solid var(--line);color:v
  .three{grid-template-columns:1fr;margin-top:18px}.three>div{display:none}.three>div.on{display:block}
  .code{font-size:96px}
  .note,.reg .note{padding-left:2.2em}
- .vs{gap:18px}.vs .parts{grid-template-columns:1fr auto}.vs .bar2{display:none}
+ .vs{gap:18px}.vs .parts{grid-template-columns:minmax(0,1fr) auto;font-size:12px;gap:5px 6px;letter-spacing:-.02em}.vs .bar2{display:none}.vs .parts span:nth-child(3n+1){white-space:normal}.vs .tot{flex-wrap:wrap;gap:2px 8px}
  .prose dl{grid-template-columns:1fr;gap:2px}.prose dd{margin-bottom:12px}
 }
 

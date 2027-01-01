@@ -27,6 +27,10 @@ LEAGUE_NAME = {'PL': 'Premier League', 'SA': 'Serie A', 'LL': 'LaLiga', 'BL': 'B
 ADJ = {'C': .06, 'B': .01, 'M': -.04, 'A': -.01, 'G': .14}   # from the pool: 7.09 (outfield average, 12-month rating, 900+ minutes) minus each group's average. Recompute when the pool changes a lot.
 POS = {'C': 'Centre back', 'B': 'Fullback', 'M': 'Midfielder', 'A': 'Attacker', 'G': 'Goalkeeper'}
 CAPT = {'Tyler Adams', 'Edson Álvarez', 'Alphonso Davies'}
+# National team strength (World Football Elo, eloratings.net, 31 Dec 2026). Used only where players from different countries
+# are ranked together: country points are scaled by the team's level relative to the strongest of the three. Update a few times a year.
+NT_ELO = {'MEX': 1842, 'USA': 1816, 'CAN': 1762}
+NT_FACTOR = {n: round(((e - 1400) / 500) / max((x - 1400) / 500 for x in NT_ELO.values()), 2) for n, e in NT_ELO.items()}
 cl = lambda x: max(0, min(1, x))
 
 
@@ -144,6 +148,7 @@ def main():
     missing = [p['name'] for p in players if str(p['id']) not in fot['rows'] or p['club'] not in clubs['clubs']]
     if missing: sys.exit('Missing FotMob row or club rating for: ' + ', '.join(missing))
     out = sorted((score(p, fot['rows'][str(p['id'])], clubs['clubs'][p['club']]) for p in players), key=lambda x: (-x['score'], x['name']))
+    for o in out: o['reg'] = round(o['clubpts'] + o['countrypts'] * NT_FACTOR[o['nat']], 1)   # score used on cross-country lists
     if UNKNOWN: print('Teams with minutes but no entry in teams.json (valued at the current club for now):\n  ' + '\n  '.join(sorted(UNKNOWN)))
     path = os.path.join(HERE, '..', 'data.json')
     hist = os.path.join(HERE, '..', 'history')
@@ -160,7 +165,7 @@ def main():
     moves = sorted(((o['score'] - o['prev'], o['name']) for o in out if 'prev' in o), key=lambda t: -abs(t[0]))
     print('Biggest moves since %s: ' % (earlier[-1][:10] if earlier else 'n/a') + (', '.join('%s %+.1f' % (n, d) for d, n in moves[:10] if abs(d) >= .05) or 'none'))
     if '--check' in sys.argv: return
-    json.dump(dict(updated=fot['pulled'], opta_updated=clubs['updated'], prev_date=earlier[-1][:10] if earlier else None, players=out),
+    json.dump(dict(updated=fot['pulled'], opta_updated=clubs['updated'], nt={n: dict(elo=NT_ELO[n], factor=NT_FACTOR[n]) for n in NT_ELO}, prev_date=earlier[-1][:10] if earlier else None, players=out),
               open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     os.makedirs(hist, exist_ok=True)
     json.dump(dict(date=fot['pulled'], players={o['name']: [o['score'], o['rank']] for o in out}),
